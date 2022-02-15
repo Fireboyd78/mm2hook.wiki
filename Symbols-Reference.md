@@ -1,8 +1,13 @@
 ## Intro
-This is a list of debug symbols that line up with **Midtown Madness 2, Revision 3393 [XP Patch]**. It was last updated **October 24, 2016**. All symbol names were taken from `MM3366.MAP` found in the Beta 2 release. Some addresses may be incorrect due to the copy-pasta nature of how this list was created, by hand; all by myself, in IDA Pro, over the course of many several dozens of hours. It was a labor of love, and it's the very backbone of how MM2Hook came to be possible in the first place.
+This is a list of debug symbols that line up with **Midtown Madness 2, Revision 3393 [XP Patch]**. All symbol names were taken from `MM3366.MAP` found in the Beta 2 release. Some addresses may be incorrect due to the copy-pasta nature of how this list was created, by hand; all by myself, in IDA Pro, over the course of many several dozens of hours. It was a labor of love, and it's the very backbone of how MM2Hook came to be possible in the first place.
 
 ## Symbols Map
 ```
+# Symbols: 9334
+# Found: 8438
+# Missing: 2910
+
+Matched symbols:
 about.obj:
 	505850	void GetMidtownRegString(char *,int,char *,char *)
 	5058D0	public: AboutMenu::AboutMenu(int)
@@ -10,7 +15,7 @@ about.obj:
 	505AC0	public: virtual void AboutMenu::PreSetup(void)
 	505AE0	public: virtual void AboutMenu::Update(void)
 	505B50	public: virtual void AboutMenu::Cull(void)
-	5B488C	const AboutMenu::`vftable'
+	5B3A49	const AboutMenu::`vftable'
 active.obj:
 	43FC70	public: dgBangerActive::dgBangerActive(void)
 	43FD40	public: virtual dgBangerActive::~dgBangerActive(void)
@@ -28,9 +33,9 @@ active.obj:
 	4403A0	public: virtual void dgBangerActiveManager::Update(void)
 	440500	public: virtual void dgBangerActiveManager::Reset(void)
 	4405C0	public: virtual class phInertialCS * dgBangerActive::GetICS(void)
-	5B16A0	const dgBangerActive::`vftable'
-	5B16CC	const dgBangerActiveManager::`vftable'
-	627630	protected: static class dgBangerActiveManager * dgBangerActiveManager::Instance
+	5B085D	const dgBangerActive::`vftable'
+	5B0889	const dgBangerActiveManager::`vftable'
+	626AD0	protected: static class dgBangerActiveManager * dgBangerActiveManager::Instance
 adpcm_decode.obj:
 	5A7600	void adpcm_decoder(char const * const,short * const,int,struct adpcm_state *)
 aero.obj:
@@ -38,7 +43,7 @@ aero.obj:
 	4D9360	public: virtual void vehAero::Update(void)
 	4D96E0	public: virtual void vehAero::FileIO(class datParser &)
 	4D9790	public: virtual char * vehAero::GetClassName(void)
-	5B333C	const vehAero::`vftable'
+	5B24F9	const vehAero::`vftable'
 ageaudio.obj:
 	50ED50	class Stream * Aud_Stream_Open(char *)
 	50ED70	void Aud_Stream_Close(class Stream *)
@@ -67,9 +72,9 @@ ageaudio.obj:
 	50F290	public: float AudManagerBase::RandomizeNumber(float,float)
 	50F300	public: class audManager * AudManagerBase::GetAgeAudioManager(void)
 	50F310	public: void AudManagerBase::SetReverb(int)
-	5B4F20	const AudManagerBase::`vftable'
-	6B1474	class AudManagerBase * AUDMGRPTR
-	6B1478	class AudStreamingMusic * AUDMUSICPTR
+	5B40DD	const AudManagerBase::`vftable'
+	6B0914	class AudManagerBase * AUDMGRPTR
+	6B0918	class AudStreamingMusic * AUDMUSICPTR
 agesound.obj:
 	50D570	public: static void AudSoundBase::SetAgeAudioManagerPtr(class audManager *)
 	50D580	public: AudSoundBase::AudSoundBase(void)
@@ -147,13 +152,13 @@ agesound.obj:
 	50EC50	public: void AudStreamingMusic::StreamingMusicStop(void)
 	50EC60	public: void AudStreamingMusic::StreamingMusicUpdate(void)
 	50EC70	public: void AudStreamingMusic::StreamingMusicSetVolume(float)
-	5B4E50	const AudSoundBase::`vftable'
-	5B4E84	const AudStream::`vftable'
-	5B4EB8	const AudMidi::`vftable'
-	5B4EEC	const AudStreamingMusic::`vftable'
-	6B1464	private: static class audManager * AudSoundBase::s_pAgeAudioManager
-	6B1468	private: static char * AudSoundBase::s_pacDefSubPath
-	6B146C	private: static char * AudSoundBase::s_pacDefExtension
+	5B400D	const AudSoundBase::`vftable'
+	5B4041	const AudStream::`vftable'
+	5B4075	const AudMidi::`vftable'
+	5B40A9	const AudStreamingMusic::`vftable'
+	6B0904	private: static class audManager * AudSoundBase::s_pAgeAudioManager
+	6B0908	private: static char * AudSoundBase::s_pacDefSubPath
+	6B090C	private: static char * AudSoundBase::s_pacDefExtension
 ai.obj:
 	45D520	public: static void lvlAiMap::Init(int)
 	45D590	public: static void lvlAiMap::LoadCurrent(class lvlSDL const &,int,int,int,unsigned short const *,void *)
@@ -192,18 +197,18 @@ ai.obj:
 	45E980	public: static void lvlAiMap::GetStopLightPos(int,class Vector3 &,class Vector3 &,bool)
 	45EC80	public: static char * lvlAiMap::GetStopLightName(int)
 	45ECC0	public: static int lvlAiMap::GetStopLightType(int)
-	5C6030	public: static bool lvlAiMap::m_BevelMode
-	5C6034	char * * m_StopPropName
-	631580	public: static struct lvlAiCurrent lvlAiMap::m_Current
-	631588	public: static unsigned int lvlAiMap::m_RoadCount
-	63158C	public: static class lvlAiRoad * lvlAiMap::m_AiRoads
+	5C54D0	public: static bool lvlAiMap::m_BevelMode
+	5C54D4	char * * m_StopPropName
+	6306F8	public: static struct lvlAiCurrent lvlAiMap::m_Current
+	630A28	public: static unsigned int lvlAiMap::m_RoadCount
+	630A2C	public: static class lvlAiRoad * lvlAiMap::m_AiRoads
 aiAmbientActiveData.obj:
 	56F770	public: aiVehicleData::aiVehicleData(void)
 	56F790	public: void aiVehicleData::SetFricElas(void)
 	56F7C0	public: virtual void aiVehicleData::FileIO(class datParser &)
 	56F940	public: virtual char * aiVehicleData::GetClassName(void)
 	56F950	public: virtual char const * aiVehicleData::GetDirName(void)
-	5B5F28	const aiVehicleData::`vftable'
+	5B50E5	const aiVehicleData::`vftable'
 aiambientvehicleaudio.obj:
 	4CF890	public: aiAmbientVehicleAudio::aiAmbientVehicleAudio(void)
 	4CF8E0	public: virtual aiAmbientVehicleAudio::~aiAmbientVehicleAudio(void)
@@ -235,17 +240,17 @@ aiambientvehicleaudio.obj:
 	4D0B00	void DeallocateAudioData(class aiEngineAudio * * *,int *)
 	4D0B70	void DeallocateAudioData(class AudCreature * * *,int *)
 	4D0BE0	void DeallocateAudioData(class AudImpact * * *,int *)
-	5B307C	const aiAmbientVehicleAudio::`vftable'
-	6AFEF4	private: static char * aiAmbientVehicleAudio::s_CSVCatString
-	6AFF08	private: static class Aud3DManagerData<class vehHornAudio> * * aiAmbientVehicleAudio::s_ppHornAudioContainer
-	6AFF0C	private: static class Aud3DManagerData<class AudCreature> * * aiAmbientVehicleAudio::s_ppAudCreatureContainer
-	6AFF10	private: static class Aud3DManagerData<class aiEngineAudio> * * aiAmbientVehicleAudio::s_ppEngineAudioContainer
-	6AFF14	private: static class Aud3DManagerData<class AudImpact> * * aiAmbientVehicleAudio::s_ppAudImpactContainer
-	6AFF18	private: static int aiAmbientVehicleAudio::s_iNumHornAudioContainers
-	6AFF1C	private: static int aiAmbientVehicleAudio::s_iNumEngineAudioContainers
-	6AFF20	private: static int aiAmbientVehicleAudio::s_iNumAudCreatureContainers
-	6AFF24	private: static int aiAmbientVehicleAudio::s_iNumAudImpactContainers
-	6AFF28	private: static int aiAmbientVehicleAudio::s_iVoiceFileNum
+	5B2239	const aiAmbientVehicleAudio::`vftable'
+	6AF394	private: static char * aiAmbientVehicleAudio::s_CSVCatString
+	6AF3A8	private: static class Aud3DManagerData<class vehHornAudio> * * aiAmbientVehicleAudio::s_ppHornAudioContainer
+	6AF3AC	private: static class Aud3DManagerData<class AudCreature> * * aiAmbientVehicleAudio::s_ppAudCreatureContainer
+	6AF3B0	private: static class Aud3DManagerData<class aiEngineAudio> * * aiAmbientVehicleAudio::s_ppEngineAudioContainer
+	6AF3B4	private: static class Aud3DManagerData<class AudImpact> * * aiAmbientVehicleAudio::s_ppAudImpactContainer
+	6AF3B8	private: static int aiAmbientVehicleAudio::s_iNumHornAudioContainers
+	6AF3BC	private: static int aiAmbientVehicleAudio::s_iNumEngineAudioContainers
+	6AF3C0	private: static int aiAmbientVehicleAudio::s_iNumAudCreatureContainers
+	6AF3C4	private: static int aiAmbientVehicleAudio::s_iNumAudImpactContainers
+	6AF3C8	private: static int aiAmbientVehicleAudio::s_iVoiceFileNum
 aiBanger.obj:
 	56A710	public: aiBanger::aiBanger(class lvlInstance *,int,int)
 	56A740	public: aiBanger::~aiBanger(void)
@@ -259,7 +264,7 @@ aiBanger.obj:
 	56AB60	public: virtual float aiBanger::IsBlockingTarget(class Vector3 const &,class Vector3 const &,float,float)
 	56ACE0	public: void aiBanger::Draw(void)
 	56ACF0	public: virtual float aiBanger::Speed(void)
-	5B5E8C	const aiBanger::`vftable'
+	5B5049	const aiBanger::`vftable'
 aiCableCar.obj:
 	53F700	public: aiCableCar::aiCableCar(void)
 	53F780	public: aiCableCar::~aiCableCar(void)
@@ -299,9 +304,9 @@ aiCableCar.obj:
 	541880	public: dgUnhitBangerInstance::dgUnhitBangerInstance(void)
 	5418A0	public: dgUnhitYBangerInstance::~dgUnhitYBangerInstance(void)
 	5418B0	public: dgUnhitBangerInstance::~dgUnhitBangerInstance(void)
-	5B590C	const aiCableCar::`vftable'
-	5B5960	const aiCableCarInstance::`vftable'
-	5B59DC	const dgUnhitBangerInstance::`vftable'
+	5B4AC9	const aiCableCar::`vftable'
+	5B4B1D	const aiCableCarInstance::`vftable'
+	5B4B99	const dgUnhitBangerInstance::`vftable'
 aicablecaraudio.obj:
 	59D350	public: aiCableCarAudio::aiCableCarAudio(void)
 	59D3A0	public: virtual aiCableCarAudio::~aiCableCarAudio(void)
@@ -311,7 +316,7 @@ aicablecaraudio.obj:
 	59D460	public: virtual void aiCableCarAudio::UpdateAudio(void)
 	59D490	public: int aiCableCarAudio::UpdateAudio(float)
 	59D530	public: virtual void aiCableCarAudio::AssignSounds(void)
-	5B8A5C	const aiCableCarAudio::`vftable'
+	5B7C19	const aiCableCarAudio::`vftable'
 aicablecaraudiodata.obj:
 	59E2B0	public: aiCableCarAudioData::aiCableCarAudioData(void)
 	59E340	public: aiCableCarAudioData::~aiCableCarAudioData(void)
@@ -328,7 +333,7 @@ aicablecaraudiodata.obj:
 aiCityData.obj:
 	555BD0	public: aiCityData::aiCityData(char *,char *)
 	5560E0	public: virtual aiCityData::~aiCityData(void)
-	5B5CEC	const aiCityData::`vftable'
+	5B4EA9	const aiCityData::`vftable'
 aics.obj:
 	520A30	public: camAICS::camAICS(void)
 	520A70	public: void camAICS::Init(class vehCar *)
@@ -337,7 +342,7 @@ aics.obj:
 	520AE0	public: void camAICS::SetMatrix(class Matrix34 *)
 	520BA0	public: virtual void camAICS::MakeActive(void)
 	520C50	public: virtual void camAICS::Update(void)
-	5B5324	const camAICS::`vftable'
+	5B44E1	const camAICS::`vftable'
 aiCTFRacer.obj:
 	5543C0	public: aiCTFRacer::aiCTFRacer(void)
 	554410	public: virtual aiCTFRacer::~aiCTFRacer(void)
@@ -352,10 +357,12 @@ aiCTFRacer.obj:
 	554990	private: void aiCTFRacer::PreDeliverFlag(void)
 	554B00	private: void aiCTFRacer::DeliverFlag(void)
 	554C00	public: void aiCTFRacer::DrawRouteThroughTraffic(void)
+	5B4E99	const aiCTFRacer::`vftable'
 aiData.obj:
 	554C40	public: aiRaceData::aiRaceData(char *,char *,struct dgStatePack const *)
 	555830	public: virtual aiRaceData::~aiRaceData(void)
 	5558D0	public: void aiRaceData::SaveData(void)
+	5B4EA1	const aiRaceData::`vftable'
 aiengineaudio.obj:
 	4DA720	public: aiEngineAudio::aiEngineAudio(void)
 	4DA740	public: aiEngineAudio::aiEngineAudio(class aiEngineAudio *)
@@ -382,8 +389,8 @@ aiGoalAvoidPlayer.obj:
 	56B520	public: void aiGoalAvoidPlayer::Dump(void)
 	56B570	public: void aiGoalAvoidPlayer::ReplayDebug(void)
 	56B6D0	public: virtual void aiGoal::Update(void)
-	5B5EC0	const aiGoalAvoidPlayer::`vftable'
-	5B5ECC	const aiGoal::`vftable'
+	5B507D	const aiGoalAvoidPlayer::`vftable'
+	5B5089	const aiGoal::`vftable'
 aiGoalCollision.obj:
 	56F550	public: aiGoalCollision::aiGoalCollision(class aiRailSet *,class aiVehicleSpline *)
 	56F580	public: aiGoalCollision::~aiGoalCollision(void)
@@ -392,7 +399,7 @@ aiGoalCollision.obj:
 	56F5B0	public: virtual void aiGoalCollision::Update(void)
 	56F620	public: int aiGoalCollision::Context(void)
 	56F640	public: int aiGoalCollision::Priority(void)
-	5B5F1C	const aiGoalCollision::`vftable'
+	5B50D9	const aiGoalCollision::`vftable'
 aiGoalRandomDrive.obj:
 	56C0C0	public: aiGoalRandomDrive::aiGoalRandomDrive(class aiRailSet *,class aiVehicleSpline *)
 	56C180	public: aiGoalRandomDrive::~aiGoalRandomDrive(void)
@@ -413,7 +420,7 @@ aiGoalRandomDrive.obj:
 	56EE60	private: void aiGoalRandomDrive::ChangeLanes(void)
 	56F3C0	public: void aiGoalRandomDrive::Dump(void)
 	56F3F0	public: void aiGoalRandomDrive::ReplayDebug(void)
-	5B5EFC	const aiGoalRandomDrive::`vftable'
+	5B50B9	const aiGoalRandomDrive::`vftable'
 aiGoalRegainRail.obj:
 	56B6E0	public: aiGoalRegainRail::aiGoalRegainRail(class aiRailSet *,class aiVehicleAmbient *)
 	56B710	public: aiGoalRegainRail::~aiGoalRegainRail(void)
@@ -422,7 +429,7 @@ aiGoalRegainRail.obj:
 	56BD80	public: virtual void aiGoalRegainRail::Update(void)
 	56BF00	public: void aiGoalRegainRail::Dump(void)
 	56BF60	public: void aiGoalRegainRail::ReplayDebug(void)
-	5B5EE4	const aiGoalRegainRail::`vftable'
+	5B50A1	const aiGoalRegainRail::`vftable'
 aiIntersection.obj:
 	5499E0	public: aiIntersection::aiIntersection(int)
 	549A00	public: aiIntersection::~aiIntersection(void)
@@ -529,10 +536,18 @@ aiMap.obj:
 	53B870	public: void aiMap::TestProbes(int)
 	53C000	public: class aiPath * aiIntersection::Road(int)
 	53C030	public: CArrayList::CArrayList(void)
-	5B5768	const aiMap::`vftable'
-	6B4BEC	float _fCableCarUpdate
-	6AFFE0	float _fCopUpdate
-	6B2E10	class aiMap AIMAP
+	5B4925	const aiMap::`vftable'
+	6B228C	float _fSubwayUpdate
+	6B2290	float _fCableCarUpdate
+	6B2294	float _fCTFOppUpdate
+	6B2298	float _fPedUpdate
+	6B229C	float _fAmbientUpdate
+	6B22A0	float _fCopUpdate
+	6B22A8	int _nPedQty
+	6B22B0	class aiMap AIMAP
+	6B2484	float _fOppUpdate
+	6B2488	int _nAmbientQty
+	6B2494	float _fTotUpdate
 aiPath.obj:
 	543E40	public: aiPath::aiPath(int)
 	543EE0	public: aiPath::~aiPath(void)
@@ -616,10 +631,10 @@ aipedaudio.obj:
 	53CE70	public: static void aiPedAudio::SetCSVCatString(char *)
 	53CEA0	public: static void aiPedAudio::LoadNumFemaleChoices(char *)
 	53CEE0	public: static void aiPedAudio::LoadNumMaleChoices(char *)
-	5B5870	const aiPedAudio::`vftable'
-	6B3004	private: static int aiPedAudio::s_iFemaleFileNum
-	6B3014	private: static char * aiPedAudio::s_CSVCatString
-	6B3020	private: static int aiPedAudio::s_iMaleFileNum
+	5B4A2D	const aiPedAudio::`vftable'
+	6B24A4	private: static int aiPedAudio::s_iFemaleFileNum
+	6B24B4	private: static char * aiPedAudio::s_CSVCatString
+	6B24C0	private: static int aiPedAudio::s_iMaleFileNum
 aiPedestrian.obj:
 	54AFA0	public: aiPedestrian::aiPedestrian(void)
 	54B0C0	public: aiPedestrian::~aiPedestrian(void)
@@ -728,7 +743,7 @@ aiStuck.obj:
 	56FA20	public: virtual void aiStuck::Reset(void)
 	56FA30	public: int aiStuck::Pegged(void)
 	56FAA0	public: virtual void aiStuck::Update(void)
-	5B5F5C	const aiStuck::`vftable'
+	5B5119	const aiStuck::`vftable'
 aiSubway.obj:
 	5418D0	public: aiSubway::aiSubway(void)
 	5419F0	public: aiSubway::~aiSubway(void)
@@ -765,15 +780,15 @@ aiSubway.obj:
 	543D00	public: virtual void aiSubway::Position(class Vector3 &)
 	543D20	public: virtual class Matrix34 & aiSubway::GetMatrix(void)
 	543D30	public: virtual int aiSubway::CurrentRoadId(void)
-	5B5A4C	const aiSubway::`vftable'
-	5B5AA0	const aiSubwayInstance::`vftable'
+	5B4C09	const aiSubway::`vftable'
+	5B4C5D	const aiSubwayInstance::`vftable'
 aisubwayaudio.obj:
 	59D660	public: aiSubwayAudio::aiSubwayAudio(void)
 	59D680	public: virtual aiSubwayAudio::~aiSubwayAudio(void)
 	59D690	public: void aiSubwayAudio::Activate(int)
 	59D6D0	public: void aiSubwayAudio::Deactivate(int)
 	59D710	public: void aiSubwayAudio::Update(float)
-	5B8A74	const aiSubwayAudio::`vftable'
+	5B7C31	const aiSubwayAudio::`vftable'
 aiTrafficLight.obj:
 	53C040	public: aiTrafficLightSet::aiTrafficLightSet(class aiIntersection *)
 	53C180	public: void aiTrafficLightSet::SetFourWay(void)
@@ -784,9 +799,9 @@ aiTrafficLight.obj:
 	53C960	public: virtual void aiTrafficLightInstance::Draw(int)
 	53CA70	public: virtual void aiTrafficLightInstance::DrawGlow(void)
 	53CD50	public: virtual unsigned int aiTrafficLightInstance::SizeOf(void)
-	5B57B4	const aiTrafficLightInstance::`vftable'
-	5B5830	const aiTrafficLightSet::`vftable'
-	6B2FFC	private: static short aiTrafficLightSet::ObjCount
+	5B4971	const aiTrafficLightInstance::`vftable'
+	5B49ED	const aiTrafficLightSet::`vftable'
+	6B249C	private: static short aiTrafficLightSet::ObjCount
 aiVehicle.obj:
 	5561E0	public: aiVehicle::aiVehicle(void)
 	5561F0	public: aiVehicle::~aiVehicle(void)
@@ -796,8 +811,8 @@ aiVehicle.obj:
 	556250	public: virtual void aiVehicle::PreAvoid(class Vector3 const &,class Vector3 const &,float,class Vector3 &,class Vector3 &)
 	556850	public: virtual float aiVehicle::IsBlockingTarget(class Vector3 const &,class Vector3 const &,float,float)
 	556D00	public: virtual void aiVehicle::ReplayDebug(void)
-	5B5CF0	const aiVehicle::`vftable'
-	5B5D44	const aiObstacle::`vftable'
+	5B4EAD	const aiVehicle::`vftable'
+	5B4F01	const aiObstacle::`vftable'
 aiVehicleAmbient.obj:
 	551340	public: aiVehicleAmbient::aiVehicleAmbient(void)
 	551370	public: aiVehicleAmbient::~aiVehicleAmbient(void)
@@ -822,7 +837,7 @@ aiVehicleAmbient.obj:
 	551CA0	public: virtual void aiVehicleSpline::PlayHorn(float,float)
 	551CB0	public: virtual void aiVehicleSpline::StopVoice(void)
 	551CC0	public: virtual int aiVehicleAmbient::Type(void)
-	5B5BA4	const aiVehicleAmbient::`vftable'
+	5B4D61	const aiVehicleAmbient::`vftable'
 aiVehicleMGR.obj:
 	551D90	public: aiVehicleInstance::aiVehicleInstance(class aiVehicleSpline *,char *)
 	552010	private: bool aiVehicleInstance::InitBreakable(char const *,char const *,int)
@@ -868,10 +883,14 @@ aiVehicleMGR.obj:
 	554360	public: virtual vehWheelCheap::~vehWheelCheap(void)
 	5543A0	public: virtual aiVehicleData::~aiVehicleData(void)
 	5543B0	public: virtual class phInertialCS * aiVehicleActive::GetICS(void)
-	5B5C14	const aiVehicleInstance::`vftable'
-	5B5C7C	const aiVehicleActive::`vftable'
-	5B5CA4	const aiVehicleManager::`vftable'
-	6B31AC	public: static class aiVehicleManager * aiVehicleManager::Instance
+	5B4DD1	const aiVehicleInstance::`vftable'
+	5B4E39	const aiVehicleActive::`vftable'
+	5B4E61	const aiVehicleManager::`vftable'
+	6B264C	public: static class aiVehicleManager * aiVehicleManager::Instance
+	6B2650	class HashTable VehicleDataHash
+	6B2670	class HashTable NoDataWhined
+	6B268C	public: static float aiVehicleManager::FloatClock
+	6B2694	public: static int aiVehicleManager::SignalClock
 aiVehiclePhysics.obj:
 	5592A0	public: aiVehiclePhysics::aiVehiclePhysics(void)
 	559340	public: aiRouteNode::aiRouteNode(void)
@@ -941,7 +960,7 @@ aiVehiclePhysics.obj:
 	567C10	public: virtual void aiVehiclePhysics::Position(class Vector3 &)
 	567C40	public: virtual class Matrix34 & aiVehiclePhysics::GetMatrix(void)
 	567C50	public: virtual int aiVehiclePhysics::CurrentRoadId(void)
-	5B5D84	const aiVehiclePhysics::`vftable'
+	5B4F41	const aiVehiclePhysics::`vftable'
 aiVehiclePlayer.obj:
 	53F320	public: aiVehiclePlayer::aiVehiclePlayer(void)
 	53F340	public: aiVehiclePlayer::~aiVehiclePlayer(void)
@@ -964,7 +983,7 @@ aiVehiclePlayer.obj:
 	53F6C0	public: virtual float aiVehiclePlayer::RSideDistance(void)
 	53F6E0	public: virtual int aiVehiclePlayer::CurrentLane(void)
 	53F6F0	public: virtual int aiVehiclePlayer::CurrentRoadId(void)
-	5B58B4	const aiVehiclePlayer::`vftable'
+	5B4A71	const aiVehiclePlayer::`vftable'
 aiVehicleSpline.obj:
 	567DF0	public: aiVehicleSpline::aiVehicleSpline(void)
 	567EB0	public: aiVehicleSpline::~aiVehicleSpline(void)
@@ -975,6 +994,8 @@ aiVehicleSpline.obj:
 	5681C0	public: virtual int aiVehicleSpline::CurrentRoadIdx(class aiPath * *,bool * const,int *)
 	5683F0	public: virtual int aiVehicleSpline::CurrentRdVert(void)
 	568410	public: void aiVehicleSpline::UpdateObstacleMap(void)
+	5686E0	public: void aiVehicleSpline::SolvePositionAndOrientation(void)
+	5690C0	public: void aiVehicleSpline::SolveYPositionAndOrientation(void)
 	5696B0	public: int aiVehicleSpline::DetectPlayerForwardCollision(int)
 	5697B0	public: int aiVehicleSpline::DetectPlayerTargetPtCollision(int)
 	569930	public: int aiVehicleSpline::DetectPlayerCollision(int)
@@ -992,7 +1013,7 @@ aiVehicleSpline.obj:
 	56A4F0	public: virtual void aiVehicleSpline::DrawId(void)
 	56A500	public: virtual void aiVehicleSpline::ReplayDebug(void)
 	56A700	public: virtual int aiVehicleSpline::Type(void)
-	5B5E24	const aiVehicleSpline::`vftable'
+	5B4FE1	const aiVehicleSpline::`vftable'
 allocator.obj:
 	5766A0	public: static void memMemoryAllocator::LogAllocations(int)
 	5766B0	public: static class memMemoryAllocator * memMemoryAllocator::FindHeap(void *)
@@ -1012,8 +1033,8 @@ allocator.obj:
 	577020	public: bool memMemoryAllocator::CopyHeap(class memMemoryAllocator *)
 	577070	public: unsigned int memMemoryAllocator::CompareHeap(class memMemoryAllocator *)
 	577170	public: static void memMemoryAllocator::DisplayUsed(char const *)
-	6B46A8	private: static class memMemoryAllocator * memMemoryAllocator::Current
-	6B46AC	private: static class memMemoryAllocator * memMemoryAllocator::First
+	6B3B48	private: static class memMemoryAllocator * memMemoryAllocator::Current
+	6B3B4C	private: static class memMemoryAllocator * memMemoryAllocator::First
 animation.obj:
 	57CE60	public: crAnimation::crAnimation(int,int)
 	57CF20	private: crAnimation::crAnimation(void)
@@ -1039,7 +1060,7 @@ animation.obj:
 	57DA90	public: void crAnimation::Flip(void)
 	57DAC0	public: void crAnimation::GetBlendFrame(class crAnimFrame &,float)const 
 	57DBF0	public: void crAnimFrame::`default constructor closure'(void)
-	5B66D8	const crAnimation::`vftable'
+	5B5895	const crAnimation::`vftable'
 appcs.obj:
 	521F70	public: camAppCS::camAppCS(void)
 	522050	public: virtual camAppCS::~camAppCS(void)
@@ -1049,7 +1070,7 @@ appcs.obj:
 	522880	private: int camAppCS::DApproach(float &,float,float,float,float &,float)
 	5229D0	public: virtual void camAppCS::FileIO(class datParser &)
 	522B80	public: bool Vector3::IsEqual(class Vector3 const &)const 
-	5B547C	const camAppCS::`vftable'
+	5B4639	const camAppCS::`vftable'
 args.obj:
 	4C5BB0	public: static void datArgParser::Init(void)
 	4C5BC0	public: static void datArgParser::Init(int,char * *)
@@ -1062,15 +1083,15 @@ args.obj:
 	4C6210	public: static bool datArgParser::Get(char const *,unsigned int,float &)
 	4C6260	public: static bool datArgParser::Get(char const *,unsigned int,char const * *)
 	4C62A0	public: static int datArgParser::GetNum(char const *)
-	6A3C10	private: static class HashTable datArgParser::ArgHash
-	6A3C28	public: static char * * datArgParser::Argv
-	6A3C30	public: static int datArgParser::Argc
+	6A30B0	private: static class HashTable datArgParser::ArgHash
+	6A30C8	public: static char * * datArgParser::Argv
+	6A30D0	public: static int datArgParser::Argc
 armdata.obj:
 	5804C0	public: crArmData::crArmData(void)
 	580500	public: virtual void crArmData::Init(class crSkeletonData &,char)
 	580660	public: virtual void crArmData::MatchPose(class crSkeleton &,class crIKGoal &)const 
 	5806C0	public: virtual void crArmData::SolveIK(class crSkeleton &,class crIKGoal &)const 
-	5B6730	const crArmData::`vftable'
+	5B58ED	const crArmData::`vftable'
 ArrayList.obj:
 	543D40	public: CArrayList::~CArrayList(void)
 	543D50	public: void CArrayList::Append(int)
@@ -1089,9 +1110,9 @@ asset.obj:
 	4C5A10	public: static char const * datAssetManager::FileName(char const *)
 	4C5A40	public: static void datAssetManager::BaseName(char const *,char *,int)
 	4C5A80	public: static int datAssetManager::EnumFiles(char const *,void (*)(char const *,bool,void *),void *,bool)
-	5CE760	private: static bool datAssetManager::sm_IgnorePrefix
-	6A3B8C	private: static char * datAssetManager::sm_Path
-	6A3C0C	int assetDebug
+	5CDC00	private: static bool datAssetManager::sm_IgnorePrefix
+	6A302C	private: static char * datAssetManager::sm_Path
+	6A30AC	int assetDebug
 aud3dambientobject.obj:
 	5150A0	public: Aud3DAmbientObject::Aud3DAmbientObject(void)
 	5150E0	public: virtual Aud3DAmbientObject::~Aud3DAmbientObject(void)
@@ -1124,7 +1145,7 @@ aud3dambientobject.obj:
 	515BA0	private: void Aud3DAmbientObject::UpdateEcho(void)
 	515BB0	private: void Aud3DAmbientObject::UpdateEcho(struct tagAud3DAmbientSoundData * *,int)
 	515BE0	public: void Aud3DAmbientObject::Update(float)
-	5B5020	const Aud3DAmbientObject::`vftable'
+	5B41DD	const Aud3DAmbientObject::`vftable'
 aud3dambobjcontainer.obj:
 	513710	public: Aud3DAmbObjContainer::Aud3DAmbObjContainer(void)
 	513720	public: Aud3DAmbObjContainer::~Aud3DAmbObjContainer(void)
@@ -1169,7 +1190,7 @@ aud3dobject.obj:
 	5125A0	private: class Vector3 * Aud3DObject::GetClosestPositionPtr(class Matrix34 * *,int)
 	512620	private: float Aud3DObject::CalcPseudoDistToClosestHead(class Matrix34 * *,class Vector3 *,int)
 	5126A0	private: float Aud3DObject::CalcPseudoDistToHead(class Matrix34 *,class Vector3 *)
-	5B4FD4	const Aud3DObject::`vftable'
+	5B4191	const Aud3DObject::`vftable'
 aud3dobjectmanager.obj:
 	50F360	public: Aud3DObjectManager::Aud3DObjectManager(int)
 	50F440	public: virtual Aud3DObjectManager::~Aud3DObjectManager(void)
@@ -1195,8 +1216,8 @@ aud3dobjectmanager.obj:
 	510000	public: class Matrix34 * * Aud3DObjectManager::GetRightHeadPtrPtr(void)
 	510020	public: void Aud3DObjectManager::SetLeftHeadPtr(class Matrix34 *,int)
 	510040	public: void Aud3DObjectManager::SetRightHeadPtr(class Matrix34 *,int)
-	5B4F60	const Aud3DObjectManager::`vftable'
-	6B1494	class Aud3DObjectManager * AUD3DOBJMGRPTR
+	5B411D	const Aud3DObjectManager::`vftable'
+	6B0934	class Aud3DObjectManager * AUD3DOBJMGRPTR
 aud3dsamplewrapper.obj:
 	5139A0	public: Aud3DSampleWrapper::Aud3DSampleWrapper(char *,int,unsigned long)
 	513AE0	public: Aud3DSampleWrapper::Aud3DSampleWrapper(int,int,unsigned long)
@@ -1263,7 +1284,7 @@ audcreaturecontainer.obj:
 	510CF0	public: void AudCreatureContainer::PlayAvoidanceReaction(float)
 	510D20	public: bool AudCreatureContainer::LoadVoices(char *,char *)
 	510F50	public: static void AudCreatureContainer::LoadNumFileChoices(char *,int *)
-	5B4FA4	const AudCreatureContainer::`vftable'
+	5B4161	const AudCreatureContainer::`vftable'
 audcreatureimpact.obj:
 	512F10	public: AudCreatureImpact::AudCreatureImpact(void)
 	512F40	public: AudCreatureImpact::AudCreatureImpact(class AudCreatureImpact *)
@@ -1344,7 +1365,7 @@ audio.obj:
 	4F9090	public: void AudioOptions::ToggleAmbient(void)
 	4F90D0	public: void AudioOptions::LoadUIMusicCSV(char *)
 	4F91C0	public: void AudioOptions::FocusDescription(int,int)
-	5B40A4	const AudioOptions::`vftable'
+	5B3261	const AudioOptions::`vftable'
 audspeech.obj:
 	510090	public: AudSpeech::AudSpeech(bool)
 	510120	public: virtual AudSpeech::~AudSpeech(void)
@@ -1387,7 +1408,7 @@ axle.obj:
 	4D9B20	public: virtual void vehAxle::Update(void)
 	4D9CA0	public: virtual void vehAxle::FileIO(class datParser &)
 	4D9D20	public: virtual char * vehAxle::GetClassName(void)
-	5B33A4	const vehAxle::`vftable'
+	5B2561	const vehAxle::`vftable'
 banger.obj:
 	4415C0	public: virtual int dgBangerInstance::ComputeLod(float,float)
 	4415E0	public: virtual void dgBangerInstance::Draw(int)
@@ -1433,11 +1454,12 @@ banger.obj:
 	442AD0	public: virtual void dgUnhitBangerInstance::ImpactCB(class dgHitBangerInstance *)
 	442AE0	public: virtual unsigned int dgUnhitYBangerInstance::SizeOf(void)
 	442AF0	public: virtual unsigned int dgUnhitMtxBangerInstance::SizeOf(void)
-	5B179C	const dgUnhitMtxBangerInstance::`vftable'
-	5B1814	const dgUnhitYBangerInstance::`vftable'
-	5B188C	const dgBangerManager::`vftable'
-	5B18C0	const dgHitBangerInstance::`vftable'
-	627678	protected: static class dgBangerManager * dgBangerManager::Instance
+	5B0959	const dgUnhitMtxBangerInstance::`vftable'
+	5B09D1	const dgUnhitYBangerInstance::`vftable'
+	5B0A49	const dgBangerManager::`vftable'
+	5B0A7D	const dgHitBangerInstance::`vftable'
+	626B18	protected: static class dgBangerManager * dgBangerManager::Instance
+	626B1C	public: static class gfxTexture * dgBangerInstance::DefaultGlowTexture
 base.obj:
 	4C8200	public: virtual Base::~Base(void)
 basecs.obj:
@@ -1449,7 +1471,8 @@ basecs.obj:
 	521E60	public: virtual void camBaseCS::ForceMatrixDelta(class Vector3 const &)
 	521EA0	public: virtual void camBaseCS::FileIO(class datParser &)
 	521F30	public: virtual void camBaseCS::AfterLoad(void)
-	5B5438	const camBaseCS::`vftable'
+	5B45F5	const camBaseCS::`vftable'
+	5D38C0	public: static float camBaseCS::sm_cameraFar
 birth.obj:
 	45ECE0	public: asBirthRule::asBirthRule(void)
 	45EDB0	public: virtual char const * asBirthRule::GetDirName(void)
@@ -1462,7 +1485,7 @@ birth.obj:
 	45FBF0	public: virtual asBirthRule::~asBirthRule(void)
 	45FC00	public: void datParser::AddValue(char const *,int *,class datCallback *)
 	45FC20	public: virtual char * asBirthRule::GetClassName(void)
-	5B1C00	const asBirthRule::`vftable'
+	5B0DBD	const asBirthRule::`vftable'
 bm_button.obj:
 	4EE6F0	public: UIBMButton::UIBMButton(void)
 	4EE790	public: virtual UIBMButton::~UIBMButton(void)
@@ -1488,7 +1511,7 @@ bm_button.obj:
 	4EF620	private: void UIBMButton::PlaySound(void)
 	4EF690	public: virtual void UIBMButton::Enable(void)
 	4EF6B0	public: virtual void UIBMButton::Disable(void)
-	5B3D04	const UIBMButton::`vftable'
+	5B2EC1	const UIBMButton::`vftable'
 bm_label.obj:
 	4ED4D0	public: UIBMLabel::UIBMLabel(void)
 	4ED540	public: virtual UIBMLabel::~UIBMLabel(void)
@@ -1502,8 +1525,8 @@ bodydata.obj:
 	57E9F0	public: virtual crBodyDataBase::~crBodyDataBase(void)
 	57EA00	public: crBodyData::crBodyData(class crSkeletonData &)
 	57EB80	public: virtual crBodyData::~crBodyData(void)
-	5B6714	const crBodyDataBase::`vftable'
-	5B6718	const crBodyData::`vftable'
+	5B58D1	const crBodyDataBase::`vftable'
+	5B58D5	const crBodyData::`vftable'
 bone.obj:
 	57CB20	public: crBone::crBone(void)
 	57CB50	public: void crBone::Transform(class Matrix34 *)
@@ -1563,12 +1586,13 @@ bound.obj:
 	4DA6E0	public: void vehBound::Init(void)
 	4DA700	public: virtual void vehBound::SetFriction(float)
 	4DA710	public: virtual void vehBound::SetElasticity(float)
-	5B2044	const dgBoundGeometry::`vftable'
-	5B20A0	const dgBoundBox::`vftable'
-	5B20FC	const dgBoundHotdog::`vftable'
-	5B2140	const dgBoundSphere::`vftable'
-	5B25F8	const phBound::`vftable'
-	5B3418	const vehBound::`vftable'
+	5B1201	const dgBoundGeometry::`vftable'
+	5B125D	const dgBoundBox::`vftable'
+	5B12B9	const dgBoundHotdog::`vftable'
+	5B12FD	const dgBoundSphere::`vftable'
+	5B17B5	const phBound::`vftable'
+	5B25D5	const vehBound::`vftable'
+	6607E0	private: static float phBound::PhysicsTime
 boundbox.obj:
 	479ED0	public: phBoundBox::phBoundBox(void)
 	47A020	public: phBoundBox::phBoundBox(class Vector3 const &)
@@ -1603,8 +1627,22 @@ boundbox.obj:
 	4800A0	protected: bool phBoundBox::TestProbeSlave(class phSegment &,class phIntersectionPoint *,long *,float)const 
 	4805B0	public: static bool phBoundBox::ProbeVsBox(class Vector3 const &,class phSegment &,class phIntersectionPoint *,long *,float)
 	480AC0	public: void Vector3::Negate(class Vector3 const &)
-	5B2408	const phBoundBox::`vftable'
-	5B2460	const phBoundPolygonal::`vftable'
+	5B15C5	const phBoundBox::`vftable'
+	5B161D	const phBoundPolygonal::`vftable'
+	660480	private: static class Vector3 * phBoundBox::TrandFaceNormals
+	6604A4	private: static float phBoundBox::BestTime
+	6604A8	private: static int phBoundBox::NumImpacts
+	6604B0	public: static class Vector3 const * const phBoundBox::CornerNormals
+	660510	private: static int (* phBoundBox::FaceDotsExact)[3]
+	660534	private: static float phBoundBox::BestDepth
+	660538	private: static int (* phBoundBox::FaceDots)[3]
+	660560	private: static class Vector3 * phBoundBox::Corners
+	6605F0	public: static class Vector3 const * const phBoundBox::UnitCorners
+	660650	public: static class Vector3 const * const phBoundBox::EdgeNormals
+	6606E0	public: static class Vector3 const * const phBoundBox::FaceNormals
+	660728	private: static char (* phBoundBox::EdgeChecks)[12]
+	6607B8	private: static float phBoundBox::MaxTime
+	6607BC	private: static float (* phBoundBox::FaceDotFloats)[3]
 boundgeom.obj:
 	4855E0	public: phBoundGeometry::phBoundGeometry(void)
 	485620	public: phBoundGeometry::~phBoundGeometry(void)
@@ -1624,8 +1662,8 @@ boundgeom.obj:
 	486C69	public: bool phBoundGeometry::OverlapRegion(class Vector3 const *,int,float,float)
 	486D39	public: bool phBoundGeometry::GhostSection(class phBoundGeometry const *,class Vector3 const *,int,float,float)
 	4871A0	public: virtual class phMaterial const * phBoundGeometry::GetMaterial(int)const 
-	5B2550	const phBoundGeometry::`vftable'
-	5B25AC	const datBaseTokenizer::`vftable'
+	5B170D	const phBoundGeometry::`vftable'
+	5B1769	const datBaseTokenizer::`vftable'
 boundhotdog.obj:
 	480AE0	public: phBoundHotdog::phBoundHotdog(void)
 	480B20	public: phBoundHotdog::phBoundHotdog(float,float)
@@ -1650,7 +1688,7 @@ boundhotdog.obj:
 	484080	public: bool phBoundHotdog::Load(char const *)
 	484420	public: void Vector3::AddScaled(class Vector3 const &,class Vector3 const &,float)
 	484450	public: virtual class phMaterial const * phBoundHotdog::GetMaterial(int)const 
-	5B24C0	const phBoundHotdog::`vftable'
+	5B167D	const phBoundHotdog::`vftable'
 boundpolygonal.obj:
 	487760	protected: static void phBoundPolygonal::BackupDispByPenetration(class Vector3 &,class Vector3 const &,float)
 	487840	public: float phBoundPolygonal::MaxDot(class Vector3 const &,class Matrix34 const &,class Vector3 &)const 
@@ -1682,6 +1720,7 @@ boundpolygonal.obj:
 	48B450	public: virtual int phBoundPolygonal::TestEdge(class phSegment &,class phIntersection *,int)const 
 	48B590	public: void phBoundPolygonal::GetAllSegments(float,struct phBoundPolygonal::DispSegment *,struct phBoundPolygonal::Segment *,class Matrix34 const &,class Matrix34 const &,float,class Vector3 const &,unsigned char *,class Vector4 *,int &,int &)const 
 	48B7A0	public: virtual int phBoundPolygonal::TestBoundPolyPolyUseDotSmall(class phBoundPolygonal const *,class phColliderBase *,class Matrix34 const *,class Matrix34 const *,class Matrix34 const *,class Matrix34 const *,class phIntersection *,int *,float,class Vector3 const &,bool)const 
+	6607E4	protected: static float phBoundPolygonal::ImpactPenetration
 boundsphere.obj:
 	484460	public: phBoundSphere::phBoundSphere(void)
 	484490	public: phBoundSphere::phBoundSphere(float)
@@ -1699,7 +1738,7 @@ boundsphere.obj:
 	4853E0	public: virtual bool phBoundSphere::TestSphere(class Vector3 const &,float,class Vector3 &,class Vector3 &,float &)const 
 	4854B0	public: virtual bool phBoundSphere::TestSphere(class Vector3 const &,float,class phImpactBase &)const 
 	4855D0	public: virtual class phMaterial const * phBoundSphere::GetMaterial(int)const 
-	5B250C	const phBoundSphere::`vftable'
+	5B16C9	const phBoundSphere::`vftable'
 boundterrain.obj:
 	48C150	public: phBoundTerrain::phBoundTerrain(void)
 	48C1D0	public: phBoundTerrain::~phBoundTerrain(void)
@@ -1723,14 +1762,15 @@ boundterrain.obj:
 	48F440	public: int phBoundTerrain::FindImpactsHotdogToTerrain(class phBoundHotdog const *,class Matrix34 const *,class Matrix34 const *,class phColliderBase *,class phColliderBase *,class phImpactBase *,int,class Vector3 const &,class Vector3 const &)const 
 	4901F0	public: static void phBoundTerrain::PackNormal(unsigned int &,class Vector4 const &)
 	490280	public: static void phBoundTerrain::UnpackNormal(class Vector4 &,unsigned int)
-	5B264C	const phBoundTerrain::`vftable'
+	5B1809	const phBoundTerrain::`vftable'
+	6607E8	protected: static bool phBoundTerrain::HotEdgesDefault
 boundterrainlocal.obj:
 	4902F0	public: phBoundTerrainLocal::phBoundTerrainLocal(void)
 	490310	public: int phBoundTerrainLocal::TestBoundTerrainPoly(class phBoundPolygonal const *,class Matrix34 const *,class Matrix34 const *,class Matrix34 const *,class phColliderBase *,class phColliderBase *,class phIntersection *,class phIntersection *,int,int *,int *,class Vector3 const &,bool)const 
 	4903D0	public: int phBoundTerrainLocal::TestBoundTerrainEdgesVsPoly(class phBoundPolygonal const *,class phColliderBase *,class Matrix34 const *,class Matrix34 const *,class phIntersection *,int,int *)const 
 	4903F0	public: int phBoundTerrainLocal::TestBoundPolyTerrain(class phBoundPolygonal const *,class phColliderBase *,class Matrix34 const *,class Matrix34 const *,class Matrix34 const *,class phIntersection *,int,int *,class Vector3 const *,bool)const 
 	490400	public: int phBoundTerrainLocal::FindImpactsHotdogToTerrainLocal(class phBoundHotdog const *,class Matrix34 const *,class Matrix34 const *,class phColliderBase *,class phColliderBase *,class phImpactBase *,int,class Vector3 const &,class Vector3 const &)const 
-	5B26AC	const phBoundTerrainLocal::`vftable'
+	5B1869	const phBoundTerrainLocal::`vftable'
 breakable.obj:
 	4D8530	public: vehBreakable::vehBreakable(class modStatic * *,class Matrix34 &,int,int,int)
 	4D8580	public: vehBreakableMgr::vehBreakableMgr(void)
@@ -1764,16 +1804,15 @@ bridge.obj:
 	578160	public: class gizBridge * gizBridgeMgr::GetBridges(int)
 	578180	public: void gizBridgeMgr::AddProximityTrigger(class Vector3 *)
 	578250	public: virtual unsigned int gizBridge::SizeOf(void)
-	5B6294	const gizBridge::`vftable'
-	5B630C	const gizBridgeMgr::`vftable'
+	5B5451	const gizBridge::`vftable'
+	5B54C9	const gizBridgeMgr::`vftable'
+	6B3B50	class Vector3 Offset
 bridgeaudio.obj:
 	579D00	public: mmBridgeAudio::mmBridgeAudio(void)
 	579D20	public: virtual mmBridgeAudio::~mmBridgeAudio(void)
 	579D30	public: void mmBridgeAudio::Activate(int)
 	579D70	public: void mmBridgeAudio::Deactivate(int)
-	5B6568	const mmBridgeAudio::`vftable'
-bsearch.obj:
-	583C8D	_bsearch
+	5B5725	const mmBridgeAudio::`vftable'
 button.obj:
 	4ECDB0	public: UIButton::UIButton(void)
 	4ECE50	public: virtual UIButton::~UIButton(void)
@@ -1789,7 +1828,7 @@ button.obj:
 	4ED190	public: int UIButton::TestHit(float,float)
 	4ED1D0	public: virtual void UIButton::Enable(void)
 	4ED1F0	public: virtual void UIButton::Disable(void)
-	5B39B8	const UIButton::`vftable'
+	5B2B75	const UIButton::`vftable'
 callback.obj:
 	4C7A40	public: datCallback::datCallback(void)
 	4C7A50	public: datCallback::datCallback(void (Base::*)(void),class Base *)
@@ -1799,7 +1838,7 @@ callback.obj:
 	4C7AF0	public: datCallback::datCallback(void (*)(void *),void *)
 	4C7B20	public: datCallback::datCallback(void (*)(void *,void *),void *)
 	4C7B50	public: void datCallback::Call(void *)
-	6A3D10	class datCallback NullCallback
+	6A31B0	class datCallback NullCallback
 camera.obj:
 	4A2270	public: asUnderlay::asUnderlay(void)
 	4A2280	public: virtual asUnderlay::~asUnderlay(void)
@@ -1828,8 +1867,8 @@ camera.obj:
 	4A3210	public: void asCamera::SetAmbient(class Vector3 const &)
 	4A3220	public: void asCamera::SetMonochrome(int)
 	4A3230	private: void asCamera::Regen(void)
-	5B2C78	const asUnderlay::`vftable'
-	5B2C80	const asCamera::`vftable'
+	5B1E35	const asUnderlay::`vftable'
+	5B1E3D	const asCamera::`vftable'
 caraudio.obj:
 	4DB810	public: vehCarAudio::vehCarAudio(class vehCarSim *,class vehCarDamage *,char const *,bool,bool)
 	4DB890	public: virtual vehCarAudio::~vehCarAudio(void)
@@ -1862,7 +1901,7 @@ caraudio.obj:
 	4DC730	public: class AudImpact * vehCarAudio::GetAudImpactPtr(void)
 	4DC740	public: static void vehCarAudio::InitStatics(void)
 	4DC750	public: static void vehCarAudio::DeallocateStatics(void)
-	5B3498	const vehCarAudio::`vftable'
+	5B2655	const vehCarAudio::`vftable'
 caraudiocontainer.obj:
 	4D0C80	public: static void vehCarAudioContainer::SetSirenCSVName(char const *)
 	4D0CB0	public: static void vehCarAudioContainer::RegisterTypes(char const *)
@@ -1899,20 +1938,20 @@ caraudiocontainer.obj:
 	4D19C0	public: void vehCarAudioContainer::Reset(void)
 	4D1A00	public: static bool vehCarAudioContainer::IsSemiOrBus(char const *)
 	4D1A70	public: static bool vehCarAudioContainer::IsPolice(char const *)
-	6AFF34	private: static int vehCarAudioContainer::s_iNumPoliceNames
-	6AFF38	private: static int vehCarAudioContainer::s_iNumSemiNames
-	6AFF40	private: static char * vehCarAudioContainer::s_acSirenCSVName
-	6AFFA0	private: static bool vehCarAudioContainer::s_bTypesRegistered
-	6AFFA1	private: static bool vehCarAudioContainer::s_bAlwaysNitro
-	6AFFA4	private: static char * * vehCarAudioContainer::s_ppSemiName
-	6AFFA8	private: static char * * vehCarAudioContainer::s_ppPoliceName
+	6AF3D4	private: static int vehCarAudioContainer::s_iNumPoliceNames
+	6AF3D8	private: static int vehCarAudioContainer::s_iNumSemiNames
+	6AF3E0	private: static char * vehCarAudioContainer::s_acSirenCSVName
+	6AF440	private: static bool vehCarAudioContainer::s_bTypesRegistered
+	6AF441	private: static bool vehCarAudioContainer::s_bAlwaysNitro
+	6AF444	private: static char * * vehCarAudioContainer::s_ppSemiName
+	6AF448	private: static char * * vehCarAudioContainer::s_ppPoliceName
 carcs.obj:
 	521470	public: camCarCS::camCarCS(void)
 	521490	public: virtual camCarCS::~camCarCS(void)
 	5214A0	public: void camCarCS::Init(class vehCar *,char *)
 	5214E0	public: virtual void camCarCS::FileIO(class datParser &)
 	521520	public: virtual void camBaseCS::MakeActive(void)
-	5B53B0	const camCarCS::`vftable'
+	5B456D	const camCarCS::`vftable'
 card2d.obj:
 	5928B0	public: Card2D::Card2D(void)
 	5928D0	public: void Card2D::Init(class asCamera *,float,float,float,float,float)
@@ -1922,7 +1961,7 @@ card2d.obj:
 	592A80	public: virtual void Card2D::Update(void)
 	592A90	private: virtual void Card2D::Cull(void)
 	592C80	public: virtual Card2D::~Card2D(void)
-	5B8908	const Card2D::`vftable'
+	5B7AC5	const Card2D::`vftable'
 cardamage.obj:
 	4CA380	public: vehCarDamage::vehCarDamage(void)
 	4CA530	public: virtual vehCarDamage::~vehCarDamage(void)
@@ -1940,12 +1979,12 @@ cardamage.obj:
 	4CB400	public: virtual void vehCarDamage::FileIO(class datParser &)
 	4CB640	public: virtual char * vehCarDamage::GetClassName(void)
 	4CB650	public: virtual float vehCarDamage::GetDamageModifier(class phCollider *)
-	5B2F30	const vehCarDamage::`vftable'
-	5CEE50	private: static float vehCarDamage::RelaxTime
-	5CEE54	private: static float vehCarDamage::ParticleMultiplier
-	5CEE58	private: static bool vehCarDamage::bWobble
-	6AFED4	private: static class asBirthRule * vehCarDamage::EngineSmokeRule
-	6AFED8	private: static int vehCarDamage::EngineSmokeRuleRef
+	5B20ED	const vehCarDamage::`vftable'
+	5CE2F0	private: static float vehCarDamage::RelaxTime
+	5CE2F4	private: static float vehCarDamage::ParticleMultiplier
+	5CE2F8	private: static bool vehCarDamage::bWobble
+	6AF374	private: static class asBirthRule * vehCarDamage::EngineSmokeRule
+	6AF378	private: static int vehCarDamage::EngineSmokeRuleRef
 carmodel.obj:
 	4CCF20	public: vehCarModel::vehCarModel(void)
 	4CCF80	public: vehCarModel::~vehCarModel(void)
@@ -1976,7 +2015,7 @@ carmodel.obj:
 	4CF050	public: void vehCarModel::SetVisible(bool)
 	4CF070	public: bool vehCarModel::GetVisible(void)
 	4CF080	public: virtual void vehCarModel::DrawReflected(float)
-	5B2FB8	const vehCarModel::`vftable'
+	5B2175	const vehCarModel::`vftable'
 carsim.obj:
 	4CB660	public: vehCarSim::vehCarSim(void)
 	4CB8E0	public: virtual vehCarSim::~vehCarSim(void)
@@ -2003,14 +2042,14 @@ carsim.obj:
 	4CCEF0	public: virtual vehSuspension::~vehSuspension(void)
 	4CCF00	public: virtual vehAero::~vehAero(void)
 	4CCF10	public: virtual char * vehCarSim::GetClassName(void)
-	5B2F7C	const vehCarSim::`vftable'
-	5CEF3C	float MetricFactor
+	5B2139	const vehCarSim::`vftable'
+	5CE3DC	float MetricFactor
 ccintro.obj:
 	502D40	public: CrashCourseIntro::CrashCourseIntro(int)
 	502E80	public: virtual CrashCourseIntro::~CrashCourseIntro(void)
 	502E90	public: virtual void CrashCourseIntro::PreSetup(void)
 	502EB0	public: virtual void CrashCourseIntro::PostSetup(void)
-	5B469C	const CrashCourseIntro::`vftable'
+	5B3859	const CrashCourseIntro::`vftable'
 cd.obj:
 	432F70	public: mmCDPlayer::mmCDPlayer(void)
 	433000	public: void mmCDPlayer::Init(class mmHUD *)
@@ -2041,8 +2080,8 @@ cd.obj:
 	5A6EF0	public: bool audCD::SetPitch(float)
 	5A6F00	public: bool audCD::SetPan(float)
 	5A6F10	public: bool audCD::PauseResume(bool)
-	5B1174	const mmCDPlayer::`vftable'
-	5B5180	const CDMan::`vftable'
+	5B0331	const mmCDPlayer::`vftable'
+	5B433D	const CDMan::`vftable'
 cdobject.obj:
 	5A6F20	public: void audCDObject::Init(void)
 	5A6FD0	public: int audCDObject::GetFramesBetween(struct _cd_position_ *,struct _cd_position_ *)
@@ -2078,14 +2117,14 @@ cfilestream.obj:
 	518E70	[thunk]:public: virtual long __stdcall CFileStream::QueryInterface`adjustor{4}' (struct _GUID const &,void * *)
 	518E80	[thunk]:public: virtual unsigned long __stdcall CFileStream::AddRef`adjustor{4}' (void)
 	518E90	[thunk]:public: virtual unsigned long __stdcall CFileStream::Release`adjustor{4}' (void)
-	5B5074	const CFileStream::`vftable'{for `IDirectMusicGetLoader'}
-	5B5084	const CFileStream::`vftable'{for `IStream'}
-	5B50BC	const IDirectMusicGetLoader::`vftable'
+	5B4231	const CFileStream::`vftable'{for `IDirectMusicGetLoader'}
+	5B4241	const CFileStream::`vftable'{for `IStream'}
+	5B4279	const IDirectMusicGetLoader::`vftable'
 cityinfo.obj:
 	52A540	public: mmCityInfo::mmCityInfo(void)
 	52A560	public: virtual mmCityInfo::~mmCityInfo(void)
 	52A570	public: int mmCityInfo::Load(char *)
-	5B5554	const mmCityInfo::`vftable'
+	5B4711	const mmCityInfo::`vftable'
 citylevel.obj:
 	443290	public: cityTimeWeatherLighting::cityTimeWeatherLighting(void)
 	443300	public: void cityTimeWeatherLighting::ComputeAmbientLightLevels(void)
@@ -2132,23 +2171,25 @@ citylevel.obj:
 	447290	public: void cityLevel::EnableSky(bool)
 	4472A0	public: void cityLevel::EnablePVS(bool)
 	4472F0	public: virtual bool lvlLevel::ClampToWorld(class Vector3 &)
-	5B19A8	const cityLevel::`vftable'
-	5B1A04	const dgRoadDecalInstance::`vftable'
-	5B1A80	const datAsciiTokenizer::`vftable'
-	5C5720	bool sm_PerRoomLighting
-	5C5721	bool sm_LightInstances
-	5C5723	bool sm_EnableEnvMaps
-	5C5724	unsigned int sm_FogColor
-	5C5728	public: static int cityLevel::sm_LightQuality
-	6287D0	int sm_WarpCount
-	628918	unsigned short * sm_FirstWarp
-	627700	private: static int cityLevel::sm_LastPvsRoom
-	629928	private: static class lvlSDL cityLevel::SDL
-	629E68	struct __unnamed * sm_WarpList
-	62AE68	private: static unsigned char * cityLevel::sm_PvsBuffer
-	62B070	bool sm_EnablePVS
-	62B074	unsigned char * * sm_PVS
-	62B079	bool LAME_WHEELS
+	5B0B65	const cityLevel::`vftable'
+	5B0BC1	const dgRoadDecalInstance::`vftable'
+	5B0C3D	const datAsciiTokenizer::`vftable'
+	5C4BC0	bool sm_PerRoomLighting
+	5C4BC1	bool sm_LightInstances
+	5C4BC3	bool sm_EnableEnvMaps
+	5C4BC4	unsigned int sm_FogColor
+	5C4BC8	public: static int cityLevel::sm_LightQuality
+	626BB0	unsigned short sm_CurrentTag
+	626BB4	unsigned short * sm_CheckTag
+	627C70	int sm_WarpCount
+	627DB8	unsigned short * sm_FirstWarp
+	626BA0	private: static int cityLevel::sm_LastPvsRoom
+	628DC8	private: static class lvlSDL cityLevel::SDL
+	629308	struct __unnamed * sm_WarpList
+	62A308	private: static unsigned char * cityLevel::sm_PvsBuffer
+	62A510	bool sm_EnablePVS
+	62A514	unsigned char * * sm_PVS
+	62A519	bool LAME_WHEELS
 citylist.obj:
 	524160	public: mmCityList::mmCityList(void)
 	524180	public: virtual mmCityList::~mmCityList(void)
@@ -2162,9 +2203,10 @@ citylist.obj:
 	524330	public: void mmCityList::Load(char *)
 	524420	public: void mmCityList::Print(void)
 	524460	bool isCityInfoFile(char const *)
+	5244C0	void LoadCityCB(char const *,bool,void *)
 	5244F0	public: void mmCityList::LoadAll(void)
-	5B5508	const mmCityList::`vftable'
-	6B1CA0	class mmCityList * CityListPtr
+	5B46C5	const mmCityList::`vftable'
+	6B1140	class mmCityList * CityListPtr
 cityrec.obj:
 	528750	public: mmPlayerRecord::mmPlayerRecord(void)
 	5287A0	public: virtual mmPlayerRecord::~mmPlayerRecord(void)
@@ -2186,8 +2228,8 @@ cityrec.obj:
 	529580	public: int mmPlayerCityRecord::GetNumRaces(int)
 	5295E0	public: unsigned long mmPlayerCityRecord::GetPassedMask(int)
 	529640	private: long mmPlayerCityRecord::GetFileOffset(int,int)
-	5B553C	const mmPlayerCityRecord::`vftable'
-	6B1CD4	public: static int mmPlayerRecord::SizeOf
+	5B46F9	const mmPlayerCityRecord::`vftable'
+	6B1174	public: static int mmPlayerRecord::SizeOf
 cmemstream.obj:
 	518EA0	public: CMemStream::CMemStream(class CLoader *)
 	518EF0	public: CMemStream::~CMemStream(void)
@@ -2211,8 +2253,8 @@ cmemstream.obj:
 	519260	[thunk]:public: virtual long __stdcall CMemStream::QueryInterface`adjustor{4}' (struct _GUID const &,void * *)
 	519270	[thunk]:public: virtual unsigned long __stdcall CMemStream::AddRef`adjustor{4}' (void)
 	519280	[thunk]:public: virtual unsigned long __stdcall CMemStream::Release`adjustor{4}' (void)
-	5B50CC	const CMemStream::`vftable'{for `IDirectMusicGetLoader'}
-	5B50DC	const CMemStream::`vftable'{for `IStream'}
+	5B4289	const CMemStream::`vftable'{for `IDirectMusicGetLoader'}
+	5B4299	const CMemStream::`vftable'{for `IStream'}
 collide.obj:
 	531600	public: virtual int mmCollideFF::Init(struct IDirectInputDevice2A *)
 	5317B0	public: virtual int mmCollideFF::SetValues(float,float)
@@ -2256,6 +2298,7 @@ colliderbase.obj:
 	46EAC0	public: void phColliderBase::ApplyGravity(void)
 	46EB00	public: void phColliderBase::ApplyAirResistance(float,class Vector3 const &,class phBound const *)
 	46EDA0	public: void Matrix34::Transform(class Vector3 const &,class Vector3 &)const 
+	6603C8	protected: static class Matrix34 const phColliderBase::IdentityMtx
 colliderjointed.obj:
 	46D3E0	public: phColliderJointed::phColliderJointed(void)
 	46D410	public: static void phColliderJointed::InitArray(class phColliderJointed * const,int)
@@ -2267,7 +2310,7 @@ colliderjointed.obj:
 	46D560	public: virtual void phColliderJointed::Contact(class Vector3 const &,class phContact const *)
 	46D580	public: virtual void phColliderJointed::GetInvMassMatrix(class Vector3 const &,class Matrix34 &,int)const 
 	46D5F0	public: virtual void phColliderJointed::GetInvMassMatrix(class Vector3 const &,class Vector3 const &,class Matrix34 &,int)const 
-	5B2194	const phColliderJointed::`vftable'
+	5B1351	const phColliderJointed::`vftable'
 collision.obj:
 	474030	public: static bool phCollision::SphereApplyCenterForceToPoly(class phForceSphere const *,class phColliderBase &,class phBoundPolygonal const *,class phColliderBase &)
 	4746F0	public: static void phCollision::SphereApplyCenterForceToSphere(class phForceSphere const *,class phColliderBase &,class phBoundSphere const *,class phColliderBase &)
@@ -2284,6 +2327,8 @@ collision.obj:
 	491860	public: class Vector3 Vector3::operator-(class Vector3 const &)const 
 	4918A0	public: class Vector3 Vector3::operator/(float)const 
 	4918E0	class Vector3 operator*(float,class Vector3 const &)
+	5C6ACC	public: static float phBoundCollision::Penetration
+	5C6AD0	public: static float phBoundCollision::PenetrationBarelyMoved
 collisionprim.obj:
 	4925D0	public: static bool phCollisionPrim::SphereToPolygonal(class Vector3 const &,float,class phBoundPolygonal const *,class Vector3 &,class Vector3 &,float &)
 	492770	public: static bool phCollisionPrim::SphereToPolygonal(class Vector3 const &,float,class phBoundPolygonal const *,class Matrix34 const &,class Vector3 &,class Vector3 &,float &)
@@ -2320,8 +2365,8 @@ compcity.obj:
 	59EBE0	public: virtual void mmCompBase::Highlight(class mmTextNode *,int)
 	59EBF0	public: virtual void mmCompBase::Box(int,class mmTextNode *,int)
 	59EC00	public: virtual void mmCompBase::SetGeometry(float,float,float,float)
-	5B8ADC	const mmCompCity::`vftable'
-	5B8B3C	const mmCompBase::`vftable'
+	5B7C99	const mmCompCity::`vftable'
+	5B7CF9	const mmCompBase::`vftable'
 compdrec.obj:
 	59F330	public: mmCompDRecord::mmCompDRecord(void)
 	59F370	public: virtual mmCompDRecord::~mmCompDRecord(void)
@@ -2336,7 +2381,7 @@ compdrec.obj:
 	59F7B0	public: virtual void mmCompDRecord::SetBltXY(float,float)
 	59F7F0	public: virtual void mmCompDRecord::Cull(void)
 	59F8B0	public: virtual void mmCompDRecord::DisableBlt(void)
-	5B8C64	const mmCompDRecord::`vftable'
+	5B7E21	const mmCompDRecord::`vftable'
 comproster.obj:
 	59F8C0	public: mmCompRoster::mmCompRoster(void)
 	59F940	public: virtual mmCompRoster::~mmCompRoster(void)
@@ -2357,7 +2402,7 @@ comproster.obj:
 	59FE60	public: void mmCompRoster::SetColor(char *)
 	59FE70	public: void mmCompRoster::SetCar(char *)
 	59FEB0	public: void mmCompRoster::SetTeam(int)
-	5B8CC4	const mmCompRoster::`vftable'
+	5B7E81	const mmCompRoster::`vftable'
 comprpl.obj:
 	59EC50	public: mmCompReplay::mmCompReplay(void)
 	59EC70	public: virtual mmCompReplay::~mmCompReplay(void)
@@ -2372,7 +2417,7 @@ comprpl.obj:
 	59EDF0	public: virtual void mmCompReplay::Box(int,class mmTextNode *,int)
 	59EE20	public: virtual void mmCompReplay::SetGeometry(float,float,float,float)
 	59EE50	public: virtual void mmCompReplay::Cull(void)
-	5B8B9C	const mmCompReplay::`vftable'
+	5B7D59	const mmCompReplay::`vftable'
 comprrec.obj:
 	59EE90	public: mmCompRaceRecord::mmCompRaceRecord(void)
 	59EED0	public: virtual mmCompRaceRecord::~mmCompRaceRecord(void)
@@ -2386,7 +2431,7 @@ comprrec.obj:
 	59F1E0	public: void mmCompRaceRecord::SelectIfRaceType(int,int)
 	59F220	public: virtual void mmCompRaceRecord::SetPosition(class mmTextNode *,int,float)
 	59F2C0	public: virtual void mmCompRaceRecord::Cull(void)
-	5B8BFC	const mmCompRaceRecord::`vftable'
+	5B7DB9	const mmCompRaceRecord::`vftable'
 compscroll.obj:
 	4EB050	public: UICompositeScroll::UICompositeScroll(void)
 	4EB140	public: virtual UICompositeScroll::~UICompositeScroll(void)
@@ -2411,7 +2456,7 @@ compscroll.obj:
 	4EBDF0	public: void UICompositeScroll::SetHighlightComp(void)
 	4EBE90	public: float UICompositeScroll::GetHeight(void)
 	4EBEB0	public: void UICompositeScroll::SetPosition(int)
-	5B3884	const UICompositeScroll::`vftable'
+	5B2A41	const UICompositeScroll::`vftable'
 contact.obj:
 	46EEA0	public: static void phContact::DisableContacts(void)
 	46EEB0	public: static void phContact::SetContactPenetrationScale(float)
@@ -2423,6 +2468,15 @@ contact.obj:
 	46F410	public: bool phContact::CalcContactForce(class phImpact const *,class Vector3 const &,class Vector3 const &,class Vector3 const &,class Vector3 *,class Matrix34 *,float *,float,float)
 	4700C0	public: void phContact::SwapAB(void)
 	45CD00	public: void Vector3::operator-=(class Vector3 const &)
+	5C6400	public: static float phContact::ContactPenetrationScale
+	6603F8	public: static float phContact::Penetration
+	6603FC	float NominalPeneRoot
+	660400	float DampCoef
+	660404	float newCompPerp
+	660408	class Matrix34 LastA
+	660438	class Matrix34 LastB
+	66046C	class phColliderBase * lastCollA
+	660470	class phContact * debugPtr
 contactmgr.obj:
 	4701B0	public: phContactMgr::phContactMgr(void)
 	470220	public: phContactMgr::~phContactMgr(void)
@@ -2462,6 +2516,8 @@ contactmgr.obj:
 	473F00	public: void phContactMgr::SetCMOversampleTime(float)
 	473F20	public: long phContactMgr::CalcContactHash(int,int,int,long,long)
 	474000	public: void Vector3::SubtractScaled(class Vector3 const &,float)
+	660474	public: static float phContactMgr::LastSecs
+	660478	public: static float phContactMgr::LastOverSampleSecs
 control.obj:
 	501850	void FocusThis(void)
 	501860	public: ControlSetup::ControlSetup(int)
@@ -2525,7 +2581,7 @@ control.obj:
 	5A0C80	public: int audControl::GetPriority(void)
 	5A0C90	public: void audControl::StopPCEchoBuffers(void)
 	5A0CF0	public: void audControl::SetVolPCEchoBuffers(float)
-	5B45A4	const ControlSetup::`vftable'
+	5B3761	const ControlSetup::`vftable'
 controlbase.obj:
 	50D4C0	public: ControlBase::ControlBase(void)
 	50D4D0	public: ControlBase::~ControlBase(void)
@@ -2544,7 +2600,7 @@ controlwidget.obj:
 	4EC480	public: void UIControlWidget::DisableField(void)
 	4EC500	public: virtual void UIControlWidget::TurnOn(void)
 	4EC510	public: virtual void UIControlWidget::TurnOff(void)
-	5B38F0	const UIControlWidget::`vftable'
+	5B2AAD	const UIControlWidget::`vftable'
 convexpoly.obj:
 	496F10	public: static int phConvexPoly::ConvexPolyIntersect(int,class Vector2 const *,int,class Vector2 const *,struct phConvexPoly::Data *)
 	497630	public: static void phConvexPoly::PrecomputeRays(int,class Vector2 const *,class Vector2 *,float *)
@@ -2580,8 +2636,8 @@ crash.obj:
 	503F70	public: void CrashCourse::IncRaceName(void)
 	504010	public: void CrashCourse::DecRaceName(void)
 	504080	public: void CrashCourse::SetVehicleNext(bool)
-	5B46E4	const ccStatus::`vftable'
-	5B4718	const CrashCourse::`vftable'
+	5B38A1	const ccStatus::`vftable'
+	5B38D5	const CrashCourse::`vftable'
 crc.obj:
 	52A8F0	unsigned long UpdateCrc(unsigned char *,unsigned int)
 csv.obj:
@@ -2607,7 +2663,9 @@ ctrlcus.obj:
 	5028D0	public: virtual void ControlCustom::ResetDefaultAction(void)
 	5028F0	public: virtual void ControlCustom::DoneAction(void)
 	502900	public: virtual void ControlCustom::CancelAction(void)
-	5B45FC	const ControlCustom::`vftable'
+	5B37B9	const ControlCustom::`vftable'
+ctype.obj:
+	5DBFF8	__ctype
 cullable.obj:
 	4A3440	public: virtual void asCullable::Cull(void)
 cullmgr.obj:
@@ -2621,8 +2679,8 @@ cullmgr.obj:
 	4A1600	public: virtual void asCullManager::DeclareCullable2D(class asCullable *)
 	4A1640	public: virtual void asCullManager::DeclareCullable2DFG(class asCullable *)
 	4A1680	public: void asCullManager::DeclareBitmap(class asCullable *,class gfxBitmap *)
-	5B2C24	const asCullManager::`vftable'
-	661784	protected: static class asCullManager * asCullManager::Instance
+	5B1DE1	const asCullManager::`vftable'
+	660C24	protected: static class asCullManager * asCullManager::Instance
 cwarray.obj:
 	4EF6D0	public: UICWArray::UICWArray(void)
 	4EF7A0	public: virtual UICWArray::~UICWArray(void)
@@ -2646,7 +2704,7 @@ cwarray.obj:
 	4F01D0	public: void UICWArray::LoadCFG(void)
 	4F0220	public: void UICWArray::DefaultCFG(void)
 	4F0250	public: void UICWArray::DebugForceSetting(void)
-	5B3D68	const UICWArray::`vftable'
+	5B2F25	const UICWArray::`vftable'
 d3dpipe.obj:
 	4A91A0	private: static long __stdcall gfxPipeline::gfxEnumZ(struct _DDPIXELFORMAT *,void *)
 	4A91F0	private: static long __stdcall gfxPipeline::gfxEnumTexs(struct _DDPIXELFORMAT *,void *)
@@ -2696,22 +2754,22 @@ d3dpipe.obj:
 	4ABE00	bool gfxAutoDetect(bool *)
 	4AC820	void gfxSafeMode(void)
 	4AC870	void gfxApplySettings(void)
-	5B2D08	_IID_IDirect3DBladeDevice
-	683130	struct gfxInterface * gfxInterfaces
-	6844B0	int gfxMinScreenWidth
-	6844B4	bool g_VisualizeZ
-	6830E8	void (* gfxLostCallback)(void)
-	6844C0	int gfxInterfaceCount
-	6844C4	bool g_Tex565
-	6844C8	int gfxInterfaceChoice
-	6844CC	int gfxMinScreenHeight
-	6844D0	bool g_Tex555
-	6844F4	private: static class gfxTexture const * const gfxPipeline::m_RenderTarget
-	6844F8	bool useNativeVBs
-	684500	bool sm_UseInternal
-	684501	bool useHWTnL
-	68451D	bool novblank
-	684520	public: static struct gfxVertexBuffer * gfxVertexBuffer::sm_First
+	5B1EC5	_IID_IDirect3DBladeDevice
+	6825D0	struct gfxInterface * gfxInterfaces
+	683950	int gfxMinScreenWidth
+	683954	bool g_VisualizeZ
+	682588	void (* gfxLostCallback)(void)
+	683960	int gfxInterfaceCount
+	683964	bool g_Tex565
+	683968	int gfxInterfaceChoice
+	68396C	int gfxMinScreenHeight
+	683970	bool g_Tex555
+	683994	private: static class gfxTexture const * const gfxPipeline::m_RenderTarget
+	683998	bool useNativeVBs
+	6839A0	bool sm_UseInternal
+	6839A1	bool useHWTnL
+	6839BD	bool novblank
+	6839C0	public: static struct gfxVertexBuffer * gfxVertexBuffer::sm_First
 damage.obj:
 	5345B0	public: mmDamage::mmDamage(void)
 	5345C0	public: mmDamage::~mmDamage(void)
@@ -2743,10 +2801,11 @@ dash.obj:
 	431B80	public: virtual asLinearCS::~asLinearCS(void)
 	431B90	public: virtual RadialGauge::~RadialGauge(void)
 	431C10	public: mmSlidingGauge::~mmSlidingGauge(void)
+	43F480	private: void gfxRenderState::CheckSet(bool &,bool)
 	431C20	public: virtual char * mmExternalView::GetClassNameA(void)
 	431C30	public: virtual char * mmDashView::GetClassNameA(void)
-	5B1080	const mmDashView::`vftable'
-	5B10B8	const mmExternalView::`vftable'
+	5B023D	const mmDashView::`vftable'
+	5B0275	const mmExternalView::`vftable'
 data.obj:
 	4405D0	public: int dgBangerData::LoadEntry(char *)
 	440600	public: virtual char const * dgBangerData::GetDirName(void)
@@ -2765,10 +2824,10 @@ data.obj:
 	441520	public: virtual char * dgBangerData::GetClassName(void)
 	441560	public: virtual dgBangerData::~dgBangerData(void)
 	4415B0	public: virtual char * dgBangerDataManager::GetClassName(void)
-	5B1700	const dgBangerDataManager::`vftable'
-	5B1734	const ptxGlassBirthRules::`vftable'
-	5B1768	const dgBangerData::`vftable'
-	627670	protected: static class dgBangerDataManager * dgBangerDataManager::Instance
+	5B08BD	const dgBangerDataManager::`vftable'
+	5B08F1	const ptxGlassBirthRules::`vftable'
+	5B0925	const dgBangerData::`vftable'
+	626B10	protected: static class dgBangerDataManager * dgBangerDataManager::Instance
 debuglog.obj:
 	4C7BF0	void DebugLogInit(bool)
 	4C7C50	void DebugLogShutdown(void)
@@ -2794,9 +2853,9 @@ dirsnd.obj:
 	5A5BB0	public: void DirSnd::SetBitDepth(int)
 	5A5BD0	public: char * * DirSnd::GetDeviceNames(void)
 	5A5C00	public: unsigned int DirSnd::GetNum3DHallBufs(void)
-	5B8D24	const DirSnd::`vftable'
-	5DE340	struct tag_fd * aOutputFormats
-	6B4C2C	class DirSnd * DSGlobalPtr
+	5B7EE1	const DirSnd::`vftable'
+	5DD7E0	struct tag_fd * aOutputFormats
+	6B40CC	class DirSnd * DSGlobalPtr
 dlg_city2.obj:
 	4F9AE0	public: Dialog_City2::Dialog_City2(int,float,float,float,float,char *)
 	4F9E10	public: virtual Dialog_City2::~Dialog_City2(void)
@@ -2806,12 +2865,12 @@ dlg_city2.obj:
 	4F9EB0	public: void Dialog_City2::CancelCB(void)
 	4F9EE0	public: void Dialog_City2::DoneCB(void)
 	4F9F80	public: void Dialog_City2::SetCurrentCity(int)
-	5B4148	const Dialog_City2::`vftable'
+	5B3305	const Dialog_City2::`vftable'
 dlg_ctrl.obj:
 	4FE4C0	public: Dialog_ControlAssign::Dialog_ControlAssign(int,float,float,float,float,char *)
 	4FE5D0	public: virtual Dialog_ControlAssign::~Dialog_ControlAssign(void)
 	4FE5E0	public: virtual void Dialog_ControlAssign::PreSetup(void)
-	5B4474	const Dialog_ControlAssign::`vftable'
+	5B3631	const Dialog_ControlAssign::`vftable'
 dlg_drec.obj:
 	4FC870	public: Dialog_DriverRec::Dialog_DriverRec(int,float,float,float,float,char *)
 	4FCD00	public: virtual Dialog_DriverRec::~Dialog_DriverRec(void)
@@ -2822,7 +2881,7 @@ dlg_drec.obj:
 	4FD300	public: void Dialog_DriverRec::SetRecordPosition(int)
 	4FD320	public: void Dialog_DriverRec::SetSortState(void)
 	4FD380	public: void Dialog_DriverRec::SetCityState(void)
-	5B4354	const Dialog_DriverRec::`vftable'
+	5B3511	const Dialog_DriverRec::`vftable'
 dlg_eject.obj:
 	4F9340	public: Dialog_Eject::Dialog_Eject(int,float,float,float,float,char *)
 	4F9520	public: virtual Dialog_Eject::~Dialog_Eject(void)
@@ -2837,7 +2896,7 @@ dlg_eject.obj:
 	4F99F0	public: void Dialog_Eject::SetBootCB(class datCallback)
 	4F9A10	public: int Dialog_Eject::FindRosterName(char const *)
 	4F9A80	public: int Dialog_Eject::FindRosterName(unsigned long)
-	5B4100	const Dialog_Eject::`vftable'
+	5B32BD	const Dialog_Eject::`vftable'
 dlg_hoff.obj:
 	4FBA70	public: Dialog_HallOfFame::Dialog_HallOfFame(int,float,float,float,float,char *)
 	4FBFC0	public: virtual Dialog_HallOfFame::~Dialog_HallOfFame(void)
@@ -2847,39 +2906,39 @@ dlg_hoff.obj:
 	4FC600	public: void Dialog_HallOfFame::SortByCity(void)
 	4FC620	public: void Dialog_HallOfFame::SetSortState(void)
 	4FC6A0	public: void Dialog_HallOfFame::InitRaceRecord(void)
-	5B4308	const Dialog_HallOfFame::`vftable'
+	5B34C5	const Dialog_HallOfFame::`vftable'
 dlg_host.obj:
 	4FAD20	public: Dialog_Host::Dialog_Host(int,float,float,float,float,char *)
 	4FAF40	public: virtual Dialog_Host::~Dialog_Host(void)
 	4FAF50	public: virtual void Dialog_Host::PreSetup(void)
 	4FAF90	public: void Dialog_Host::PasswordCallback(void)
 	4FAFA0	public: void Dialog_Host::Clear(void)
-	5B422C	const Dialog_Host::`vftable'
+	5B33E9	const Dialog_Host::`vftable'
 dlg_msg.obj:
 	4FD3D0	public: Dialog_Message::Dialog_Message(int,float,float,float,float,char *)
 	4FD4F0	public: void Dialog_Message::Init(int,char *,char *)
 	4FD560	public: virtual Dialog_Message::~Dialog_Message(void)
 	4FD570	public: virtual void Dialog_Message::PreSetup(void)
-	5B439C	const Dialog_Message::`vftable'
+	5B3559	const Dialog_Message::`vftable'
 dlg_newp.obj:
 	4FD5B0	public: Dialog_NewPlayer::Dialog_NewPlayer(int,float,float,float,float,char *)
 	4FD910	public: virtual Dialog_NewPlayer::~Dialog_NewPlayer(void)
 	4FD920	public: void Dialog_NewPlayer::EnterNewPlayer(void)
 	4FD930	public: virtual void Dialog_NewPlayer::PreSetup(void)
-	5B43E4	const Dialog_NewPlayer::`vftable'
+	5B35A1	const Dialog_NewPlayer::`vftable'
 dlg_password.obj:
 	4FB010	public: Dialog_Password::Dialog_Password(int,float,float,float,float,char *)
 	4FB1A0	public: virtual Dialog_Password::~Dialog_Password(void)
 	4FB1B0	public: virtual void Dialog_Password::PreSetup(void)
 	4FB1C0	public: void Dialog_Password::PasswordCallback(void)
-	5B4274	const Dialog_Password::`vftable'
+	5B3431	const Dialog_Password::`vftable'
 dlg_redit.obj:
 	4FA050	public: Dialog_ReplayEdit::Dialog_ReplayEdit(int,float,float,float,float,char *)
 	4FA1E0	public: virtual Dialog_ReplayEdit::~Dialog_ReplayEdit(void)
 	4FA1F0	public: virtual void Dialog_ReplayEdit::PreSetup(void)
 	4FA200	public: void Dialog_ReplayEdit::ReplayDescCallback(void)
 	4FA210	public: void Dialog_ReplayEdit::SetDesc(char *)
-	5B4190	const Dialog_ReplayEdit::`vftable'
+	5B334D	const Dialog_ReplayEdit::`vftable'
 dlg_renv.obj:
 	4FB200	public: Dialog_RaceEnvironment::Dialog_RaceEnvironment(int,float,float,float,float,char *)
 	4FB8D0	public: virtual Dialog_RaceEnvironment::~Dialog_RaceEnvironment(void)
@@ -2888,7 +2947,7 @@ dlg_renv.obj:
 	4FB9A0	public: void Dialog_RaceEnvironment::SetMultiRaceOptions(int)
 	4FB9E0	public: void Dialog_RaceEnvironment::DoneCallback(void)
 	4FBA30	public: void Dialog_RaceEnvironment::CancelCallback(void)
-	5B42C0	const Dialog_RaceEnvironment::`vftable'
+	5B347D	const Dialog_RaceEnvironment::`vftable'
 dlg_replay.obj:
 	4FA2B0	public: Dialog_Replay::Dialog_Replay(int,float,float,float,float,char *)
 	4FA6F0	public: virtual Dialog_Replay::~Dialog_Replay(void)
@@ -2907,7 +2966,7 @@ dlg_replay.obj:
 	4FAB50	bool isReplayFile(char const *)
 	4FABC0	void LoadDlgReplayCB(char const *,bool,void *)
 	4FAC70	public: void Dialog_Replay::LoadAll(void)
-	5B41E4	const Dialog_Replay::`vftable'
+	5B33A1	const Dialog_Replay::`vftable'
 dlg_serial.obj:
 	4FD990	public: Dialog_Serial::Dialog_Serial(int,float,float,float,float,char *)
 	4FE340	public: virtual Dialog_Serial::~Dialog_Serial(void)
@@ -2915,14 +2974,14 @@ dlg_serial.obj:
 	4FE3B0	public: void Dialog_Serial::IPAddressCallback(void)
 	4FE3C0	public: void Dialog_Serial::BuildComs(void)
 	4FE480	public: struct NETCOMMPACK * Dialog_Serial::GetCommPack(void)
-	5B442C	const Dialog_Serial::`vftable'
+	5B35E9	const Dialog_Serial::`vftable'
 dlg_tcpip.obj:
 	4FE620	public: Dialog_TCPIP::Dialog_TCPIP(int,float,float,float,float,char *)
 	4FE7B0	public: virtual Dialog_TCPIP::~Dialog_TCPIP(void)
 	4FE7C0	public: virtual void Dialog_TCPIP::PreSetup(void)
 	4FE7D0	public: void Dialog_TCPIP::IPAddressCallback(void)
 	4FE7E0	public: void Dialog_TCPIP::SetIPAddress(char *)
-	5B44BC	const Dialog_TCPIP::`vftable'
+	5B3679	const Dialog_TCPIP::`vftable'
 dmusicmanager.obj:
 	5173F0	public: DMusicManager::DMusicManager(void)
 	517400	public: DMusicManager::~DMusicManager(void)
@@ -2982,7 +3041,7 @@ dof.obj:
 	597080	public: void asDofCS::SetTime(float,float,int)
 	5970F0	public: virtual void asDofCS::Update(void)
 	597750	public: void asDofCS::AddWidgets(class Bank *)
-	5B89F0	const asDofCS::`vftable'
+	5B7BAD	const asDofCS::`vftable'
 drivetrain.obj:
 	4D9D60	public: vehDrivetrain::vehDrivetrain(void)
 	4D9DD0	public: void vehDrivetrain::Init(class vehCarSim *)
@@ -2994,10 +3053,10 @@ drivetrain.obj:
 	4D9E90	public: virtual void vehDrivetrain::Update(void)
 	4DA570	public: virtual void vehDrivetrain::FileIO(class datParser &)
 	4DA600	public: virtual char * vehDrivetrain::GetClassName(void)
-	5B33D8	const vehDrivetrain::`vftable'
-	5CFB1C	public: static float vehDrivetrain::diffRatioMax
-	5CFB20	public: static float vehDrivetrain::diffRatioMaxHighSpeed
-	5CFB24	public: static float vehDrivetrain::diffRatioHighSpeedLevel
+	5B2595	const vehDrivetrain::`vftable'
+	5CEFBC	public: static float vehDrivetrain::diffRatioMax
+	5CEFC0	public: static float vehDrivetrain::diffRatioMaxHighSpeed
+	5CEFC4	public: static float vehDrivetrain::diffRatioHighSpeedLevel
 dropdown.obj:
 	4F1DA0	public: mmDropDown::mmDropDown(void)
 	4F1E20	public: virtual mmDropDown::~mmDropDown(void)
@@ -3014,7 +3073,7 @@ dropdown.obj:
 	4F2770	public: float mmDropDown::GetYmin(void)
 	4F2780	public: float mmDropDown::GetW(void)
 	4F2790	public: float mmDropDown::GetH(void)
-	5B3ED8	const mmDropDown::`vftable'
+	5B3095	const mmDropDown::`vftable'
 ebola.obj:
 	4026A0	bool FirstRunEula(void)
 	402780	void ebolaPlayMovie(char *)
@@ -3045,7 +3104,7 @@ effect.obj:
 	5315D0	public: virtual int mmEffectFF::Play(void)
 	5315E0	public: virtual int mmEffectFF::Stop(void)
 	5315F0	public: virtual int mmEffectFF::SetValues(float,float)
-	5B55E4	const mmEffectFF::`vftable'
+	5B47A1	const mmEffectFF::`vftable'
 effectbase.obj:
 	5A74E0	public: struct IDirectSoundBuffer * EffectBase::CreateDSoundBuffer(unsigned long,struct IDirectSoundBuffer *)
 	5A7590	public: short EffectBase::OriginalBufferPlaying(short)
@@ -3062,7 +3121,7 @@ engine.obj:
 	4D8F30	public: virtual void vehEngine::Update(void)
 	4D9240	public: virtual void vehEngine::FileIO(class datParser &)
 	4D9310	public: virtual char * vehEngine::GetClassName(void)
-	5B32F4	const vehEngine::`vftable'
+	5B24B1	const vehEngine::`vftable'
 engineaudio.obj:
 	4DD8B0	public: vehEngineAudio::vehEngineAudio(void)
 	4DD8C0	public: virtual vehEngineAudio::~vehEngineAudio(void)
@@ -3114,9 +3173,9 @@ event.obj:
 	4A20F0	public: virtual eqEventMonitor::~eqEventMonitor(void)
 	4A2110	public: virtual void eqEventMonitor::Mouse(void *,int,int,int,int,int,int,int)
 	4A2190	public: virtual void eqEventMonitor::Keyboard(void *,int,int,int,int)
-	5B2C68	const eqEventHandler::`vftable'
-	5B2C6C	const eqEventMonitor::`vftable'
-	661788	public: static class eqEventHandler * eqEventHandler::SuperQ
+	5B1E25	const eqEventHandler::`vftable'
+	5B1E29	const eqEventMonitor::`vftable'
+	660C28	public: static class eqEventHandler * eqEventHandler::SuperQ
 eventq.obj:
 	4A3450	public: eqEventQ::eqEventQ(int)
 	4A34D0	public: virtual eqEventQ::~eqEventQ(void)
@@ -3128,7 +3187,10 @@ eventq.obj:
 	4BA980	public: static bool ioEventQueue::Peek(struct ioEvent &,int &)
 	4BA9D0	public: static void ioEventQueue::Queue(enum ioEvent::ioEventType,int,int,int)
 	4BAA50	public: static void ioEventQueue::Command(void *)
-	5B2CE8	const eqEventQ::`vftable'
+	5B1EA5	const eqEventQ::`vftable'
+	6A2908	private: static int ioEventQueue::m_Tail
+	6A2910	private: static struct ioEvent * ioEventQueue::Q
+	6A2B10	private: static int ioEventQueue::m_Head
 feedback.obj:
 	4D56C0	public: vehFeedback::vehFeedback(void)
 	4D5740	public: virtual vehFeedback::~vehFeedback(void)
@@ -3145,7 +3207,9 @@ feedback.obj:
 	4D5910	public: virtual int vehFeedback::ClearAllSamples(bool)
 	4D5980	public: virtual float vehFeedback::GetNextUnit(int)
 	4D5A80	public: virtual int vehFeedback::Update(void)
-	5B3164	const vehFeedback::`vftable'
+	5B2305	public: static struct vehFeedback::SampleRec const vehFeedback::sm_CollisionSmallFeedback
+	5B2315	public: static struct vehFeedback::SampleRec const vehFeedback::sm_CollisionLargeFeedback
+	5B2321	const vehFeedback::`vftable'
 ferry.obj:
 	579260	public: gizFerry::gizFerry(void)
 	5792D0	public: gizFerry::~gizFerry(void)
@@ -3163,8 +3227,8 @@ ferry.obj:
 	579910	private: void gizFerryMgr::ApplyTuning(void)
 	579A00	public: virtual void gizFerry::Draw(int)
 	579A10	public: virtual unsigned int gizFerry::SizeOf(void)
-	5B6488	const gizFerry::`vftable'
-	5B6500	const gizFerryMgr::`vftable'
+	5B5645	const gizFerry::`vftable'
+	5B56BD	const gizFerryMgr::`vftable'
 file.obj:
 	4CA1B0	int coreRawOpenFile(char const *,bool)
 	4CA1F0	int coreRawCreateFile(char const *)
@@ -3173,7 +3237,7 @@ file.obj:
 	4CA270	int coreRawReadFile(int,void *,int)
 	4CA2A0	int coreRawCloseFile(int)
 	4CA2C0	int coreRawEnumFiles(char const *,void (*)(char const *,bool,void *),void *)
-	5CEE28	struct coreFileMethods coreFileStandard
+	5CE2C8	struct coreFileMethods coreFileStandard
 fileio.obj:
 	597790	public: asFileIO::asFileIO(void)
 	5977A0	public: virtual asFileIO::~asFileIO(void)
@@ -3183,7 +3247,7 @@ fileio.obj:
 	597970	protected: virtual char const * asFileIO::GetDirName(void)
 	5979B0	protected: virtual void asFileIO::FileIO(class datParser &)
 	5979C0	protected: virtual char const * asFileIO::GetClassName(void)
-	5B8A24	const asFileIO::`vftable'
+	5B7BE1	const asFileIO::`vftable'
 filesystem.obj:
 	5A6930	public: class audFileSystem * audFileSystem::Create(class audManager *)
 	5A6960	public: void audFileSystem::Init(void)
@@ -3218,9 +3282,10 @@ fixed.obj:
 	467A60	public: virtual int lvlFixedMatrix::IsVisible(class gfxViewport const &)
 	467AB0	public: virtual class Matrix34 const & lvlFixedMatrix::GetMatrix(class Matrix34 &)
 	467AC0	public: virtual void lvlFixedMatrix::SetMatrix(class Matrix34 const &)
-	5B1E18	const lvlFixedAny::`vftable'
-	5B1E80	const lvlFixedRotY::`vftable'
-	5B1EE8	const lvlFixedMatrix::`vftable'
+	5B0FD5	const lvlFixedAny::`vftable'
+	5B103D	const lvlFixedRotY::`vftable'
+	5B10A5	const lvlFixedMatrix::`vftable'
+	655240	public: static bool lvlFixedAny::sm_EnableBackfacing
 flare.obj:
 	59BD80	public: ltFlare::ltFlare(void)
 	59BDB0	public: void ltFlare::Random(void)
@@ -3229,6 +3294,12 @@ flare.obj:
 	59BFA0	public: void ltLensFlare::DrawBegin(void)
 	59C0C0	public: void ltLensFlare::DrawEnd(void)
 	59C1C0	public: void ltLensFlare::Draw(class Vector3 &,class Vector3 &,float)
+	6B404C	bool OldLightingState
+	6B4050	enum gfxBlendFunc OldDestBlendFunc
+	6B4018	enum gfxBlendSet OldBlendSet
+	6B4058	enum gfxCullMode OldCullMode
+	6B405C	enum gfxBlendFunc OldSrcBlendFunc
+	6B4060	bool OldZTestState
 font.obj:
 	4B1090	void gfxDrawFont(class Vector4 const &,char const *,struct gfxFontInfo const &)
 	4B11C0	void gfxDrawFont(int,int,char const *,struct gfxFontInfo const &)
@@ -3238,7 +3309,7 @@ font.obj:
 	4B1280	void gfxDrawFont(int,int,char const *)
 	4B12D0	void gfxReleaseFont(void)
 	4B1330	void gfxComputeFontExtents(int &,int &,char const *,struct gfxFontInfo const &)
-	5CD530	struct gfxFontInfo SYSFONT
+	5CC9D0	struct gfxFontInfo SYSFONT
 frame.obj:
 	57DC00	float * sAcquireBuffer(int)
 	57DC50	bool sIsBuffer(float *)
@@ -3262,8 +3333,6 @@ frame.obj:
 	57E250	public: void crAnimFrame::Merge(class crAnimFrame const &,float)
 	57E2E0	public: void crAnimFrame::Zero(void)
 	57E300	public: void crAnimFrame::Pose(class crSkeleton &,bool)
-	585118	___InternalCxxFrameHandler
-	58545F	___FrameUnwindToState
 friction.obj:
 	531C20	public: virtual int mmFrictionFF::Init(struct IDirectInputDevice2A *)
 	531D30	public: virtual int mmFrictionFF::SetValues(float,float)
@@ -3313,7 +3382,8 @@ game.obj:
 	415940	class gizParkedCarMgr * init_gizmo_mgr(class mmGame *,char const *,char const *)
 	415400	class gizBridgeMgr * init_gizmo_mgr(class mmGame *,char const *,char const *)
 	4155C0	class gizTrainMgr * init_gizmo_mgr(class mmGame *,char const *,char const *)
-	5B0808	const mmGame::`vftable'
+	5AF9C5	const mmGame::`vftable'
+	5C30A0	unsigned int * IconColor
 gameman.obj:
 	4029E0	public: mmGameManager::mmGameManager(void)
 	402E30	public: virtual void mmGameManager::Reset(void)
@@ -3328,8 +3398,8 @@ gameman.obj:
 	403340	public: virtual void asNode::AfterLoad(void)
 	403350	public: virtual void asNode::BeforeSave(void)
 	403360	public: virtual char * asNode::GetClassNameA(void)
-	5B0670	const mmGameManager::`vftable'
-	5E0D08	private: static class mmGameManager * mmGameManager::Instance
+	5AF82D	const mmGameManager::`vftable'
+	5E01A8	private: static class mmGameManager * mmGameManager::Instance
 gamesingle.obj:
 	433A60	public: mmGameSingle::mmGameSingle(void)
 	433A90	public: virtual mmGameSingle::~mmGameSingle(void)
@@ -3345,7 +3415,7 @@ gamesingle.obj:
 	433CB0	protected: bool mmGameSingle::UpdateRewards(void)
 	433F20	public: virtual void mmGameSingle::UpdateDebugKeyInput(int)
 	433F30	public: mmRewardRecord::~mmRewardRecord(void)
-	5B11B8	const mmGameSingle::`vftable'
+	5B0375	const mmGameSingle::`vftable'
 gauge.obj:
 	43E710	public: RadialGauge::RadialGauge(void)
 	43E7A0	public: void RadialGauge::Init(class modStatic *,class modShader * *,class Vector3,float const *,float const *,float)
@@ -3367,9 +3437,9 @@ gauge.obj:
 	43F280	public: void mmSpeedIndicator::Init(class mmExternalView *,class vehCarSim *)
 	43F330	public: void mmSpeedIndicator::Draw(void)
 	480AA0	public: void Vector3::Set(class Vector3 const &)
-	43F480	private: void gfxRenderState::CheckSet(unsigned char &,unsigned char)
-	5B14BC	const RadialGauge::`vftable'
-	62762C	private: static bool RadialGauge::bDebugPivot
+	4B2CC0	private: void gfxRenderState::CheckSet(unsigned char &,unsigned char)
+	5B0679	const RadialGauge::`vftable'
+	626ACC	private: static bool RadialGauge::bDebugPivot
 geometry.obj:
 	4C1E80	void ComputeBoundSphere(int,float const * const,unsigned int,class Vector4 &)
 	4C1ED0	void ComputeBoundInfo(int,float const * const,unsigned int,class Vector3 *,class Vector3 *,class Vector3 *,float *)
@@ -3415,10 +3485,10 @@ gettex.obj:
 	4B31D0	void gfxFreeTexture(class gfxTexture *)
 	4B3210	class gfxBitmap * gfxGetBitmap(char const *,bool,bool)
 	4B32D0	void gfxFreeBitmap(class gfxBitmap *)
-	5CD680	class gfxImage * (* gfxPrepareImage)(class gfxImage *,char const *,bool)
-	6857A0	class HashTable TexHash
-	6857B8	class HashTable BitmapHash
-	6857D4	float gfxLoadImageTime
+	5CCB20	class gfxImage * (* gfxPrepareImage)(class gfxImage *,char const *,bool)
+	684C40	class HashTable TexHash
+	684C58	class HashTable BitmapHash
+	684C74	float gfxLoadImageTime
 gfxtranslate.obj:
 	4A3710	class gfxBitmap * nodeGetBitmap(char const *,bool,bool)
 gizmoinst.obj:
@@ -3429,7 +3499,7 @@ gizmoinst.obj:
 	579E60	public: virtual void gizInstance::SetMatrix(class Matrix34 const &)
 	579E90	public: void gizInstance::Init(char *,int)
 	579F30	public: virtual void gizInstance::Draw(int)
-	5B6580	const gizInstance::`vftable'
+	5B573D	const gizInstance::`vftable'
 glass.obj:
 	442C10	public: dgGlassInstance::dgGlassInstance(void)
 	442C30	public: static void dgGlassInstance::InitStaticSystems(void)
@@ -3438,10 +3508,10 @@ glass.obj:
 	442E90	public: virtual void dgGlassInstance::Draw(int)
 	442EF0	public: virtual void dgGlassInstance::DrawGlow(void)
 	442F00	public: virtual unsigned int dgGlassInstance::SizeOf(void)
-	5B1930	const dgGlassInstance::`vftable'
-	627688	private: static class dgGlassInstance * * dgGlassInstance::sm_ActiveGlassInstance
-	6276D4	private: static class ptxGlass * dgGlassInstance::sm_GlassParticles
-	6276E8	private: static class gfxTexture * dgGlassInstance::sm_Texture
+	5B0AED	const dgGlassInstance::`vftable'
+	626B28	private: static class dgGlassInstance * * dgGlassInstance::sm_ActiveGlassInstance
+	626B38	private: static class ptxGlass * dgGlassInstance::sm_GlassParticles
+	626B88	private: static class gfxTexture * dgGlassInstance::sm_Texture
 glassptx.obj:
 	461A10	public: void ptxGlass::Init(int,int,class gfxTexture *)
 	461AC0	public: void ptxGlass::AddShards(class Vector3 const &,class Vector3 const &,class Vector3 const &,class Vector2 const &,class Vector2 const &,class Vector2 const &,class Vector3 const &,class Vector3 const &,class Vector3 const &)
@@ -3465,9 +3535,9 @@ graphics.obj:
 	4F53F0	public: void GraphicsOptions::FocusDescription(void *,void *)
 	4F5450	public: virtual void OptionsBase::StoreCurrentSetup(void)
 	4F5460	public: virtual int OptionsBase::IsAnOptionMenu(void)
-	5B3FDC	const GraphicsOptions::`vftable'
-	6B0454	unsigned int mmCpuSpeed
-	6B0468	bool NeedFullShutdown
+	5B3199	const GraphicsOptions::`vftable'
+	6AF8F4	unsigned int mmCpuSpeed
+	6AF908	bool NeedFullShutdown
 gyro.obj:
 	4D5B80	public: vehGyro::vehGyro(void)
 	4D5BC0	public: virtual char const * vehGyro::GetDirName(void)
@@ -3476,7 +3546,7 @@ gyro.obj:
 	4D5EE0	public: virtual void vehGyro::FileIO(class datParser &)
 	4D5F90	public: virtual vehGyro::~vehGyro(void)
 	4D5FA0	public: virtual char * vehGyro::GetClassName(void)
-	5B318C	const vehGyro::`vftable'
+	5B2349	const vehGyro::`vftable'
 hash.obj:
 	4C6630	public: HashTable::HashTable(int,bool,int)
 	4C6680	public: HashTable::~HashTable(void)
@@ -3503,7 +3573,7 @@ hash.obj:
 	4C7050	public: bool HashTable::GetNextEntry(class HashPosition &)
 	4C70A0	private: FixedHashEntry::FixedHashEntry(void)
 	4C7110	public: FixedHashEntry::~FixedHashEntry(void)
-	6A3C60	private: static class HashTable * HashTable::First
+	6A3100	private: static class HashTable * HashTable::First
 head.obj:
 	5A6500	public: class audHead * audHead::Create(class audManager *)
 	5A6530	public: void audHead::Init(void)
@@ -3525,9 +3595,7 @@ headdata.obj:
 	580CD0	public: virtual void crHeadData::Init(class crSkeletonData &)
 	580DA0	public: virtual void crHeadData::MatchPose(class crSkeleton &,class crIKGoal &)const 
 	580E00	public: virtual void crHeadData::SolveIK(class crSkeleton &,class crIKGoal &)const 
-	5B673C	const crHeadData::`vftable'
-hooks.obj:
-	5859C2	void unexpected(void)
+	5B58F9	const crHeadData::`vftable'
 hornaudio.obj:
 	4DAEC0	public: vehHornAudio::vehHornAudio(void)
 	4DAEF0	public: vehHornAudio::vehHornAudio(class vehHornAudio *)
@@ -3615,9 +3683,9 @@ hud.obj:
 	42E7F0	public: virtual void mmArrow::Update(void)
 	42EA80	public: virtual mmExternalView::~mmExternalView(void)
 	42EB40	public: void Vector3::Scale(float)
-	5B0F28	const mmHUD::`vftable'
-	5B0F80	const mmTimer::`vftable'
-	5B0FB4	const mmArrow::`vftable'
+	5B00E5	const mmHUD::`vftable'
+	5B013D	const mmTimer::`vftable'
+	5B0171	const mmArrow::`vftable'
 hudmap.obj:
 	42EB60	public: mmHudMap::mmHudMap(void)
 	42EC70	public: virtual mmHudMap::~mmHudMap(void)
@@ -3648,7 +3716,8 @@ hudmap.obj:
 	42FA60	public: virtual void mmHudMap::FileIO(class datParser &)
 	42FCF0	class Matrix44 & Convert(class Matrix44 &,class Matrix34 const &)
 	42FD60	public: virtual char * mmHudMap::GetClassName(void)
-	5B1008	const mmHudMap::`vftable'
+	5B01C5	const mmHudMap::`vftable'
+	5C3BE0	unsigned int * HudmapIconColors
 icon.obj:
 	4ED880	public: UIIcon::UIIcon(void)
 	4ED8D0	public: virtual UIIcon::~UIIcon(void)
@@ -3659,7 +3728,7 @@ icon.obj:
 	4ED9B0	public: virtual void UIIcon::Switch(int)
 	4ED9F0	public: virtual void UIIcon::Update(void)
 	4EDA10	public: virtual void UIIcon::Cull(void)
-	5B3AE4	const UIIcon::`vftable'
+	5B2CA1	const UIIcon::`vftable'
 icons.obj:
 	432140	public: mmIcons::mmIcons(void)
 	432210	public: virtual mmIcons::~mmIcons(void)
@@ -3667,7 +3736,7 @@ icons.obj:
 	4322F0	public: void mmIcons::RegisterOpponents(struct OppIconInfo *,int,void *)
 	432390	public: virtual void mmIcons::Update(void)
 	4323D0	public: virtual void mmIcons::Cull(void)
-	5B1124	const mmIcons::`vftable'
+	5B02E1	const mmIcons::`vftable'
 iconwidget.obj:
 	4EDA70	public: UIIconW::UIIconW(void)
 	4EDB30	public: virtual UIIconW::~UIIconW(void)
@@ -3675,7 +3744,7 @@ iconwidget.obj:
 	4EDC90	public: virtual void UIIconW::Action(union eqEvent)
 	4EDCF0	public: virtual void UIIconW::Update(void)
 	4EDD70	public: virtual void UIIconW::Switch(int)
-	5B3B48	const UIIconW::`vftable'
+	5B2D05	const UIIconW::`vftable'
 ikgoal.obj:
 	57EC60	public: crIKGoal::crIKGoal(void)
 	57EC90	public: void crIKGoal::ToMatrix(class Matrix34 &)const 
@@ -3684,14 +3753,17 @@ image.obj:
 	4AE8C0	private: gfxImage::~gfxImage(void)
 	4AE920	public: static class gfxImage * gfxImage::Create(int,int,enum gfxImage::gfxImageFormat,enum gfxImage::gfxImageFormat,int)
 	4AEA30	public: static class gfxImage * gfxImage::GetFont(int &,int &)
+	4AEB60	public: static void gfxImage::FreeFont(void)
 	4AEBA0	public: void gfxImage::Halve(void)
 	4AEC90	public: void gfxImage::GenerateMipmaps(void)
 	4AEDC0	public: void gfxImage::Scale(int,int)
 	4AF1A0	public: void gfxImage::Reformat(enum gfxImage::gfxImageFormat,enum gfxImage::gfxImageFormat)
 	4AF2D0	public: unsigned int gfxImage::GetDominantColor(void)const 
 	4AF470	public: void gfxImage::Flip(void)
-	684D44	public: static bool gfxImage::sm_Use565
-	684D48	public: static class gfxImage * gfxImage::sm_Font
+	5CC43C	public: static unsigned char * gfxImage::sm_bppByType
+	5CC444	public: static unsigned char * gfxImage::sm_CharSet
+	6841E4	public: static bool gfxImage::sm_Use565
+	6841E8	public: static class gfxImage * gfxImage::sm_Font
 impact.obj:
 	46B620	public: static int dgImpact::CalcImpact(class dgImpact *,float,float)
 	46B7D0	public: int dgImpact::CalcCollision(class Vector3 const &,float,class Vector3 *,class Vector3 *,class Vector3 *,class Vector3 *,float)
@@ -3720,6 +3792,7 @@ impact.obj:
 	492360	public: static void phImpactBase::CullImpactList(class phImpactBase *,int *,class Vector3 const &)
 	4924C0	public: static bool phImpactBase::ImpactIsInList(int,int,int,class phImpactBase *,int)
 	4925A0	public: void phImpactBase::Reset(void)
+	6607E9	public: static bool phImpactBase::TerrainContacts
 inertia.obj:
 	475CB0	public: static void phInertialCS::InitArray(class phInertialCS * const,int)
 	475D40	public: phInertialCS::phInertialCS(void)
@@ -3855,11 +3928,21 @@ input.obj:
 	52E580	public: int mmInput::BinarySaveConfig(class Stream *)
 	52E610	public: void mmInput::PrintIODev(void)
 	52E6E0	public: int mmInput::SaveCodeConfig(class Stream *)
-	588BA3	__input
-	5B5558	const mmInput::`vftable'
-	5CDDE4	public: static bool ioInput::bUseJoystick
-	6B1CEC	class mmIODev * IODev
-	6B1CF0	class mmInput * GameInputPtr
+	5B4715	const mmInput::`vftable'
+	5CD284	public: static bool ioInput::bUseJoystick
+	6B118C	class mmIODev * IODev
+	6B11A8	char * LocStrKey
+	6B1190	class mmInput * GameInputPtr
+	6B1194	int lastmouseb
+	6B11A4	char * LocStrButton
+	6B11A0	char * LocStrUndef
+	6B1198	float Elapsed
+	6B11AC	char * LocStrJoystick
+	6B119C	int laststate
+	6B11B0	int UseDIKey
+	6B11B4	int InputConfiguration
+	6B11B8	struct IDirectInputA * gpdi
+	6B11BC	float testValue
 inst.obj:
 	4630B0	public: virtual void lvlInstance::GetLightInfo(int,class cltLight *)
 	463110	public: static void * lvlInstance::operator new(unsigned int)
@@ -3904,13 +3987,29 @@ inst.obj:
 	4649F0	public: virtual int lvlInstance::IsVisible(class gfxViewport const &)
 	464B00	public: void lvlInstance::PreLoadShader(int)
 	464B70	public: void lvlInstance::Optimize(int)
-	5B1C90	const lvlInstance::`vftable'
-	5C664C	private: static bool lvlInstance::sm_EnableShadows
-	5C6650	unsigned int gInstanceAlignMask
-	5C571C	public: static float lvlInstance::sm_ObjNoDrawThresh
-	5C6658	public: static float lvlInstance::sm_ObjVLowThresh
-	5C665C	public: static float lvlInstance::sm_ObjLowThresh
-	5C6660	public: static float lvlInstance::sm_ObjMedThresh
+	5B0E4D	const lvlInstance::`vftable'
+	5C5AEC	private: static bool lvlInstance::sm_EnableShadows
+	5C5AF0	unsigned int gInstanceAlignMask
+	5C5AF4	public: static float lvlInstance::sm_ObjNoDrawThresh
+	5C5AF8	public: static float lvlInstance::sm_ObjVLowThresh
+	5C5AFC	public: static float lvlInstance::sm_ObjLowThresh
+	5C5B00	public: static float lvlInstance::sm_ObjMedThresh
+	630B58	protected: static struct lvlInstance::GeomTableEntry * lvlInstance::GeomTable
+	650B78	private: static unsigned char * lvlInstance::sm_Heap
+	650B80	public: static class Matrix44 lvlInstance::sm_ShadowBillBoardMtx
+	650BE8	private: static class HashTable lvlInstance::sm_XrefHash
+	650BFC	protected: static char const * * lvlInstance::GeomNames
+	654BFC	unsigned int accumTimeWHEELS
+	654C00	private: static unsigned int lvlInstance::sm_HeapTop
+	654C04	protected: static int lvlInstance::GeomSetCount
+	654C08	private: static bool lvlInstance::sm_EnableGlows
+	654C0C	protected: static class phBoundBox * lvlInstance::Box1
+	654C10	protected: static class phBoundBox * lvlInstance::Box2
+	654C14	protected: static class phBoundHotdog * lvlInstance::Dog1
+	654C18	protected: static class phBoundHotdog * lvlInstance::Dog2
+	654C1C	protected: static class phBoundSphere * lvlInstance::Sph1
+	654C20	protected: static class phBoundSphere * lvlInstance::Sph2
+	654C24	public: static bool lvlInstance::sm_EnableNoClip
 interface.obj:
 	407B50	int IsStock(char *)
 	407B80	void GetHostCars(class string &)
@@ -3965,6 +4064,7 @@ interface.obj:
 	40FEA0	private: void mmInterface::RefreshDriverList(void)
 	40FF50	private: void mmInterface::SetStateRace(int)
 	40FF60	private: void mmInterface::SetStateDefaults(void)
+	40FF80	private: void mmInterface::InitNetwork(void)
 	410090	public: void mmInterface::InitLobby(void)
 	4101B0	private: void mmInterface::InitProtocols(void)
 	4101D0	private: void mmInterface::ShowSessions(void)
@@ -3972,9 +4072,6 @@ interface.obj:
 	4103C0	private: void mmInterface::RefreshSessions(void)
 	4103F0	private: int mmInterface::JoinSession(int)
 	4105D0	private: int mmInterface::JoinPasswordSession(int)
-	410750	private: bool mmInterface::MultiAllReady(void)
-	4107B0	private: void mmInterface::MultiStartGame(void)
-	4108B0	private: void mmInterface::MultiFillRoster(void)
 	410930	private: void mmInterface::SetHostProtocol(void)
 	4109D0	private: void mmInterface::SetProtocol(void)
 	410A90	private: int mmInterface::SetProtocol2(void)
@@ -3983,7 +4080,10 @@ interface.obj:
 	410DB0	private: void mmInterface::GetUniquePlayerName(void)
 	410E90	private: void mmInterface::ChangePlayerData(int)
 	411160	private: void mmInterface::RefreshPlayers(void)
+	411420	private: void mmInterface::GetSessionData(struct NETSESSION_DESC)
 	411670	private: int mmInterface::CreateSession(void)
+	4117F0	private: void mmInterface::SetSessionData(struct NETSESSION_DESC *)
+	4119A0	private: void mmInterface::SetCRStateData(void)
 	411A10	private: int mmInterface::LobbyCreate(void)
 	411D80	private: void mmInterface::SendChatMessage(void *)
 	411E60	private: void mmInterface::SendMsg(int,int)
@@ -3997,7 +4097,7 @@ interface.obj:
 	412280	private: void mmInterface::PlayUIMusic(void)
 	412340	private: void mmInterface::RefreshMe(void)
 	412500	public: void string::Init(int)
-	5B07B8	const mmInterface::`vftable'
+	5AF975	const mmInterface::`vftable'
 io.obj:
 	52EEB0	public: mmIO::mmIO(void)
 	52EED0	public: mmIO::~mmIO(void)
@@ -4026,7 +4126,7 @@ iodev.obj:
 	52FAF0	public: int mmIODev::WriteBinary(class Stream *)
 	52FB40	public: int mmIODev::Read(class Stream *)
 	52FB90	public: int mmIODev::ReadBinary(class Stream *)
-	5B559C	const mmIODev::`vftable'
+	5B4759	const mmIODev::`vftable'
 isectpoint.obj:
 	494CE0	public: void phIntersectionPoint::Transform(class Matrix34 const *)
 	494D90	public: void phIntersectionPoint::Set(class Vector3 const &,class Vector3 const &,float,float,unsigned char)
@@ -4043,7 +4143,7 @@ joint.obj:
 	595EA0	public: virtual void phJoint::ComputeJointForce(void)
 	5960C0	public: virtual void phJoint::ComputeJointPush(void)
 	5961F0	public: virtual bool phJoint::IsBroken(void)const 
-	5B8998	const phJoint::`vftable'
+	5B7B55	const phJoint::`vftable'
 joyman.obj:
 	52FC10	int __stdcall inputEnumDeviceProc(struct DIDEVICEINSTANCEA *,void *)
 	52FC40	public: mmJoyMan::mmJoyMan(void)
@@ -4113,17 +4213,25 @@ joystick.obj:
 	530F00	public: int mmJoystick::GetNumButtons(void)
 	530F10	public: void mmJoystick::PrintDeviceCaps(void)
 	5310E0	void DecodeDIErrorMFlag(long)
-	5B55A4	const mmFrictionFF::`vftable'
-	5B55B4	const mmCollideFF::`vftable'
-	5B55C4	const mmSpringFF::`vftable'
-	5B55D4	const mmRoadFF::`vftable'
-	6A3968	private: static class ioJoystick * ioJoystick::STICKS
-	6A3AAC	private: static int ioJoystick::StickCount
+	5B4761	const mmFrictionFF::`vftable'
+	5B4771	const mmCollideFF::`vftable'
+	5B4781	const mmSpringFF::`vftable'
+	5B4791	const mmRoadFF::`vftable'
+	6A2E08	private: static class ioJoystick * ioJoystick::STICKS
+	6A2F4C	private: static int ioJoystick::StickCount
+jutils.obj:
+	49BB00	long jdiv_round_up(long,long)
+	49BB20	long jround_up(long,long)
+	49BB40	void jcopy_sample_rows(unsigned char * *,int,unsigned char * *,int,int,unsigned int)
+	49BB90	void jcopy_block_row(short (*)[64],short (*)[64],unsigned int)
+	49BBC0	void jzero_far(void *,unsigned int)
 keyboard.obj:
 	4BAA70	public: static void ioKeyboard::Begin(bool)
 	4BAB60	public: static void ioKeyboard::End(void)
 	4BABA0	public: static void ioKeyboard::Update(void)
 	4BAC20	public: static int ioKeyboard::GetBufferedInput(char *,int)
+	6A2B14	private: static unsigned char (* ioKeyboard::m_Keys)[256]
+	6A2D1C	private: static int ioKeyboard::m_Active
 kinematics.obj:
 	57E3C0	public: crKinematicsBase::crKinematicsBase(void)
 	57E3E0	public: virtual crKinematicsBase::~crKinematicsBase(void)
@@ -4141,8 +4249,8 @@ kinematics.obj:
 	57E6E0	public: virtual void crKinematics::MatchPose(void)
 	57E790	public: void crKinematics::TestPose(void)
 	57E880	public: virtual void crKinematics::Update(void)
-	5B66DC	const crKinematicsBase::`vftable'
-	5B66F8	const crKinematics::`vftable'
+	5B5899	const crKinematicsBase::`vftable'
+	5B58B5	const crKinematics::`vftable'
 label.obj:
 	4ED200	public: UILabel::UILabel(void)
 	4ED280	public: virtual UILabel::~UILabel(void)
@@ -4153,7 +4261,7 @@ label.obj:
 	4ED430	public: virtual void UILabel::Switch(int)
 	4ED440	public: void UILabel::SwitchState(int)
 	4ED4C0	public: virtual void UILabel::Action(union eqEvent)
-	5B3A1C	const UILabel::`vftable'
+	5B2BD9	const UILabel::`vftable'
 landmark.obj:
 	467FF0	public: virtual bool lvlLandmark::IsLandmark(void)
 	468000	public: virtual unsigned int lvlLandmark::SizeOf(void)
@@ -4166,7 +4274,7 @@ legdata.obj:
 	57EF00	protected: float crLegData::Acosf(float)const 
 	57EF60	public: virtual void crLegData::SolveIK(class crSkeleton &,class crIKGoal &)const 
 	57FF20	public: virtual void crLegData::SolveLimpIK(class crSkeleton &,class crIKGoal &)const 
-	5B671C	const crLegData::`vftable'
+	5B58D9	const crLegData::`vftable'
 level.obj:
 	4653A0	public: lvlLevel::lvlLevel(void)
 	465400	public: virtual lvlLevel::~lvlLevel(void)
@@ -4180,15 +4288,16 @@ level.obj:
 	465630	protected: void lvlLevel::CallCallbacks(int)
 	465680	public: void lvlLevel::ResetCallbacks(void)
 	465690	public: virtual class gfxTexture * lvlLevel::GetEnvMap(int,class Vector3 const &,float &)
-	5B1D24	const lvlLevel::`vftable'
-	655DA0	protected: static bool lvlLevel::sm_PhysicsMode
-	655D9C	protected: static class lvlLevel * lvlLevel::sm_Singleton
+	5B0EE1	const lvlLevel::`vftable'
+	655230	protected: static int * lvlLevel::m_DrawableCounts
+	655238	protected: static bool lvlLevel::sm_PhysicsMode
+	65523C	protected: static class lvlLevel * lvlLevel::sm_Singleton
 level2.obj:
 	4656D0	char const * CleanName(char const *)
 	4656F0	public: virtual bool lvlLevel::LoadInstances(char const *,char const *)
 	465E50	public: void lvlLevel::ResetInstances(void)
 	465EB0	public: virtual bool lvlLandmark::IsCollidable(void)
-	5B1D90	const lvlLandmark::`vftable'
+	5B0F4D	const lvlLandmark::`vftable'
 levelbound.obj:
 	46A680	public: virtual char * lvlLevelBound::AllocateState(void)const 
 	46A690	public: virtual int lvlLevelBound::TestEdge(class phSegment &,class phIntersection *,int)const 
@@ -4226,20 +4335,31 @@ light.obj:
 	59BB70	public: float ltLight::ComputeDistance(class Vector3 const &)
 	59BBB0	public: void ltLight::SetUpProjection(class ltProjection &)
 	59BCA0	public: void ltLight::FileIO(class datParser &)
-	5DDEA4	private: static float ltLight::GlowScale
-	5DDEA8	private: static float ltLight::GlowIntensity
-	5DDEAC	private: static float ltLight::AmbientScale
-	5DDEB4	private: static float ltLight::DiffuseMinIntensity
-	5DDEB8	private: static float ltLight::DiffuseMaxIntensity
-	5DDEC0	private: static int ltLight::NumGfxLights
+	5DD33C	private: static float ltLight::GlowScale
+	5DD340	private: static float ltLight::GlowIntensity
+	5DD344	private: static float ltLight::AmbientScale
+	5DD348	private: static float ltLight::DiffuseMinIntensity
+	5DD34C	private: static float ltLight::DiffuseMaxIntensity
+	5DD350	private: static int ltLight::NumGfxLights
+	5DD354	private: static float ltLight::HighlightScale
+	5DD358	private: static float ltLight::HighlightIntensity
+	5DD35C	private: static float ltLight::HighlightMinIntensity
+	6B3FB0	bool PreviousLightingState
+	6B3FB1	bool PreviousZWriteState
+	6B3FE8	private: static class Vector3 ltLight::SceneAmbient
+	6B3FF4	enum gfxCullMode PreviousCullMode
+	6B403C	private: static class gfxTexture * ltLight::GlowTexture
+	6B4040	private: static bool ltLight::SlowGfxLights
+	6B4044	private: static int ltLight::CullMode
 linear.obj:
 	4A32F0	public: asLinearCS::asLinearCS(void)
 	4A3370	public: virtual void asLinearCS::Update(void)
 	4A3400	public: virtual void asLinearCS::Cull(void)
-	5B2CB4	const asLinearCS::`vftable'
-	6617A8	private: static class asLinearCS asLinearCS::RootFrame
-	661828	private: static class asLinearCS * * asLinearCS::FrameStack
-	6618AC	private: static class Matrix34 * asLinearCS::CurrentMatrix
+	5B1E71	const asLinearCS::`vftable'
+	5C81CC	private: static int asLinearCS::FrameHeight
+	660C48	private: static class asLinearCS asLinearCS::RootFrame
+	660CC8	private: static class asLinearCS * * asLinearCS::FrameStack
+	660D4C	private: static class Matrix34 * asLinearCS::CurrentMatrix
 linespark.obj:
 	460470	public: static class asSparkLut * asSparkLut::Get(char *)
 	4604B0	public: void asSparkLut::Init(char *)
@@ -4251,8 +4371,10 @@ linespark.obj:
 	460C20	public: void asLineSparks::Update(float)
 	460DE0	public: void asLineSparks::Draw(void)
 	460EA0	public: virtual asCullable::~asCullable(void)
-	5B1C70	const asLineSparks::`vftable'
-	631638	class HashTable SLH
+	5B0E2D	const asLineSparks::`vftable'
+	5C58A4	private: static unsigned int * asSparkLut::BuiltinClut
+	630AD8	class HashTable SLH
+	630AF0	private: static int asLineSparks::RefCount
 link.obj:
 	5A81D0	public: dgLink::dgLink(void)
 	5A8200	public: void dgLink::Init(class dgLinkData &,class crIKGoal &,class Vector3 &,class dgRagdoll &)
@@ -4308,7 +4430,7 @@ loader.obj:
 	597A40	public: static void modModel::DeleteModelHash(char const *)
 	597A70	class modModel * modGetModel(char const *,unsigned int,bool,bool)
 	597BD0	void modConvertModel(char const *,char const *,bool)
-	5B5038	const CLoader::`vftable'
+	5B41F5	const CLoader::`vftable'
 loadimg.obj:
 	497B70	void InstallJPEGSupport(void)
 	497BC0	void UnInstallJPEGSupport(void)
@@ -4323,9 +4445,10 @@ loadimg.obj:
 	4B0BD0	class gfxImage * gfxLoadRawImage(char const *,bool)
 	4B0D50	class gfxImage * gfxLoadBmpImage(char const *,bool)
 	4B1040	class gfxImage * gfxLoadImageAll(char const *,bool)
-	5CD38C	class gfxImage * (* gfxLoadImage)(char const *,bool)
-	68544C	int gLoadImageMem
-	685450	bool g_Allow8BitImages
+	5CC810	char const * const IMG
+	5CC82C	class gfxImage * (* gfxLoadImage)(char const *,bool)
+	6848EC	int gLoadImageMem
+	6848F0	bool g_Allow8BitImages
 localize.obj:
 	5314A0	struct LocString * AngelReadKeyString(unsigned int)
 	534600	char * GetLocTime(float)
@@ -4349,8 +4472,9 @@ main.obj:
 	506980	public: void MainMenu::EnterNewPlayer(void)
 	506990	public: void MainMenu::DisplayDriverInfo(char *,char *,char *,char *,char *,int)
 	506A50	public: void MainMenu::SetController(char *)
+	506A70	public: void MainMenu::SetNetName(char *)
 	506A80	public: void MainMenu::FocusDescription(int,int)
-	5B48E8	const MainMenu::`vftable'
+	5B3AA5	const MainMenu::`vftable'
 manager.obj:
 	4E2DF0	public: MenuManager::MenuManager(void)
 	4E3490	public: virtual MenuManager::~MenuManager(void)
@@ -4449,9 +4573,9 @@ manager.obj:
 	5A2040	public: void audManager::FreeHeadNode(class audHead *)
 	5A2090	public: void audManager::FreeFXNode(class audFX *)
 	5A20E0	public: void audManager::FreeFileNode(class audFileSystem *)
-	5B3590	const MenuManager::`vftable'
-	6B012C	public: static class MenuManager * MenuManager::Instance
-	6B4C24	int audDebug
+	5B274D	const MenuManager::`vftable'
+	6AF5CC	public: static class MenuManager * MenuManager::Instance
+	6B40C4	int audDebug
 material.obj:
 	4664C0	public: lvlMaterial::lvlMaterial(void)
 	466510	public: void lvlMaterial::Load(class datAsciiTokenizer &)
@@ -4482,10 +4606,12 @@ material.obj:
 	493800	public: void phMaterialMgr::Save(class phMaterial *,class datAsciiTokenizer *)
 	493840	public: char const * phMaterialMgr::FindNameOfIndex(int)
 	493870	public: int phMaterialMgr::FindIndexOfName(char const *)
-	5B1E00	const lvlMaterial::`vftable'
-	5B1E0C	const lvlMaterialMgr::`vftable'
-	5B270C	const phMaterial::`vftable'
-	5B2718	const phMaterialMgr::`vftable'
+	5B0FBD	const lvlMaterial::`vftable'
+	5B0FC9	const lvlMaterialMgr::`vftable'
+	5B18C9	const phMaterial::`vftable'
+	5B18D5	const phMaterialMgr::`vftable'
+	6607EC	protected: static int phMaterialMgr::RefCount
+	6607F4	protected: static class phMaterial * phMaterialMgr::DefaultPhysMaterial
 matrix34.obj:
 	4BBF20	public: void Matrix34::Identity(void)
 	4BBF50	public: void Matrix34::Identity3x3(void)
@@ -4568,6 +4694,7 @@ matrix34.obj:
 	4BF150	public: void Matrix34::Print(char const *)const 
 	4BF1F0	public: class Vector3 Matrix34::SolveSVD(class Vector3 const &)const 
 	4BFD60	public: void Matrix34::Transform4(class Vector3 const *,class Vector4 *,int)const 
+	6A2F68	public: static class Matrix34 const Matrix34::I
 matrix44.obj:
 	4C0730	public: void Matrix44::Identity(void)
 	4C0770	public: void Matrix44::Zero(void)
@@ -4596,6 +4723,7 @@ matrix44.obj:
 	4C1CF0	public: void Matrix44::Print(char const *)const 
 	4C1D60	public: void Matrix44::Transform4(class Vector3 const *,class Vector4 *,int)const 
 	4C1DF0	void __vectorDotMatrix(class Vector4 &,class Vector4 const &,class Matrix44 const &)
+	6A2FE8	public: static class Matrix44 Matrix44::I
 mcHookman.obj:
 	54A600	public: mcHookman::mcHookman(void)
 	54A610	public: mcHookman::~mcHookman(void)
@@ -4611,9 +4739,9 @@ memmgr.obj:
 	5A5E30	public: static class audMemObj * audMemMgr::audAlloc(int)
 	5A5E70	public: static bool audMemMgr::audFree(class audMemObj *)
 memory.obj:
-	5CE81C	void (* datDisplayUsed)(char const *)
-	6A3C34	int datCurrentMemoryAlign
-	6A3C38	int datCurrentMemoryBucket
+	5CDCBC	void (* datDisplayUsed)(char const *)
+	6A30D4	int datCurrentMemoryAlign
+	6A30D8	int datCurrentMemoryBucket
 memstream.obj:
 	4C9280	public: int datMemStream::Read(void *,int)
 	4C92D0	public: int datMemStream::Write(void const *,int)
@@ -4678,13 +4806,13 @@ menu.obj:
 	4E2B40	public: void UIMenu::AddWidget(class uiWidget *,char *,float,float,float,float,int,char *)
 	4E2D70	public: virtual int UIMenu::IsAnOptionMenu(void)
 	4E2D80	public: string::string(class string const &)
-	5B353C	const UIMenu::`vftable'
-	5CFF90	public: static float UIMenu::UI_LEFT_MARGIN
-	5CFF94	public: static float UIMenu::UI_LEFT_MARGIN2
-	5CFF98	public: static float UIMenu::UI_TOP_MARGIN
-	5CFF9C	public: static float UIMenu::UI_BOTTOM_MARGIN
-	5CFFA0	public: static float UIMenu::WIDGET_WIDTH
-	5CFFA4	public: static float UIMenu::WIDGET_HEIGHT
+	5B26F9	const UIMenu::`vftable'
+	5CF430	public: static float UIMenu::UI_LEFT_MARGIN
+	5CF434	public: static float UIMenu::UI_LEFT_MARGIN2
+	5CF438	public: static float UIMenu::UI_TOP_MARGIN
+	5CF43C	public: static float UIMenu::UI_BOTTOM_MARGIN
+	5CF440	public: static float UIMenu::WIDGET_WIDTH
+	5CF444	public: static float UIMenu::WIDGET_HEIGHT
 meshform.obj:
 	533600	public: asMeshSetForm::asMeshSetForm(void)
 	533660	public: void asMeshSetForm::SetShape(char *,char *,bool,class Vector3 *)
@@ -4695,7 +4823,7 @@ meshform.obj:
 	5337F0	public: virtual void asMeshSetForm::Update(void)
 	533810	public: virtual void asMeshSetForm::Cull(void)
 	5339D0	public: virtual asMeshSetForm::~asMeshSetForm(void)
-	5B5660	const asMeshSetForm::`vftable'
+	5B481D	const asMeshSetForm::`vftable'
 mexbutton.obj:
 	4EE440	public: UIMexButton::UIMexButton(void)
 	4EE4C0	public: virtual UIMexButton::~UIMexButton(void)
@@ -4705,7 +4833,7 @@ mexbutton.obj:
 	4EE5F0	private: virtual void UIMexButton::DrawOn(void)
 	4EE620	public: virtual void UIMexButton::DoToggle(void)
 	4EE640	public: virtual void UIMexButton::Action(union eqEvent)
-	5B3C90	const UIMexButton::`vftable'
+	5B2E4D	const UIMexButton::`vftable'
 midi.obj:
 	5A46B0	public: void audMIDI::Init(void)
 	5A46F0	public: bool audMIDI::LoadMIDIFile(char *,int,void * *)
@@ -4737,7 +4865,6 @@ mirror.obj:
 	42B9E0	public: virtual void mmMirror::FileIO(class datParser &)
 	42BAB0	public: vehCar::vehCar(int)
 	42BCC0	public: virtual vehCar::~vehCar(void)
-	42BE10	public: void vehCar::Init(char const *,int,int,bool)
 	42C1D0	public: void vehCar::SetColliderID(int)
 	42C1E0	public: void vehCar::SetAudio(class vehCarAudioContainer *)
 	42C1F0	public: void vehCar::InitAudio(char const *,int)
@@ -4764,10 +4891,13 @@ mirror.obj:
 	42CC20	public: virtual void dgPhysEntity::FirstImpactCallback(void)
 	42CC60	public: virtual dgPhysEntity::~dgPhysEntity(void)
 	42CCA0	public: static class lvlMaterialMgr & lvlMaterialMgr::GetInstance(void)
-	5B0E84	const mmMirror::`vftable'
-	5B0EB8	const vehCar::`vftable'
-	5B0EE0	const dgPhysEntity::`vftable'
-	5B0944	const Base::`vftable'
+	42CD10	[thunk]: `vcall'{4,{flat}}' }'
+	5B0041	const mmMirror::`vftable'
+	5B0075	const vehCar::`vftable'
+	5B009D	const dgPhysEntity::`vftable'
+	5AFB01	const Base::`vftable'
+	6269B8	private: static bool vehCar::bHeadlights
+	6269BC	class mmMirror * MIRROR
 miscdata.obj:
 	524A30	public: mmMiscData::mmMiscData(void)
 	524AA0	public: virtual mmMiscData::~mmMiscData(void)
@@ -4778,8 +4908,8 @@ miscdata.obj:
 	524EF0	private: long mmMiscData::GetFileOffset(int,int,int,int)
 	524F90	public: class mmRecord mmMiscData::GetRecord(int,int,int,int)
 	525120	public: int mmMiscData::NewRecord(int,char *,float,int,char *,int,int)
-	5B5510	const mmMiscData::`vftable'
-	5B5518	const mmRecord::`vftable'
+	5B46CD	const mmMiscData::`vftable'
+	5B46D5	const mmRecord::`vftable'
 mixer.obj:
 	51C100	public: void VolumeDW::Set(float,float)
 	51C1C0	public: unsigned long VolumeDW::Value(void)
@@ -4810,9 +4940,7 @@ mixer.obj:
 	5A6E70	public: bool audMixer::SetPitch(float)
 	5A6E80	public: bool audMixer::SetPan(float)
 	5A6E90	public: bool audMixer::Set3D(struct _audvector3_ *)
-	5B5178	const MixerCTL::`vftable'
-mkdir.obj:
-	5A89D0	__mkdir
+	5B4335	const MixerCTL::`vftable'
 mmambientaudio.obj:
 	432C40	public: mmAmbientAudio::mmAmbientAudio(class mmPlayer *)
 	432D00	public: mmAmbientAudio::~mmAmbientAudio(void)
@@ -4836,8 +4964,7 @@ mmaudiomanager.obj:
 	519710	public: int AudManager::GetNumDevices(void)
 	519730	public: char * AudManager::GetActiveDeviceName(void)
 	519750	public: short AudManager::Supports16Bit(void)
-	519780	public: unsigned long AudManager::GetNum3DHalBufs(void)
-	519790	public: class MixerCTL * AudManager::GetMixerPtr(void)
+	519780	public: class MixerCTL * AudManager::GetMixerPtr(void)
 	5197D0	public: void AudManager::AssignWaveVolume(float)
 	519830	public: void AudManager::SetAudHeadPtr(class AudHead *)
 	519850	public: void AudManager::Enable(char *,short,short)
@@ -4878,8 +5005,8 @@ mmaudiomanager.obj:
 	519CC0	public: struct IDirectSound * AudManager::GetIDirectSoundInterfacePtr(void)
 	519CE0	public: float AudManager::Log(float,float)
 	519D00	public: virtual void AudManager::Update(void)
-	5B5120	const AudManager::`vftable'
-	6B15D0	class AudManager * MMAUDMGRPTR
+	5B42DD	const AudManager::`vftable'
+	6B0A70	class AudManager * MMAUDMGRPTR
 mmccspeech.obj:
 	51B810	public: mmCCSpeech::mmCCSpeech(void)
 	51B860	public: virtual mmCCSpeech::~mmCCSpeech(void)
@@ -4906,7 +5033,7 @@ mmdirsnd.obj:
 	51CD90	public: virtual int mmDirSnd::InitPrimarySoundBuffer(unsigned long,unsigned char,char *)
 	51CE60	public: unsigned int mmDirSnd::EAXEnabled(void)
 	51CE70	public: unsigned int mmDirSnd::DSound3DEnabled(void)
-	5B517C	const mmDirSnd::`vftable'
+	5B4339	const mmDirSnd::`vftable'
 mmdmusicmanager.obj:
 	519EB0	public: MMDMusicManager::MMDMusicManager(void)
 	519EE0	public: MMDMusicManager::~MMDMusicManager(void)
@@ -4922,7 +5049,7 @@ mmdmusicmanager.obj:
 	51A2C0	public: void MMDMusicManager::Reset(void)
 	51A2D0	public: void MMDMusicManager::EchoOn(float,float)
 	51A3A0	public: void MMDMusicManager::EchoOff(void)
-	6B15EC	class MMDMusicManager * MUSICMANAGERPTR
+	6B0A8C	class MMDMusicManager * MUSICMANAGERPTR
 mmgamemusicdata.obj:
 	433F40	public: bool mmGameMusicData::Load(char *,char *)
 	433FB0	public: short mmGameMusicData::GetNumDMusicChoiceGroups(class Stream *)
@@ -4942,7 +5069,7 @@ mmnumber.obj:
 	5334A0	public: void mmNumber::Printf(char const *,...)
 	5334C0	public: virtual void mmNumber::Update(void)
 	5334E0	public: virtual void mmNumber::Cull(void)
-	5B562C	const mmNumber::`vftable'
+	5B47E9	const mmNumber::`vftable'
 mmracespeech.obj:
 	51A4E0	public: mmRaceSpeech::mmRaceSpeech(void)
 	51A590	public: void mmRaceSpeech::PlayPreRace(void)
@@ -5012,7 +5139,7 @@ mmtext.obj:
 	532E50	public: virtual void mmTextNode::Update(void)
 	532E80	public: void mmTextNode::RenderText(class gfxBitmap *,struct mmTextData *,int,unsigned int)
 	533170	public: virtual void mmTextNode::Cull(void)
-	5B55F8	const mmTextNode::`vftable'
+	5B47B5	const mmTextNode::`vftable'
 model2.obj:
 	597D00	public: void modModel::Draw(class Matrix44 const *,class modShader *,unsigned int)const 
 	597EA0	public: void modModel::DrawWithTexGenCoords(class Matrix44 const *,class gfxTexture &,unsigned int)const 
@@ -5027,28 +5154,26 @@ model2.obj:
 	5999C0	private: bool modModel::SaveToBinary(class datTokenizer &,class Stream *)
 	59A1E0	void UnderscoreSpaces(char *,int)
 	59A210	private: bool modModel::SaveToAscii(class datBinTokenizer &,class Stream *)
-modf.obj:
-	5828C9	_modf
 mouse.obj:
 	4BB220	public: static void ioMouse::Begin(bool)
 	4BB360	public: static void ioMouse::End(void)
 	4BB3A0	public: static void ioMouse::Update(void)
-	6A38CC	private: static int ioMouse::m_dX
-	6A38D0	private: static bool ioMouse::m_UseWindow
-	6A38D4	private: static float ioMouse::m_InvHeight
-	6A38D8	private: static int ioMouse::m_Y
-	6A38DC	private: static int ioMouse::m_X
-	6A38E0	private: static unsigned int ioMouse::m_Buttons
-	6A38E4	private: static unsigned int ioMouse::m_LastButtons
-	6A38E8	private: static int ioMouse::m_dZ
-	6A38EC	private: static float ioMouse::m_InvWidth
-	6A38F0	private: static int ioMouse::m_dY
-	6A38F4	private: static unsigned int ioMouse::m_WindowButtons
+	6A2D6C	private: static int ioMouse::m_dX
+	6A2D70	private: static bool ioMouse::m_UseWindow
+	6A2D74	private: static float ioMouse::m_InvHeight
+	6A2D78	private: static int ioMouse::m_Y
+	6A2D7C	private: static int ioMouse::m_X
+	6A2D80	private: static unsigned int ioMouse::m_Buttons
+	6A2D84	private: static unsigned int ioMouse::m_LastButtons
+	6A2D88	private: static int ioMouse::m_dZ
+	6A2D8C	private: static float ioMouse::m_InvWidth
+	6A2D90	private: static int ioMouse::m_dY
+	6A2D94	private: static unsigned int ioMouse::m_WindowButtons
 mousesteerbar.obj:
 	534450	public: void mmMouseSteerBar::Init(float,float,float *)
 	5344D0	public: virtual void mmMouseSteerBar::Update(void)
 	534500	public: virtual void mmMouseSteerBar::Cull(void)
-	5B56C8	const mmMouseSteerBar::`vftable'
+	5B4885	const mmMouseSteerBar::`vftable'
 mstore.obj:
 	4F0D20	public: MArray::MArray(void)
 	4F0D30	public: MArray::~MArray(void)
@@ -5073,7 +5198,8 @@ multiroom.obj:
 	467C30	public: virtual unsigned int lvlMultiRoomInstance::SizeOf(void)
 	467C40	public: static void lvlMultiRoomInstance::Create(class lvlInstance *,int)
 	467F70	private: lvlMultiRoomInstance::lvlMultiRoomInstance(class lvlInstance *,struct lvlMultiRoomState *,int)
-	5B1F50	const lvlMultiRoomInstance::`vftable'
+	5B110D	const lvlMultiRoomInstance::`vftable'
+	655244	protected: static int lvlMultiRoomInstance::sm_Sample
 nan.obj:
 	4C51F0	void EnableNanSignal(bool)
 navbar.obj:
@@ -5090,7 +5216,187 @@ navbar.obj:
 	4E6610	public: void uiNavBar::TurnOffPrev(void)
 	4E6630	public: void uiNavBar::SetPrevBitmap(char *)
 	4E6680	public: virtual void uiNavBar::BackUp(void)
-	5B35D0	const uiNavBar::`vftable'
+	5B278D	const uiNavBar::`vftable'
+netarena.obj:
+	4FE880	public: NetArena::NetArena(int)
+	4FF140	public: virtual NetArena::~NetArena(void)
+	4FF230	public: virtual void NetArena::PreSetup(void)
+	4FF240	public: void NetArena::EnablePlayButton(void)
+	4FF250	public: void NetArena::DisablePlayButton(void)
+	4FF260	public: void NetArena::ResetGameChat(void)
+	4FF320	public: void NetArena::AddGameChatLine(char *)
+	4FF3C0	public: void NetArena::PostChatMessages(void)
+	4FF490	public: void NetArena::ChatEntry(void)
+	4FF560	public: int NetArena::RetrieveChatLine(char *)
+	4FF5B0	public: int NetArena::FindRosterName(char *)
+	4FF620	public: void NetArena::AddRosterName(char *)
+	4FF640	public: void NetArena::AddRosterName(struct LocString *,struct LocString *,struct LocString *,unsigned long,int,int)
+	4FF840	public: void NetArena::RemoveRosterEntry(int)
+	4FF910	public: void NetArena::ResetRoster(void)
+	4FF9A0	public: void NetArena::RemoveRosterName(char *)
+	4FF9E0	public: void NetArena::SetStatus(unsigned long,int,int)
+	4FFA40	public: bool NetArena::GetStatus(unsigned long)
+	4FFA90	public: char * NetArena::GetRaceName(void)
+	4FFD00	public: void NetArena::PostHostSettings(int)
+	5002B0	public: void NetArena::PostPlayerInfo(struct LocString *,struct LocString *,struct LocString *)
+	500360	public: void NetArena::SyncJoin(void)
+	500380	public: void NetArena::LateJoin(void)
+	5003A0	public: void NetArena::SetHost(int)
+	500430	public: void NetArena::TeamCallback(void)
+	500440	public: void NetArena::SetTeamWidgets(void)
+	5004E0	public: void NetArena::LoadRaceMap(void)
+	500570	public: void NetArena::ChangeRosterData(struct LocString *,unsigned long,int,int)
+	5005E0	public: void NetArena::ShowRosterTeam(int)
+	500620	public: void NetArena::SetMyStatus(int)
+	5B36C5	const NetArena::`vftable'
+netobject.obj:
+	43BC10	public: int mmAccelCompute::Init(class Vector3,class Vector3)
+	43BC60	public: void mmAccelCompute::SetLatest(class Vector3,float)
+	43BD70	public: mmNetPath::mmNetPath(void)
+	43BDB0	public: mmNetPath::~mmNetPath(void)
+	43BDC0	public: void mmNetPath::Reset(void)
+	43BDF0	public: void mmNetPath::Compute(class Vector3 &,class Vector3 &,class Vector3 &,class Vector3 &)
+	43BFE0	public: void mmNetPath::Solve(class Vector3 &,class Vector3 &,float)
+	43C080	public: mmNetObject::mmNetObject(void)
+	43C240	public: virtual mmNetObject::~mmNetObject(void)
+	43C260	public: void mmNetObject::ResetValues(void)
+	43C370	public: void mmNetObject::Clear(void)
+	43C480	public: void mmNetObject::Activate(void)
+	43C4B0	public: void mmNetObject::Deactivate(void)
+	43C4E0	public: void mmNetObject::Init(class vehCar *,char *,float,int,unsigned long,char *,bool)
+	43C5D0	public: void mmNetObject::ReInit(class vehCar *,char *,float,int,unsigned long,char *,bool)
+	43C740	public: void mmNetObject::SetCar(class vehCar *)
+	43C750	public: void mmNetObject::Set(int)
+	43C760	public: void mmNetObject::SetActive(int)
+	43C780	public: void mmNetObject::SetScore(int)
+	43C790	public: void mmNetObject::SetInputData(void)
+	43C820	public: int mmNetObject::SetPositionData(unsigned long)
+	43CC90	public: void mmNetObject::InputUpdate(struct NET_INPUTDATA *,float)
+	43CD10	public: void mmNetObject::PositionUpdate(struct NET_POSDATA *,float)
+	43D700	public: float mmNetObject::GetPositionApproach(class Vector3 const &,class Vector3 const &)
+	43D750	public: float mmNetObject::GetAngleApproach(float,float)
+	43D760	public: void mmNetObject::Predict(void)
+	43D850	public: virtual void mmNetObject::Update(void)
+	43D980	public: virtual void mmNetObject::Cull(void)
+	45CE40	public: void Vector3::Scale(class Vector3 const &,float)
+	43DD80	public: void Vector4::Set(float,float,float,float)
+	43DDA0	public: float Vector4::Dot(class Vector4 const &)const 
+	572BE0	public: asNetObject::asNetObject(void)
+	572C00	public: virtual asNetObject::~asNetObject(void)
+	572C10	public: virtual void asNetObject::Update(void)
+	5B05FD	const mmNetObject::`vftable'
+	5B51DD	const asNetObject::`vftable'
+	5C46B0	int use_velocity
+netselect.obj:
+	504130	public: NetSelectMenu::NetSelectMenu(int)
+	5048B0	public: virtual NetSelectMenu::~NetSelectMenu(void)
+	504930	public: virtual void NetSelectMenu::PreSetup(void)
+	5049B0	public: virtual void NetSelectMenu::PostSetup(void)
+	5049D0	public: void NetSelectMenu::HostCB(void)
+	5049E0	public: void NetSelectMenu::JoinCB(void)
+	5049F0	public: int NetSelectMenu::GetHostJoin(void)
+	504A00	public: void NetSelectMenu::FocusDescription(int,int)
+	504AA0	public: void NetSelectMenu::SetDescription(struct LocString *)
+	504AB0	public: void NetSelectMenu::JoinCallback(void)
+	504AC0	public: void NetSelectMenu::ShowTCPIPNetSessions(void)
+	504AD0	public: void NetSelectMenu::DisableSessions(void)
+	504AE0	public: void NetSelectMenu::ProtocolBack(void)
+	504B00	public: void NetSelectMenu::SetNetname(char *)
+	504B40	public: void NetSelectMenu::SetPhoneNumber(char *)
+	504B60	public: void NetSelectMenu::SetIPAddress(char *)
+	504B80	public: class UITextScroll * NetSelectMenu::GetSessions(void)
+	504B90	public: int NetSelectMenu::GetSessionID(void)
+	504BA0	public: void NetSelectMenu::SetSession(char *,int)
+	504BD0	public: void NetSelectMenu::IPAddressCallback(void)
+	504BF0	public: void NetSelectMenu::BuildComs(void)
+	504CE0	public: void NetSelectMenu::SetComs(void)
+	504DE0	public: void NetSelectMenu::ReparentWidgets(int)
+	504DF0	public: void NetSelectMenu::WidgetSwitch(int,int)
+	504E00	public: void NetSelectMenu::AddWidgetToList(int,class uiWidget *)
+	504E10	public: void NetSelectMenu::AddModem(char *,int)
+	504F20	public: void NetSelectMenu::ClearProtocol(void)
+	504F30	public: void NetSelectMenu::SetIPXButton(int)
+	504F60	public: void NetSelectMenu::SetTCPLocalButton(int)
+	504F70	public: void NetSelectMenu::SetTCPNetButton(int)
+	504FA0	public: void NetSelectMenu::SetModemButton(int)
+	504FD0	public: void NetSelectMenu::SetSerialButton(int)
+	505000	public: struct NETCOMMPACK * NetSelectMenu::GetCommPack(void)
+	505010	public: void NetSelectMenu::NetNameCB(void)
+	505040	public: void NetSelectMenu::EnableSearchLabel(bool)
+	505070	public: string::string(char const *)
+	5B3921	const NetSelectMenu::`vftable'
+network.obj:
+	56FCD0	public: asNetwork::asNetwork(void)
+	56FD70	public: asNetwork::~asNetwork(void)
+	56FDC0	public: int asNetwork::Initialize(int,int,int)
+	56FE20	public: int asNetwork::InitializeLobby(int,int)
+	56FE90	public: void asNetwork::WaitForLobbyConnection(int)
+	56FEF0	public: int asNetwork::JoinLobbySession(void)
+	5700E0	public: void asNetwork::SendLobbyProperty(void *,int)
+	5701C0	public: void asNetwork::Logout(void)
+	5702C0	public: void asNetwork::Deallocate(void)
+	570300	public: int asNetwork::CreateInterface(void)
+	570320	public: int asNetwork::GetNetworkCaps(void)
+	5703D0	public: void asNetwork::GetProtocols(void)
+	570400	public: int asNetwork::SetProtocol(int,struct NETCOMMPACK *)
+	570760	public: int asNetwork::SetProtocol(int)
+	570870	public: void asNetwork::Disconnect(void)
+	5708C0	public: char * asNetwork::GetEnumProtocol(int)
+	5708F0	public: int asNetwork::GetNumProtocols(void)
+	570900	public: int asNetwork::CreatePlayer(char *,void *,int)
+	5709C0	public: void asNetwork::DestroyPlayer(void)
+	570A30	public: int asNetwork::GetPlayers(struct _GUID *)
+	570A60	public: char * asNetwork::GetEnumPlayer(int)
+	570A90	public: unsigned long asNetwork::GetPlayerID(int)
+	570AD0	public: int asNetwork::GetNumPlayers(void)
+	570B90	public: char * asNetwork::GetPlayerName(unsigned long)
+	570C60	public: int asNetwork::GetPlayerName(unsigned long,char *)
+	570D70	public: void asNetwork::SetPlayerData(unsigned long,void *,int)
+	570E10	public: int asNetwork::GetEnumPlayerData(int,void *,int)
+	570EE0	public: int asNetwork::GetPlayerData(unsigned long,void *,int)
+	570F90	public: unsigned long asNetwork::Ping(unsigned long)
+	571070	public: int asNetwork::CreateSession(char *,char *,int,struct NETSESSION_DESC *)
+	571170	public: int asNetwork::JoinSession(char *,struct _GUID *,char *)
+	571550	public: void asNetwork::CloseSession(void)
+	571590	public: char * asNetwork::GetEnumSession(int)
+	5715C0	public: int asNetwork::GetEnumSessionID(int)
+	5715F0	public: int asNetwork::GetNumSessions(void)
+	571600	public: void asNetwork::SealSession(void)
+	571700	public: void asNetwork::UnSealSession(void)
+	571800	public: void asNetwork::GetSessionData(struct NETSESSION_DESC *)
+	5718E0	public: void asNetwork::SetSessionData(struct NETSESSION_DESC *,char *)
+	571A00	public: int asNetwork::GetSessionsSynch(int)
+	571AB0	public: void asNetwork::GetSessionsAsynch(void)
+	571B10	public: void asNetwork::StopSessionsAsynch(void)
+	571B90	public: int asNetwork::PollLobby(void)
+	571C30	public: int asNetwork::Update(void)
+	571D50	public: void asNetwork::HandleAppMessage(struct NET_TXHEAD *,unsigned long,unsigned long)
+	571D90	public: void asNetwork::HandleSysMessage(struct DPMSG_GENERIC *)
+	572090	public: void asNetwork::GetMessageQueue(unsigned long,unsigned long,unsigned int &,unsigned int &,int)
+	5720E0	public: void asNetwork::DumpRxQueueInfo(void)
+	572100	public: void asNetwork::DumpTxQueueInfo(void)
+	572120	public: void asNetwork::ChatMessage(unsigned long,char *)
+	572200	public: int asNetwork::Send(unsigned long,int,void *,unsigned long,int)
+	5723F0	public: int asNetwork::GetMyLogicalIndex(void)
+	572430	public: int asNetwork::GetGameVersion(int)
+	572460	public: int asNetwork::GetEnumSessionStatus(int)
+	572490	public: int asNetwork::GetEnumSessionLock(int)
+	5724C0	public: void asNetwork::SetEnumSessionLock(int,int)
+	5724E0	public: void asNetwork::SetTime(float)
+	572500	public: float asNetwork::GetTime(void)
+	572540	public: float asNetwork::GetTicks(void)
+	572580	int __stdcall EnumSessionCallback(struct DPSESSIONDESC2 const *,unsigned long *,unsigned long,void *)
+	572640	int __stdcall EnumConnectionsCallback(struct _GUID const *,void *,unsigned long,struct DPNAME const *,unsigned long,void *)
+	5726D0	int __stdcall EnumPlayersCallback(unsigned long,unsigned long,struct DPNAME const *,unsigned long,void *)
+	572730	public: int asNetwork::JoinSession(int,char *)
+	5727B0	public: int asNetwork::GetNumModems(void)
+	5727C0	public: char * asNetwork::GetEnumModem(int)
+	5727F0	public: int asNetwork::QueryModems(void)
+	572920	int __stdcall EnumModemAddress(struct _GUID const &,unsigned long,void const *,void *)
+	5B514D	_MM2_GUID
+	5B515D	_MM2_ZONESCORE_GUID
+	6B2E08	class asNetwork NETMGR
+	6B2E80	unsigned char * SEND_BUFFER
 nitrocaraudio.obj:
 	4DD1A0	public: vehNitroCarAudio::vehNitroCarAudio(class vehCarSim *,class vehCarDamage *,char *,bool,bool)
 	4DD230	public: virtual vehNitroCarAudio::~vehNitroCarAudio(void)
@@ -5112,7 +5418,7 @@ nitrocaraudio.obj:
 	4DD6B0	public: void vehNitroCarAudio::UpdateEcho(void)
 	4DD6D0	public: void vehNitroCarAudio::PlayNitro(void)
 	4DD760	public: void vehNitroCarAudio::StopNitro(void)
-	5B34E0	const vehNitroCarAudio::`vftable'
+	5B269D	const vehNitroCarAudio::`vftable'
 node.obj:
 	4A0CE0	public: asNode::asNode(void)
 	4A0D00	public: virtual asNode::~asNode(void)
@@ -5134,7 +5440,7 @@ node.obj:
 	4A10C0	public: void asNode::SwitchTo(int)
 	4A1120	public: virtual bool asNode::Load(void)
 	4A11D0	public: virtual bool asNode::Save(void)
-	5B2BF0	const asNode::`vftable'
+	5B1DAD	const asNode::`vftable'
 object.obj:
 	5A2130	public: void audObject::Init(void)
 	5A21C0	public: void audObject::Destroy(void)
@@ -5206,7 +5512,7 @@ options.obj:
 	502C80	public: virtual void OptionsMenu::PreSetup(void)
 	502CC0	public: virtual void OptionsMenu::PostSetup(void)
 	502CE0	public: void OptionsMenu::FocusDescription(int,int)
-	5B4654	const OptionsMenu::`vftable'
+	5B3811	const OptionsMenu::`vftable'
 optionsbase.obj:
 	50D230	public: OptionsBase::OptionsBase(int)
 	50D3C0	public: void OptionsBase::CreateTitle(struct LocString *)
@@ -5214,7 +5520,7 @@ optionsbase.obj:
 	50D490	[thunk]: `vcall'{80,{flat}}' }'
 	50D4A0	[thunk]: `vcall'{84,{flat}}' }'
 	50D4B0	public: virtual void OptionsBase::ResetDefaultAction(void)
-	5B4DE0	const OptionsBase::`vftable'
+	5B3F9D	const OptionsBase::`vftable'
 output.obj:
 	4C94D0	void DisablePopUpErrors(void)
 	4C94E0	void DisablePopUpQuits(void)
@@ -5234,10 +5540,10 @@ output.obj:
 	4C97E0	void Errorf(char const *,...)
 	4C9810	void Quitf(char const *,...)
 	4C9850	void Abortf(char const *,...)
-	585B3D	__output
-	5CECF0	void (* PrintString)(char const *)
-	6A3D38	void (* gFatalMessageHandler)(char const *)
-	6A3D4C	private: static bool datOutput::OutputSent
+	5CE190	void (* PrintString)(char const *)
+	6A31D8	void (* gFatalMessageHandler)(char const *)
+	6A31EC	private: static bool datOutput::OutputSent
+	6A31F0	void (* ageExternalDebugHandler)(void)
 package.obj:
 	4A46D0	public: modPackage::modPackage(void)
 	4A46F0	public: modPackage::~modPackage(void)
@@ -5248,6 +5554,7 @@ package.obj:
 	4A4820	private: void modPackage::NextItem(void)
 	4A48D0	public: void modPackage::SkipTo(char const *)
 	4A4970	public: void modPackage::Skip(void)
+	660DC4	private: static class modPackage * modPackage::m_First
 packet.obj:
 	4B3310	public: static void gfxPacket::ForceCPV(unsigned int)
 	4B3320	public: static void gfxPacket::BeginRef(void)
@@ -5278,15 +5585,15 @@ packet.obj:
 	4B4760	public: void gfxPacket::OrthoMap(float)
 	4B4860	public: static class gfxPacketList * gfxPacket::MakeList(class gfxPacket *)
 	4B4870	public: static void gfxPacket::DrawList(class gfxPacketList const *)
-	5CD6D0	protected: static unsigned char gfxPacket::sm_VertBits
-	5CD6D1	protected: static unsigned char gfxPacket::sm_NormBits
-	5CD6D2	protected: static unsigned char gfxPacket::sm_CpvBits
-	5CD6D3	protected: static unsigned char gfxPacket::sm_TexCoordBits
-	6857D8	bool gfxForceLVERTEX
-	6857DC	protected: static float gfxPacket::sm_TexCoordScale
-	685CE0	protected: static float gfxPacket::sm_VertScale
-	685CE4	int vbtableCount
-	6A1CF0	struct IDirect3DVertexBuffer7 * * vblist
+	5CCB70	protected: static unsigned char gfxPacket::sm_VertBits
+	5CCB71	protected: static unsigned char gfxPacket::sm_NormBits
+	5CCB72	protected: static unsigned char gfxPacket::sm_CpvBits
+	5CCB73	protected: static unsigned char gfxPacket::sm_TexCoordBits
+	684C78	bool gfxForceLVERTEX
+	684C7C	protected: static float gfxPacket::sm_TexCoordScale
+	685180	protected: static float gfxPacket::sm_VertScale
+	685184	int vbtableCount
+	6A1190	struct IDirect3DVertexBuffer7 * * vblist
 pad.obj:
 	4BB4E0	private: void ioPad::Begin(int)
 	4BB520	private: void ioPad::End(void)
@@ -5297,8 +5604,8 @@ pad.obj:
 	4BB7A0	public: static void ioPad::UpdateAll(void)
 	4BB7C0	public: ioPad::ioPad(void)
 	4BB7E0	public: ioPad::~ioPad(void)
-	6A3900	private: static class ioPad * ioPad::PADS
-	6A3961	private: static bool ioPad::sm_UseKeymap
+	6A2DA0	private: static class ioPad * ioPad::PADS
+	6A2E01	private: static bool ioPad::sm_UseKeymap
 parkedcar.obj:
 	579A20	public: gizParkedCarMgr::gizParkedCarMgr(void)
 	579A80	public: virtual gizParkedCarMgr::~gizParkedCarMgr(void)
@@ -5306,7 +5613,8 @@ parkedcar.obj:
 	579AF0	public: bool gizParkedCarMgr::Init(char *,char *,char *)
 	579CB0	public: virtual void gizParkedCarMgr::Update(void)
 	579CC0	private: void gizParkedCarMgr::ApplyTuning(void)
-	5B6534	const gizParkedCarMgr::`vftable'
+	5B56F1	const gizParkedCarMgr::`vftable'
+	5DB540	char * car_name_template
 parse.obj:
 	4A78E0	public: datParser::datParser(char const *)
 	4A7920	public: datParser::~datParser(void)
@@ -5322,7 +5630,7 @@ parse.obj:
 	4A7CA0	private: void datParser::Read(class datBaseTokenizer &)
 	4A7F70	private: void datParser::Write(class datBaseTokenizer &)
 	4A81D0	private: void datParser::Indent(class datBaseTokenizer &)
-	5CA2E4	public: static void (* datParser::sm_Errorf)(char const *,...)
+	5C9784	public: static void (* datParser::sm_Errorf)(char const *,...)
 pathset.obj:
 	466B40	public: dgPath::dgPath(char const *)
 	466B80	public: void dgPath::SetName(char const *)
@@ -5333,7 +5641,7 @@ pathset.obj:
 	467170	public: virtual dgPathSet::~dgPathSet(void)
 	4671C0	public: void dgPathSet::Kill(void)
 	467210	public: bool dgPathSet::Load(char const *,char const *)
-	5B1E14	const dgPathSet::`vftable'
+	5B0FD1	const dgPathSet::`vftable'
 pathspline.obj:
 	57A050	public: gizPathspline::gizPathspline(void)
 	57A080	public: gizPathspline::~gizPathspline(void)
@@ -5350,6 +5658,7 @@ pathspline.obj:
 	57A750	public: int gizPathspline::GetNumVertex(void)
 	57A760	public: void gizPathspline::SetSpeed(float)
 	57A780	public: class Vector3 & gizPathspline::GetVertex(int)
+	6B3B68	class Matrix44 Hermite
 ped.obj:
 	57A7A0	public: int pedAnimation::LookupSequence(char *)
 	57A800	public: void pedAnimation::Load(char *,class Stream *)
@@ -5363,6 +5672,8 @@ ped.obj:
 	57B510	public: void pedAnimationInstance::DrawShadow(void)
 	57B520	public: void pedAnimationInstance::VerifySeq(int)
 	57B550	public: void pedAnimationInstance::Start(int)
+	6B3BC0	private: static int pedAnimationInstance::FrameDelta
+	6B3BC4	private: static float pedAnimationInstance::FrameFraction
 pedactive.obj:
 	57BD70	public: pedActive::pedActive(void)
 	57BE90	public: pedActiveData::pedActiveData(void)
@@ -5381,7 +5692,7 @@ pedactive.obj:
 	57C2D0	public: void pedActive::StopRagdoll(void)
 	57C2E0	public: virtual void pedActive::FirstImpactCallback(void)
 	57C500	public: virtual void pedActive::PostUpdate(void)
-	5B66A4	const pedActive::`vftable'
+	5B5861	const pedActive::`vftable'
 pedinst.obj:
 	57B580	public: aiPedestrianInstance::aiPedestrianInstance(class aiPedestrian *)
 	57B5A0	public: virtual class Matrix34 const & aiPedestrianInstance::GetMatrix(class Matrix34 &)
@@ -5398,7 +5709,7 @@ pedinst.obj:
 	57B760	public: virtual void aiPedestrianInstance::Detach(void)
 	57B770	public: virtual class phBound const * aiPedestrianInstance::GetBound(int)
 	57B780	public: virtual bool aiPedestrianInstance::IsCollidable(void)
-	5B65F8	const aiPedestrianInstance::`vftable'
+	5B57B5	const aiPedestrianInstance::`vftable'
 phmath.obj:
 	494DE0	void AngleToMatrix(class Vector3 const &,class Matrix34 *)
 	494EE0	void QuaternionToMatrix(class Quaternion const &,class Matrix34 *)
@@ -5473,13 +5784,19 @@ physmgr.obj:
 	469F60	public: virtual void dgPhysManager::EnableInstance(class phInstance *,int)
 	469F70	public: virtual class phColliderBase * dgPhysManager::GetCollider(class phInstance const *)const 
 	469F80	public: virtual class phInstance * dgPhysManager::CreateInstance(void)
-	5B1FB8	const phCollider::`vftable'
-	5B1FD4	const phColliderBase::`vftable'
-	5B1FF0	const dgPhysManager::`vftable'{for `phPhysicsManager'}
-	5B2014	const dgPhysManager::`vftable'{for `asCullable'}
-	5B201C	const phPhysicsManager::`vftable'
-	65D9DC	public: static class dgPhysManager * dgPhysManager::m_pInst
-	65D9E0	public: static class lvlInstance * dgPhysManager::PlayerInst
+	5B1175	const phCollider::`vftable'
+	5B1191	const phColliderBase::`vftable'
+	5B11AD	const dgPhysManager::`vftable'{for `phPhysicsManager'}
+	5B11D1	const dgPhysManager::`vftable'{for `asCullable'}
+	5B11D9	const phPhysicsManager::`vftable'
+	5C60BC	public: static float dgPhysManager::Gravity
+	5C60C0	public: static int dgPhysManager::sm_BoundLOD
+	65CE7C	public: static class dgPhysManager * dgPhysManager::m_pInst
+	65CE80	public: static class lvlInstance * dgPhysManager::PlayerInst
+	6603B4	public: static int dgPhysManager::sm_BoxTrivialReject
+	6603B8	public: static int dgPhysManager::sm_PhysEntityTrivialReject
+	6603BC	public: static int dgPhysManager::sm_CylinderTrivialReject
+	6603C0	public: static int dgPhysManager::sm_OpponentOptimization
 pipecom.obj:
 	4B2CE0	public: static void gfxPipeline::StartFade(unsigned int,float)
 	4B2D20	public: static void gfxPipeline::SetFade(unsigned int)
@@ -5488,11 +5805,12 @@ pipecom.obj:
 	4B2E30	unsigned int gfxFVFSize(unsigned int)
 	4B2E80	unsigned int gfxFVFOffset(unsigned int,unsigned int)
 	4B2EE0	private: static void gfxPipeline::ForceSetViewport(class gfxViewport *)
-	68578C	private: static float gfxPipeline::FadeValue
-	685790	private: static unsigned int gfxPipeline::StartFadeColor
-	685794	private: static unsigned int gfxPipeline::EndFadeColor
-	685798	private: static float gfxPipeline::FadeSpeed
-	68579C	private: static unsigned int gfxPipeline::FadeColor
+	5CCB0C	unsigned int gfxDepthComplexityColor
+	684C2C	private: static float gfxPipeline::FadeValue
+	684C30	private: static unsigned int gfxPipeline::StartFadeColor
+	684C34	private: static unsigned int gfxPipeline::EndFadeColor
+	684C38	private: static float gfxPipeline::FadeSpeed
+	684C3C	private: static unsigned int gfxPipeline::FadeColor
 player.obj:
 	4033D0	public: mmPlayer::mmPlayer(void)
 	403800	public: virtual mmPlayer::~mmPlayer(void)
@@ -5536,10 +5854,10 @@ player.obj:
 	406830	public: virtual camPreCS::~camPreCS(void)
 	406840	public: virtual camPostCS::~camPostCS(void)
 	406850	public: void datParser::AddValue(char const *,float *,class datCallback *)
-	5B06BC	const mmPlayer::`vftable'
-	5E0D28	int XcamCheat
-	5E0D3C	int RestoreCityCam
-	5E0D40	class mmPlayer * PLAYER
+	5AF879	const mmPlayer::`vftable'
+	5E01C8	int XcamCheat
+	5E01DC	int RestoreCityCam
+	5E01E0	class mmPlayer * PLAYER
 playercfg.obj:
 	5254B0	public: mmPlayerConfig::mmPlayerConfig(void)
 	525560	public: virtual mmPlayerConfig::~mmPlayerConfig(void)
@@ -5567,7 +5885,8 @@ playercfg.obj:
 	526350	public: void mmPlayerConfig::DefaultViewSettings(void)
 	526390	public: void mmPlayerConfig::Reset(void)
 	5263A0	public: void mmPlayerConfig::DefaultGraphics(void)
-	5B552C	const mmPlayerConfig::`vftable'
+	5B46E9	const mmPlayerConfig::`vftable'
+	5D3EB4	float ParticleMultiplier
 playerdata.obj:
 	526FE0	public: mmPlayerData::mmPlayerData(void)
 	5270C0	public: void mmPlayerData::operator=(class mmPlayerData &)
@@ -5590,6 +5909,8 @@ playerdata.obj:
 	527C70	public: char * mmPlayerData::GetCity(void)
 	527C80	public: void mmPlayerData::SetName(char *)
 	527CC0	public: char * mmPlayerData::GetName(void)
+	527CD0	public: void mmPlayerData::SetNetName(char *)
+	527D10	public: char * mmPlayerData::GetNetName(void)
 	527D20	public: void mmPlayerData::SetFileName(char *)
 	527D60	public: char * mmPlayerData::GetFileName(void)
 	527D70	public: int mmPlayerData::Load(char *)
@@ -5619,7 +5940,7 @@ playerdir.obj:
 	526CD0	public: int mmPlayerDirectory::Save(char *,int)
 	526D70	public: int mmPlayerDirectory::SaveBinary(char *)
 	526E70	public: int mmPlayerDirectory::LoadBinary(char *)
-	5B5534	const mmPlayerDirectory::`vftable'
+	5B46F1	const mmPlayerDirectory::`vftable'
 pointcs.obj:
 	520610	public: camPointCS::camPointCS(void)
 	520690	public: virtual void camPointCS::Reset(void)
@@ -5632,7 +5953,7 @@ pointcs.obj:
 	520760	public: class Vector3 camPointCS::GetPos(void)
 	520790	public: virtual void camPointCS::Update(void)
 	520A20	public: virtual char * camPointCS::GetClassName(void)
-	5B52E0	const camPointCS::`vftable'
+	5B449D	const camPointCS::`vftable'
 pointer.obj:
 	4F1200	public: sfPointer::sfPointer(void)
 	4F1270	public: virtual sfPointer::~sfPointer(void)
@@ -5643,7 +5964,7 @@ pointer.obj:
 	4F1560	private: void sfPointer::UpdateAttached(void)
 	4F1570	public: void sfPointer::WaitForRelease(void)
 	4F1580	public: virtual void sfPointer::Cull(void)
-	5B3E38	const sfPointer::`vftable'
+	5B2FF5	const sfPointer::`vftable'
 polarcs.obj:
 	520FB0	public: camPolarCS::camPolarCS(void)
 	521010	public: virtual void camPolarCS::Reset(void)
@@ -5651,7 +5972,7 @@ polarcs.obj:
 	521030	public: virtual void camPolarCS::Update(void)
 	521380	public: virtual void camPolarCS::FileIO(class datParser &)
 	521460	public: virtual char * camPolarCS::GetClassName(void)
-	5B5368	const camPolarCS::`vftable'
+	5B4525	const camPolarCS::`vftable'
 policecaraudio.obj:
 	4D43D0	public: vehPoliceCarAudio::vehPoliceCarAudio(class vehCarSim *,class vehCarDamage *,char const *,char const *,bool)
 	4D44C0	public: virtual vehPoliceCarAudio::~vehPoliceCarAudio(void)
@@ -5688,8 +6009,8 @@ policecaraudio.obj:
 	4D5570	public: virtual void vehPoliceCarAudio::Set3DParams(void)
 	4D5580	public: void vehPoliceCarAudio::RemoveFromManager(void)
 	4D5590	public: virtual void vehPoliceCarAudio::Update(void)
-	5B3120	const vehPoliceCarAudio::`vftable'
-	6AFFE4	private: static int vehPoliceCarAudio::s_iNumCopsPursuingPlayer
+	5B22DD	const vehPoliceCarAudio::`vftable'
+	6AF484	private: static int vehPoliceCarAudio::s_iNumCopsPursuingPlayer
 poly.obj:
 	4938E0	public: phPolygon::phPolygon(void)
 	493910	public: void phPolygon::InitTriangle(unsigned short,unsigned short,unsigned short,class Vector3 const *)
@@ -5729,7 +6050,7 @@ popup.obj:
 	42B510	public: void mmPopup::ChatCB(void)
 	42B570	public: void mmPopup::PlayPauseMusic(void)
 	42B5B0	public: void mmPopup::PlayReturnMusic(void)
-	5B0E4C	const mmPopup::`vftable'
+	5B0009	const mmPopup::`vftable'
 position.obj:
 	52A0B0	public: mmPositions::mmPositions(void)
 	52A0C0	public: mmPositions::~mmPositions(void)
@@ -5750,7 +6071,7 @@ postcs.obj:
 	520340	public: virtual void camPostCS::FileIO(class datParser &)
 	520410	public: virtual void camBaseCS::UpdateInput(void)
 	520420	public: virtual char * camPostCS::GetClassName(void)
-	5B5254	const camPostCS::`vftable'
+	5B4411	const camPostCS::`vftable'
 povcs.obj:
 	51D410	public: camPovCS::camPovCS(void)
 	51D520	public: virtual camPovCS::~camPovCS(void)
@@ -5763,7 +6084,7 @@ povcs.obj:
 	51D710	public: virtual void camPovCS::AfterLoad(void)
 	51D750	public: virtual void camBaseCS::SetST(float *)
 	51D760	public: virtual char * camPovCS::GetClassName(void)
-	5B5188	const camPovCS::`vftable'
+	5B4345	const camPovCS::`vftable'
 precs.obj:
 	520430	public: camPreCS::camPreCS(void)
 	520480	public: void camPreCS::Init(class vehCar *)
@@ -5772,7 +6093,7 @@ precs.obj:
 	5204F0	public: virtual void camPreCS::Update(void)
 	520550	public: virtual void camPreCS::FileIO(class datParser &)
 	520600	public: virtual char * camPreCS::GetClassName(void)
-	5B529C	const camPreCS::`vftable'
+	5B4459	const camPreCS::`vftable'
 progress.obj:
 	462E30	public: static void lvlProgress::BeginTask(char const *)
 	462E80	public: static void lvlProgress::UpdateTask(float,bool)
@@ -5782,7 +6103,10 @@ progress.obj:
 	462FD0	public: static float lvlProgress::GetPercent(void)
 	463000	public: static void lvlProgress::EndTask(void)
 	463020	public: static void lvlProgress::SetCallback(void (*)(char const *,int))
-	631678	private: static char * * lvlProgress::sm_SubTaskName
+	630AF8	private: static float * lvlProgress::sm_SubTaskEnd
+	630B18	private: static char * * lvlProgress::sm_SubTaskName
+	630B38	private: static int lvlProgress::sm_SubTaskLevel
+	630B40	private: static float * lvlProgress::sm_SubTaskStart
 project.obj:
 	59C510	public: ltProjection::ltProjection(int)
 	59C580	public: ltProjection::~ltProjection(void)
@@ -5795,6 +6119,9 @@ project.obj:
 	59CE10	public: void ltProjection::OffScreenEnd(void)
 	59D030	public: void ltProjection::DrawAmbient(class Vector3 const &)
 	59D230	public: void ltProjection::DrawDebug(void)
+	6B4068	private: static int ltProjection::ShadowRes
+	6B406C	private: static class gfxTexture * ltProjection::ShadowMap
+	6B4070	private: static class gfxViewport * ltProjection::ShadowViewport
 propulate.obj:
 	45D200	public: cityPropulator::cityPropulator(class lvlSDL const &)
 	45D220	public: bool cityPropulator::Load(char const *,char const *,char const *)
@@ -5874,13 +6201,13 @@ psdl.obj:
 	45D160	public: float sdlPage16::GetFloat(int)const 
 	45D170	public: class gfxTexture * sdlPage16::GetTexture(int)const 
 	45D180	public: unsigned int gfxTexture::GetColor(void)const 
-	5B1AD4	const sdlCommon::`vftable'
-	5B1B70	const lvlSDL::`vftable'
-	5C5722	bool sm_EnableFastIso
-	62B090	public: static class Vector3 sdlCommon::sm_CamPos
-	62B09C	protected: static int sdlPoly::sm_Count
-	62B0A0	public: static unsigned int * sdlCommon::sm_LightTable
-	6311A8	private: static class sdlCommon * sdlCommon::sm_Instance
+	5B0C91	const sdlCommon::`vftable'
+	5B0D2D	const lvlSDL::`vftable'
+	5C4BC2	bool sm_EnableFastIso
+	62A530	public: static class Vector3 sdlCommon::sm_CamPos
+	62A53C	protected: static int sdlPoly::sm_Count
+	62A540	public: static unsigned int * sdlCommon::sm_LightTable
+	630648	private: static class sdlCommon * sdlCommon::sm_Instance
 ptx.obj:
 	460EB0	public: asParticles::asParticles(void)
 	460F20	public: virtual asParticles::~asParticles(void)
@@ -5895,8 +6222,8 @@ ptx.obj:
 	461600	public: void asMeshCardInfo::Init(int,struct asMeshCardVertex *,int,int,int)
 	461770	public: void asMeshCardInfo::Draw(struct asSparkPos const *,int)
 	461890	public: void asMeshCardInfo::DrawShadows(struct asSparkPos const *,int)
-	5B1C7C	const asParticles::`vftable'
-	5C6520	public: static struct asMeshCardVertex * asMeshCardInfo::sQuad
+	5B0E39	const asParticles::`vftable'
+	5C59C0	public: static struct asMeshCardVertex * asMeshCardInfo::sQuad
 pu_audio.obj:
 	50C620	public: PUAudioOptions::PUAudioOptions(int,float,float,float,float)
 	50C8E0	public: virtual PUAudioOptions::~PUAudioOptions(void)
@@ -5905,13 +6232,13 @@ pu_audio.obj:
 	50C940	public: void PUAudioOptions::SetBalance(void)
 	50C980	public: virtual void PUAudioOptions::PreSetup(void)
 	50C990	public: void PUAudioOptions::CancelAction(void)
-	5B4D04	const PUAudioOptions::`vftable'
+	5B3EC1	const PUAudioOptions::`vftable'
 pu_chat.obj:
 	50BB20	public: PUChat::PUChat(int,float,float,float,float,char *)
 	50BC20	public: virtual PUChat::~PUChat(void)
 	50BC30	public: void PUChat::ClearChat(void)
 	50BC70	public: void PUChat::ChatEntry(void)
-	5B4BD8	const PUChat::`vftable'
+	5B3D95	const PUChat::`vftable'
 pu_control.obj:
 	50BD00	public: PUControl::PUControl(int,float,float,float,float)
 	50C090	public: virtual PUControl::~PUControl(void)
@@ -5920,16 +6247,16 @@ pu_control.obj:
 	50C130	public: void PUControl::SetRWStates(void)
 	50C1C0	public: void PUControl::ControlSelect(void)
 	50C1F0	public: void PUControl::SetSensitivityCB(void)
-	5B4C20	const PUControl::`vftable'
+	5B3DDD	const PUControl::`vftable'
 pu_debug.obj:
 	50C230	public: PUDebug::PUDebug(int,float,float,float,float)
 	50C3F0	public: virtual PUDebug::~PUDebug(void)
 	50C400	public: void PUDebug::RecordCB(void)
-	5B4C68	const PUDebug::`vftable'
+	5B3E25	const PUDebug::`vftable'
 pu_exit.obj:
 	50CAF0	public: PUExit::PUExit(int,float,float,float,float,char *)
 	50CC50	public: virtual PUExit::~PUExit(void)
-	5B4D4C	const PUExit::`vftable'
+	5B3F09	const PUExit::`vftable'
 pu_graphics.obj:
 	50A000	public: PUGraphics::PUGraphics(int,float,float,float,float)
 	50A4A0	public: virtual PUGraphics::~PUGraphics(void)
@@ -5938,13 +6265,13 @@ pu_graphics.obj:
 	50A510	public: void PUGraphics::SetFarClip(float)
 	50A530	public: void PUGraphics::FixClip(void)
 	50A580	public: void PUGraphics::RenderQualityCB(void)
-	5B49E0	const PUGraphics::`vftable'
+	5B3B9D	const PUGraphics::`vftable'
 pu_key.obj:
 	50B5A0	public: PUKey::PUKey(int,float,float,float,float)
 	50B640	public: virtual PUKey::~PUKey(void)
 	50B650	private: virtual void PUKey::PreSetup(void)
 	50B910	private: virtual void PUKey::PostSetup(void)
-	5B4B48	const PUKey::`vftable'
+	5B3D05	const PUKey::`vftable'
 pu_main.obj:
 	50A5C0	public: PUMain::PUMain(int,float,float,float,float,char *)
 	50A800	public: virtual PUMain::~PUMain(void)
@@ -5952,7 +6279,7 @@ pu_main.obj:
 	50A830	public: void PUMain::RestartRO(int)
 	50A850	public: void PUMain::RaceMenuRO(int)
 	50A870	public: int PUMain::IsRaceMenuReadOnly(void)
-	5B4A28	const PUMain::`vftable'
+	5B3BE5	const PUMain::`vftable'
 pu_menu.obj:
 	50CC90	public: PUMenuBase::PUMenuBase(int,float,float,float,float,char *,bool)
 	50CE70	public: virtual PUMenuBase::~PUMenuBase(void)
@@ -5965,22 +6292,22 @@ pu_menu.obj:
 	50D1A0	public: virtual void PUMenuBase::Cull(void)
 	50D1E0	public: void PUMenuBase::DisableExit(void)
 	50D1F0	public: void PUMenuBase::EnableExit(void)
-	5B4D94	const PUMenuBase::`vftable'
+	5B3F51	const PUMenuBase::`vftable'
 pu_options.obj:
 	50C440	public: PUOptions::PUOptions(int,float,float,float,float)
 	50C5E0	public: virtual PUOptions::~PUOptions(void)
-	5B4CB0	const PUOptions::`vftable'
+	5B3E6D	const PUOptions::`vftable'
 pu_quit.obj:
 	50B040	public: PUQuit::PUQuit(int,float,float,float,float,char *)
 	50B1F0	public: virtual PUQuit::~PUQuit(void)
 	50B200	public: void PUQuit::EnableMigrateHost(bool)
-	5B4AB8	const PUQuit::`vftable'
+	5B3C75	const PUQuit::`vftable'
 pu_replay.obj:
 	50B270	public: PUReplay::PUReplay(int,float,float,float,float,char *)
 	50B530	public: virtual PUReplay::~PUReplay(void)
 	50B540	public: void PUReplay::SaveRO(int)
 	50B560	public: int PUReplay::GetSaveRO(void)
-	5B4B00	const PUReplay::`vftable'
+	5B3CBD	const PUReplay::`vftable'
 pu_results.obj:
 	508FC0	public: PUResults::PUResults(int,float,float,float,float,char *,int,int)
 	509120	public: void PUResults::Init320(void)
@@ -6001,7 +6328,7 @@ pu_results.obj:
 	509EE0	public: void PUResults::DisableNextRace(void)
 	509EF0	public: void PUResults::EnableNextRace(void)
 	509F00	public: void PUResults::SetMessage(struct LocString *)
-	5B4988	const PUResults::`vftable'
+	5B3B45	const PUResults::`vftable'
 pu_roster.obj:
 	50A8B0	public: PURoster::PURoster(int,float,float,float,float)
 	50AA60	public: virtual PURoster::~PURoster(void)
@@ -6016,11 +6343,11 @@ pu_roster.obj:
 	50AF50	public: void PURoster::SetBootCB(class datCallback)
 	50AF70	public: int PURoster::FindRosterName(char const *)
 	50AFE0	public: int PURoster::FindRosterName(unsigned long)
-	5B4A70	const PURoster::`vftable'
+	5B3C2D	const PURoster::`vftable'
 pu_rplio.obj:
 	50B980	public: PUReplaySave::PUReplaySave(int,float,float,float,float,char *)
 	50BAE0	public: virtual PUReplaySave::~PUReplaySave(void)
-	5B4B90	const PUReplaySave::`vftable'
+	5B3D4D	const PUReplaySave::`vftable'
 quaternion.obj:
 	4C4BE0	public: void Quaternion::Print(void)const 
 	4C4C20	public: void Quaternion::Print(char const *)const 
@@ -6040,7 +6367,7 @@ race.obj:
 	505300	public: char * RaceMenu::GetRaceName(enum dgGameMode,int)
 	505450	public: virtual void RaceMenuBase::SetCRWidgets(int)
 	505460	public: virtual void RaceMenuBase::InitCRWidgets(void)
-	5B47AC	const RaceMenu::`vftable'
+	5B3969	const RaceMenu::`vftable'
 racebase.obj:
 	506BD0	public: RaceMenuBase::RaceMenuBase(int)
 	506CC0	public: void RaceMenuBase::Init(int)
@@ -6067,10 +6394,10 @@ racebase.obj:
 	508F00	public: void RaceMenuBase::DecTime(void)
 	508F30	public: void RaceMenuBase::IncWeather(void)
 	508F60	public: void RaceMenuBase::DecWeather(void)
-	5B4938	const RaceMenuBase::`vftable'
-	6B05C0	public: static class mmRaceData RaceMenuBase::CircuitData
-	6B0A78	public: static class mmRaceData RaceMenuBase::RaceData
-	6B0F30	public: static class mmRaceData RaceMenuBase::BlitzData
+	5B3AF5	const RaceMenuBase::`vftable'
+	6AFA60	public: static class mmRaceData RaceMenuBase::CircuitData
+	6AFF18	public: static class mmRaceData RaceMenuBase::RaceData
+	6B03D0	public: static class mmRaceData RaceMenuBase::BlitzData
 racedata.obj:
 	529B80	public: mmRaceData::mmRaceData(void)
 	529B90	public: mmRaceData::~mmRaceData(void)
@@ -6107,7 +6434,8 @@ racehost.obj:
 	501770	public: void HostRaceMenu::LimitDec(void)
 	5017C0	public: void HostRaceMenu::MassInc(void)
 	5017F0	public: void HostRaceMenu::MassDec(void)
-	5B4554	const HostRaceMenu::`vftable'
+	5B3711	const HostRaceMenu::`vftable'
+	5D0A10	int * GameType_PenaltyTable
 racerecord.obj:
 	5283E0	public: mmRecord::mmRecord(void)
 	528430	public: virtual mmRecord::~mmRecord(void)
@@ -6126,7 +6454,7 @@ racerecord.obj:
 	528600	public: int mmRecord::SaveBinary(class Stream *)
 	528680	public: int mmRecord::LoadBinary(class Stream *)
 	528700	public: unsigned int mmRecord::ComputeCRC(void)
-	6B1CD0	public: static int mmRecord::SizeOf
+	6B1170	public: static int mmRecord::SizeOf
 ragdoll.obj:
 	5A7CC0	public: dgRagdoll::dgRagdoll(void)
 	5A7D70	public: class Matrix34 & dgRagdoll::GetMatrix(void)
@@ -6151,8 +6479,8 @@ ragdollmgr.obj:
 	57BBB0	public: bool pedRagdollMgr::UnusedActive(void)
 	57BBD0	public: virtual void pedRagdollMgr::Reset(void)
 	57BC10	public: virtual void pedRagdollMgr::Update(void)
-	5B6664	const pedRagdollMgr::`vftable'
-	6B4740	public: static class pedRagdollMgr * pedRagdollMgr::Instance
+	5B5821	const pedRagdollMgr::`vftable'
+	6B3BE0	public: static class pedRagdollMgr * pedRagdollMgr::Instance
 rainaudio.obj:
 	430050	public: mmRainAudio::mmRainAudio(void)
 	430220	public: mmRainAudio::~mmRainAudio(void)
@@ -6169,11 +6497,12 @@ randmath.obj:
 	4BBE30	float frand(void)
 	4BBE50	float frand(int)
 	4BBE70	_rand
-	6A3AB0	void (* LogRandomCalls)(void)
-	6A3AB4	int saveSeed
-	6A3AB8	void (* oldLog)(void)
-	6A3ABC	int secondarySeed
-	6A3AC0	int gRandSeed
+	4BBE80	_srand
+	6A2F50	void (* LogRandomCalls)(void)
+	6A2F54	int saveSeed
+	6A2F58	void (* oldLog)(void)
+	6A2F5C	int secondarySeed
+	6A2F60	int gRandSeed
 random.obj:
 	4A3750	float logf_fast(float)
 	4A37D0	public: void Random::Seed(int)
@@ -6194,7 +6523,7 @@ refcount.obj:
 	59AAE0	protected: virtual datRefCount::~datRefCount(void)
 	59AAF0	public: int datRefCount::IncRef(void)const 
 	59AB00	public: int datRefCount::DecRef(void)const 
-	5B8A48	const datRefCount::`vftable'
+	5B7C05	const datRefCount::`vftable'
 renderer.obj:
 	4B53A0	public: static void gfxPipeline::BeginInternal(void)
 	4B53C0	public: static void gfxPipeline::EndInternal(void)
@@ -6235,8 +6564,13 @@ replay.obj:
 	4C91B0	public: static void datReplay::Close(void)
 	4C91E0	public: static void datReplay::BeginFrame(void)
 	4C91F0	public: static bool datReplay::EndFrame(void)
-	5B074C	const mmReplayManager::`vftable'
-	627248	private: static class mmReplayManager * mmReplayManager::Instance
+	5AF909	const mmReplayManager::`vftable'
+	6266E8	private: static class mmReplayManager * mmReplayManager::Instance
+	6A31C8	private: static bool datReplay::sm_InFrame
+	6A31C9	private: static bool datReplay::sm_Playback
+	6A31CC	private: static class datMemStream * datReplay::sm_ReplayFile
+	6A31D0	private: static int datReplay::sm_FrameSize
+	6A31D4	private: static int datReplay::sm_Remaining
 rewards.obj:
 	5238E0	public: mmRewardList::mmRewardList(void)
 	5238F0	public: mmRewardList::~mmRewardList(void)
@@ -6265,7 +6599,7 @@ rglext.obj:
 	4A7750	void rglPushMatrix(void)
 	4A7790	void rglPopMatrix(void)
 	4A77D0	void rglMultMatrix(class Matrix34 &)
-	682F98	class Matrix44 * mtxstack
+	682030	class Matrix44 * mtxstack
 road.obj:
 	531940	public: virtual int mmRoadFF::Init(struct IDirectInputDevice2A *)
 	531A40	public: virtual int mmRoadFF::SetValues(float,float)
@@ -6283,7 +6617,7 @@ roadff.obj:
 	42FF70	public: int mmCarRoadFF::IsPlaying(void)
 	42FF80	public: virtual void mmCarRoadFF::Update(void)
 	42FFD0	public: void mmCarRoadFF::UpdateVals(void)
-	5B1040	const mmCarRoadFF::`vftable'
+	5B01FD	const mmCarRoadFF::`vftable'
 root.obj:
 	4A0B70	public: asRoot::asRoot(void)
 	4A0BE0	public: void asRoot::Init(bool)
@@ -6295,8 +6629,8 @@ root.obj:
 	4A0C80	public: void asRoot::SetPause(bool)
 	4A0C90	public: virtual asRoot::~asRoot(void)
 	4A0CD0	public: virtual char * asRoot::GetClassName(void)
-	5B2BBC	const asRoot::`vftable'
-	661738	class asRoot ROOT
+	5B1D79	const asRoot::`vftable'
+	660BD8	class asRoot ROOT
 rstate.obj:
 	4B1BB0	public: void gfxMaterial::Reset(void)
 	4B1C00	public: void gfxLight::Reset(void)
@@ -6318,22 +6652,28 @@ rstate.obj:
 	4B2820	private: static void gfxRenderState::Regenerate(void)
 	4B2970	public: static void gfxRenderState::SetCamera(class Matrix34 const &)
 	4B2A20	public: static void gfxRenderState::SetCamera(class Matrix44 const &)
-	4B2A80	public: static void gfxRenderState::SetCameraFull(class Matrix34 const &)
-	5CD600	private: static int gfxRenderState::sm_MaxActiveLights
-	685460	private: static class Matrix44 gfxRenderState::sm_Camera
-	6854A0	class gfxRenderStateData LASTRSTATE
-	6854F0	private: static bool gfxRenderState::sm_SupportsBlendWithOne
-	6854F8	private: static class Matrix44 gfxRenderState::sm_Composite
-	685538	private: static class Matrix44 gfxRenderState::sm_World
-	685578	public: static struct gfxLight gfxLight::Sun
-	685620	private: static class Matrix44 gfxRenderState::sm_FullComposite
-	685660	private: static class Matrix44 gfxRenderState::sm_View
-	6856A0	class gfxRenderState RSTATE
-	685738	private: static class Matrix44 gfxRenderState::sm_Modelview
-	685778	private: static int gfxRenderState::m_Touched
-	68577C	private: static int gfxRenderState::sm_MaxBlendMatrices
-	5CD604	private: static int gfxRenderState::sm_MaxLights
-	685788	private: static int gfxRenderState::sm_MaxTextures
+	4B2A80	public: static void gfxRenderState::_SetView(class Matrix34 const &)
+	4B2B50	public: static void gfxRenderState::SetCameraFull(class Matrix34 const &)
+	5CCA99	public: static bool gfxRenderState::sm_EnableTextures
+	5CCA9C	unsigned int g_PlaneMask
+	5CCAA0	private: static int gfxRenderState::sm_MaxActiveLights
+	5CCAA4	private: static int * gfxRenderState::m_TouchedMasks
+	5CCA98	bool gfxEnablePreLoad
+	684900	private: static class Matrix44 gfxRenderState::sm_Camera
+	684940	class gfxRenderStateData LASTRSTATE
+	684990	private: static bool gfxRenderState::sm_SupportsBlendWithOne
+	684998	private: static class Matrix44 gfxRenderState::sm_Composite
+	6849D8	private: static class Matrix44 gfxRenderState::sm_World
+	684A18	public: static struct gfxLight gfxLight::Sun
+	684A80	private: static class Matrix44 gfxRenderState::sm_FullComposite
+	684B00	private: static class Matrix44 gfxRenderState::sm_View
+	684B40	class gfxRenderState RSTATE
+	684BD8	private: static class Matrix44 gfxRenderState::sm_Modelview
+	684C18	private: static int gfxRenderState::m_Touched
+	684C1C	private: static int gfxRenderState::sm_MaxBlendMatrices
+	684C20	private: static int gfxRenderState::m_TouchedMask
+	684C24	private: static int gfxRenderState::sm_MaxLights
+	684C28	private: static int gfxRenderState::sm_MaxTextures
 rstateflush.obj:
 	4B4C40	public: void gfxRenderState::DoFlush(class gfxRenderStateData *)
 sailboat.obj:
@@ -6350,9 +6690,9 @@ sailboat.obj:
 	578770	public: virtual void gizSailboatMgr::Update(void)
 	5787A0	private: void gizSailboatMgr::ApplyTuning(void)
 	578890	public: virtual unsigned int gizSailboat::SizeOf(void)
-	5B6340	const gizSailboat::`vftable'
-	5B63A8	const gizSailboatMgr::`vftable'
-	6B46BC	class gizSailboatMgr * SAILBOAT
+	5B54FD	const gizSailboat::`vftable'
+	5B5565	const gizSailboatMgr::`vftable'
+	6B3B5C	class gizSailboatMgr * SAILBOAT
 segment.obj:
 	469F90	public: void lvlSegment::Set(class Vector3 const &,class Vector3 const &,int,class lvlSegmentInfo *)
 	46A060	public: void lvlSegment::CalculateInfo(void)
@@ -6393,7 +6733,7 @@ semicaraudio.obj:
 	4DCFD0	public: void vehSemiCarAudio::EchoOff(void)
 	4DD000	public: void vehSemiCarAudio::Set2DPan(float)
 	4DD050	public: void vehSemiCarAudio::UpdateEcho(void)
-	5B34BC	const vehSemiCarAudio::`vftable'
+	5B2679	const vehSemiCarAudio::`vftable'
 shader.obj:
 	4A3930	public: static struct gfxMaterial * modShader::AddStaticMaterial(struct gfxMaterial const &)
 	4A3B20	public: static void modShader::KillAll(void)
@@ -6402,6 +6742,9 @@ shader.obj:
 	4A40C0	public: void modShader::PreLoad(void)
 	4A41B0	public: static void modShader::BeginEnvMap(class gfxTexture *,class Matrix34 const &)
 	4A4420	public: static void modShader::EndEnvMap(void)
+	5C923C	public: static int modShader::sm_MaxVariants
+	660DBC	private: static struct gfxMaterial * modShader::sm_Materials
+	660DC0	private: static int modShader::sm_StaticMaterialCount
 shard.obj:
 	45FC30	void draw_textured_tri(class gfxTexture *,class Matrix34 const &,float,float,float)
 	45FCE0	public: fxShard::fxShard(void)
@@ -6419,9 +6762,9 @@ shard.obj:
 	460100	public: void fxShardManager::EmitShard(class Vector3,float,class Matrix34 const &)
 	4602A0	public: virtual void fxShardManager::Update(void)
 	4602D0	public: void fxShardManager::Draw(void)
-	5B1C38	const fxShardManager::`vftable'
-	631590	protected: static class fxShardManager * * fxShardManager::Instances
-	631630	protected: static int fxShardManager::NumInstances
+	5B0DF5	const fxShardManager::`vftable'
+	630A30	protected: static class fxShardManager * * fxShardManager::Instances
+	630AD0	protected: static int fxShardManager::NumInstances
 singleblitz.obj:
 	41AC00	public: mmSingleBlitz::mmSingleBlitz(void)
 	41AC70	public: virtual mmSingleBlitz::~mmSingleBlitz(void)
@@ -6443,7 +6786,8 @@ singleblitz.obj:
 	41C260	public: void mmSingleBlitz::PlayTimerWarning(float)
 	41C480	public: virtual void mmSingleBlitz::UpdateDebugKeyInput(int)
 	41C490	public: virtual class mmWaypoints * mmSingleBlitz::GetWaypoints(void)
-	5B0954	const mmSingleBlitz::`vftable'
+	5AFB11	const mmSingleBlitz::`vftable'
+	5C34F0	unsigned int * IconColors
 singlecircuit.obj:
 	41C4A0	public: mmSingleCircuit::mmSingleCircuit(void)
 	41C4E0	public: virtual mmSingleCircuit::~mmSingleCircuit(void)
@@ -6467,7 +6811,7 @@ singlecircuit.obj:
 	41DBC0	public: virtual void mmSingleCircuit::NextRace(void)
 	41DF10	public: virtual void mmSingleCircuit::UpdateDebugKeyInput(int)
 	41DF20	public: virtual class mmWaypoints * mmSingleCircuit::GetWaypoints(void)
-	5B09D4	const mmSingleCircuit::`vftable'
+	5AFB91	const mmSingleCircuit::`vftable'
 singlerace.obj:
 	41DF30	public: mmSingleRace::mmSingleRace(void)
 	41DF60	public: virtual mmSingleRace::~mmSingleRace(void)
@@ -6491,7 +6835,7 @@ singlerace.obj:
 	41F600	public: virtual void mmSingleRace::NextRace(void)
 	41F970	public: virtual void mmSingleRace::UpdateDebugKeyInput(int)
 	41F980	public: virtual class mmWaypoints * mmSingleRace::GetWaypoints(void)
-	5B0A54	const mmSingleRace::`vftable'
+	5AFC11	const mmSingleRace::`vftable'
 singleroam.obj:
 	41F990	public: mmSingleRoam::mmSingleRoam(void)
 	41F9C0	public: virtual mmSingleRoam::~mmSingleRoam(void)
@@ -6508,8 +6852,8 @@ singleroam.obj:
 	41FD90	public: virtual void mmSingleRoam::SwitchState(int)
 	41FDA0	public: virtual void mmSingleRoam::NextRace(void)
 	41FF20	public: virtual void mmSingleRoam::UpdateDebugKeyInput(int)
-	5B0AD4	const mmSingleRoam::`vftable'
-	5B0B48	const mmSingleRoamMusicData::`vftable'
+	5AFC91	const mmSingleRoam::`vftable'
+	5AFD05	const mmSingleRoamMusicData::`vftable'
 singlestunt.obj:
 	415B00	public: mmSingleStunt::mmSingleStunt(void)
 	415BC0	public: virtual mmSingleStunt::~mmSingleStunt(void)
@@ -6552,11 +6896,11 @@ singlestunt.obj:
 	41ABC0	public: mmCCData::mmCCData(void)
 	41ABE0	public: mmCCData::~mmCCData(void)
 	41ABF0	public: virtual void mmSingleStunt::UpdateDebugKeyInput(int)
-	5B08A4	const mmSingleStunt::`vftable'
-	5B0918	const mmSingleRaceMusicData::`vftable'
-	5B091C	const mmGameMusicData::`vftable'
-	5B0934	const mmPlayerRecord::`vftable'
-	5B093C	const mmInfoBase::`vftable'
+	5AFA61	const mmSingleStunt::`vftable'
+	5AFAD5	const mmSingleRaceMusicData::`vftable'
+	5AFAD9	const mmGameMusicData::`vftable'
+	5AFAF1	const mmPlayerRecord::`vftable'
+	5AFAF9	const mmInfoBase::`vftable'
 siren.obj:
 	4D6600	public: vehSiren::vehSiren(void)
 	4D6630	public: vehSiren::~vehSiren(void)
@@ -6590,8 +6934,9 @@ sky.obj:
 	4650B0	public: virtual void lvlSky::DrawWithNoZState(void)
 	465140	public: virtual void lvlSky::DrawHat(void)
 	465270	public: void lvlSky::SetupFog(float)
-	5B1CFC	const lvlSky::`vftable'
-	5C684C	char * * time_weather_variants
+	5B0EB9	const lvlSky::`vftable'
+	5C5CEC	char * * time_weather_variants
+	654C28	private: static unsigned int lvlSky::sm_ClearColor
 sleep.obj:
 	46C490	public: phSleep::phSleep(void)
 	46C4B0	public: phSleep::phSleep(class phInertialCS *,class phColliderBase *)
@@ -6624,7 +6969,7 @@ slider.obj:
 	4ECD40	public: void UISlider::SetData(float)
 	4ECD60	public: float UISlider::GetFudgeWidth(void)
 	4ECDA0	public: virtual float UISlider::GetScreenHeight(void)
-	5B3954	const UISlider::`vftable'
+	5B2B11	const UISlider::`vftable'
 sliderbar.obj:
 	4F31C0	public: mmSlider::mmSlider(void)
 	4F3250	public: virtual mmSlider::~mmSlider(void)
@@ -6644,7 +6989,7 @@ sliderbar.obj:
 	4F37A0	public: void mmSlider::SetRange(float,float)
 	4F3800	public: virtual void mmSlider::Update(void)
 	4F3820	public: virtual void mmSlider::Cull(void)
-	5B3F40	const mmSlider::`vftable'
+	5B30FD	const mmSlider::`vftable'
 sound.obj:
 	5A3970	public: void audSound::Init(void)
 	5A3990	public: void audSound::Destroy(void)
@@ -6719,7 +7064,7 @@ spinedata.obj:
 	5810F0	public: crSpineData::~crSpineData(void)
 	581110	public: virtual void crSpineData::MatchPose(class crSkeleton &,class crIKGoal &)const 
 	581170	public: virtual void crSpineData::SolveIK(class crSkeleton &,class crIKGoal &)const 
-	5B6748	const crSpineData::`vftable'
+	5B5905	const crSpineData::`vftable'
 splash.obj:
 	4D6A00	public: vehSplash::vehSplash(void)
 	4D6A70	public: virtual void vehSplash::Reset(void)
@@ -6727,7 +7072,7 @@ splash.obj:
 	4D6BD0	public: void vehSplash::Activate(float)
 	4D6BF0	public: virtual void vehSplash::Update(void)
 	4D6F30	public: virtual vehSplash::~vehSplash(void)
-	5B31F4	const vehSplash::`vftable'
+	5B23B1	const vehSplash::`vftable'
 spline.obj:
 	522BC0	public: Spline::Spline(void)
 	522BF0	public: void Spline::Init(float *,int)
@@ -6739,7 +7084,7 @@ spline.obj:
 	5230E0	public: void Spline::Print(int)
 	5231E0	public: void Spline::FixTimeStop(void)
 	523210	public: virtual void Spline::Update(void)
-	5B54C0	const Spline::`vftable'
+	5B467D	const Spline::`vftable'
 spring.obj:
 	531EC0	public: virtual int mmSpringFF::Init(struct IDirectInputDevice2A *)
 	531FC0	public: virtual int mmSpringFF::SetValues(float,float)
@@ -6771,11 +7116,11 @@ state.obj:
 	5237B0	public: mmStatePack::~mmStatePack(void)
 	523800	public: mmStatePack::mmStatePack(void)
 	523850	public: virtual mmPlayerData::~mmPlayerData(void)
-	5B5500	const mmPlayerData::`vftable'
-	5C56AC	char const * * dgGameModeNames
-	6276F8	public: static struct dgStatePack * dgStatePack::Instance
-	6B1610	class mmStatePack MMSTATE
-	6B19F8	class mmPlayerData MMCURRPLAYER
+	5B46BD	const mmPlayerData::`vftable'
+	5C4B4C	char const * * dgGameModeNames
+	626B98	public: static struct dgStatePack * dgStatePack::Instance
+	6B0AB0	class mmStatePack MMSTATE
+	6B0E98	class mmPlayerData MMCURRPLAYER
 static2.obj:
 	4A49A0	public: void modStatic::Optimize(class modShader *)
 	4A4A20	public: void modStatic::DrawNoAlpha(class modShader *)const 
@@ -6787,6 +7132,7 @@ static2.obj:
 	4A4DB0	public: int modStatic::GetAdjunctCount(void)const 
 	4A4DE0	public: int modStatic::GetTriCount(void)const 
 	4A4E30	class modStatic * modGetStatic(char const *,void (*)(class Vector3 &,void *),void *,bool)
+	5C9340	public: static bool modStatic::sm_Packing
 staticdraw.obj:
 	4A4550	public: void modStatic::Draw(class modShader *)const 
 str.obj:
@@ -6814,7 +7160,8 @@ str.obj:
 	4A0A60	public: int string::IsNumeric(void)const 
 	4A0A90	public: void string::operator=(char const *)
 	4A0B00	public: class string string::operator+(class string const &)const 
-	6614D4	char * ExecPath
+	660A74	char * ImageExts
+	660974	char * ExecPath
 stream.obj:
 	4C98D0	private: static class Stream * Stream::AllocStream(char const *,int,struct coreFileMethods const *)
 	4C9970	public: static void Stream::DumpOpenFiles(void)
@@ -6839,7 +7186,6 @@ stream.obj:
 	4CA0B0	int memCloseFile(int)
 	4CA0D0	int memSizeFile(int)
 	4CA0E0	public: static class Stream * Stream::PreLoad(class Stream *)
-	584C90	__getstream
 	5A4C80	public: class audStream * audStream::Create(class audObject *)
 	5A4CC0	public: void audStream::Init(void)
 	5A4CD0	public: void audStream::Destroy(void)
@@ -6852,10 +7198,10 @@ stream.obj:
 	5A4EA0	public: bool audStream::IsFinished(void)
 	5A4EB0	public: void audStream::SetVolume(float)
 	5A4EC0	public: void audStream::SetLooping(bool)
-	5CED78	private: static struct coreFileMethods const * const Stream::sm_DefaultOpenMethods
-	5CED7C	private: static struct coreFileMethods const * const Stream::sm_DefaultCreateMethods
-	6A3EB8	private: static class Stream * Stream::sm_Streams
-	6A3EBC	private: static char (* Stream::sm_Buffers)[4096]
+	5CE218	private: static struct coreFileMethods const * const Stream::sm_DefaultOpenMethods
+	5CE21C	private: static struct coreFileMethods const * const Stream::sm_DefaultCreateMethods
+	6A3358	private: static class Stream * Stream::sm_Streams
+	6A335C	private: static char (* Stream::sm_Buffers)[4096]
 string.obj:
 	4C8180	char * StringDuplicate(char const *)
 	4C81D0	char * formatf(char *,int,char const *,...)
@@ -6875,7 +7221,7 @@ stuck.obj:
 	4D6510	public: virtual void vehStuck::FileIO(class datParser &)
 	4D65E0	public: virtual vehStuck::~vehStuck(void)
 	4D65F0	public: virtual char * vehStuck::GetClassName(void)
-	5B31C0	const vehStuck::`vftable'
+	5B237D	const vehStuck::`vftable'
 surfaceaudio.obj:
 	4DDE50	public: vehSurfaceAudio::vehSurfaceAudio(void)
 	4DDEF0	public: virtual vehSurfaceAudio::~vehSurfaceAudio(void)
@@ -6931,7 +7277,7 @@ suspension.obj:
 	4D98B0	public: virtual void vehSuspension::Update(void)
 	4D9920	public: void vehSuspension::Copy(class vehSuspension const &)
 	4D9980	public: virtual char * vehSuspension::GetClassName(void)
-	5B3370	const vehSuspension::`vftable'
+	5B252D	const vehSuspension::`vftable'
 swdev.obj:
 	4B98B0	public: virtual long __stdcall AgeDevice::GetInfo(unsigned long,void *,unsigned long)
 	4B98D0	public: virtual long __stdcall AgeDevice::GetClipPlane(unsigned long,float *)
@@ -6984,9 +7330,7 @@ swdev.obj:
 	4BA6D0	public: virtual long __stdcall AgeDevice::QueryInterface(struct _GUID const &,void * *)
 	4BA6F0	public: virtual long __stdcall AgeDevice::Initialize(struct IDirectDrawSurface7 *)
 	4BA890	_CreateAgeDevice
-	5B2D3C	const AgeDevice::`vftable'
-system.obj:
-	581808	_system
+	5B1EF9	const AgeDevice::`vftable'
 tdwidget.obj:
 	4F1810	public: TextDropWidget::TextDropWidget(void)
 	4F18D0	public: virtual TextDropWidget::~TextDropWidget(void)
@@ -7006,7 +7350,7 @@ tdwidget.obj:
 	4F1D30	public: void TextDropWidget::SetActive(int)
 	4F1D40	public: void TextDropWidget::SetDisabledMask(long)
 	4F1D60	public: long TextDropWidget::GetDisabledMask(void)
-	5B3EA0	const TextDropWidget::`vftable'
+	5B305D	const TextDropWidget::`vftable'
 testgame.obj:
 	401010	void ProgressRect(int,int,int,int,unsigned int)
 	4010F0	void ProgressCB(char const *,int)
@@ -7016,16 +7360,17 @@ testgame.obj:
 	402350	void ageProcessEvents(void)
 	402360	_main
 	402600	void __stdcall `vector constructor iterator'(void *,unsigned int,int,void (__thiscall*)(void *))
-	5C28D4	char * APPTITLE
-	5C28D8	char * DEFAULT_CITY
-	5C28DC	char * VERSION_STRING
-	5C28E0	char const * const szMagicName
-	5E0CC4	int (* __VtResumeSampling)(void)
-	5E0CD8	int (* __VtPauseSampling)(void)
-	5E0CF8	bool NeedStartup
-	5E0CF9	bool ZoneStartup
-	5E0CFA	unsigned char GraphicsChange
-	5E0CFB	unsigned char GraphicsPreviousMenu
+	5C1D70	int page_override
+	5C1D74	char * APPTITLE
+	5C1D78	char * DEFAULT_CITY
+	5C1D7C	char * VERSION_STRING
+	5C1D80	char const * const szMagicName
+	5E0164	int (* __VtResumeSampling)(void)
+	5E0178	int (* __VtPauseSampling)(void)
+	5E0198	bool NeedStartup
+	5E0199	bool ZoneStartup
+	5E019A	unsigned char GraphicsChange
+	5E019B	unsigned char GraphicsPreviousMenu
 texeldamage.obj:
 	591CA0	public: fxTexelDamage::fxTexelDamage(void)
 	591CC0	public: fxTexelDamage::~fxTexelDamage(void)
@@ -7040,8 +7385,8 @@ texmovie.obj:
 	4B4B30	public: void gfxTextureMovie::Update(float)
 	4B4BA0	private: gfxTextureMovie::gfxTextureMovie(char const *,int)
 	4B4C00	public: void gfxTextureMovie::AddClient(class gfxTexture * *)
-	6A20F8	class HashTable MovieHash
-	6A2110	protected: static class gfxTextureMovie * gfxTextureMovie::sm_First
+	6A1598	class HashTable MovieHash
+	6A15B0	protected: static class gfxTextureMovie * gfxTextureMovie::sm_First
 textdrop.obj:
 	4E7C80	public: UITextDropdown::UITextDropdown(void)
 	4E7D20	public: virtual UITextDropdown::~UITextDropdown(void)
@@ -7063,7 +7408,7 @@ textdrop.obj:
 	4E8820	public: int UITextDropdown::AnyEnabled(void)
 	4E8830	public: virtual void UITextDropdown::Cull(void)
 	4E88C0	public: static int gfxPipeline::GetWidth(void)
-	5B36E8	const UITextDropdown::`vftable'
+	5B28A5	const UITextDropdown::`vftable'
 textfield.obj:
 	4E6690	public: UITextField::UITextField(void)
 	4E67B0	public: virtual UITextField::~UITextField(void)
@@ -7093,8 +7438,8 @@ textfield.obj:
 	4E73E0	public: virtual void uiWidget::SetPosition(float,float)
 	4E73F0	public: virtual float uiWidget::GetScreenHeight(void)
 	4E7430	public: virtual void UITextField::Update(void)
-	5B3618	const UITextField::`vftable'
-	5B367C	const uiWidget::`vftable'
+	5B27D5	const UITextField::`vftable'
+	5B2839	const uiWidget::`vftable'
 textroller.obj:
 	4E88D0	public: UITextRoller::UITextRoller(void)
 	4E89A0	public: virtual UITextRoller::~UITextRoller(void)
@@ -7109,7 +7454,7 @@ textroller.obj:
 	4E92E0	public: int UITextRoller::Inc(void)
 	4E9300	public: int UITextRoller::Dec(void)
 	4E9320	public: virtual void UITextRoller::Cull(void)
-	5B3754	const UITextRoller::`vftable'
+	5B2911	const UITextRoller::`vftable'
 textroller2.obj:
 	4E93F0	public: UITextRoller2::UITextRoller2(void)
 	4E94A0	public: virtual UITextRoller2::~UITextRoller2(void)
@@ -7125,7 +7470,7 @@ textroller2.obj:
 	4EA070	public: int UITextRoller2::Inc(void)
 	4EA0A0	public: int UITextRoller2::Dec(void)
 	4EA0D0	public: virtual void UITextRoller2::Cull(void)
-	5B37BC	const UITextRoller2::`vftable'
+	5B2979	const UITextRoller2::`vftable'
 texture.obj:
 	4AC8C0	int ilog2(int)
 	4AC8E0	private: gfxTexture::gfxTexture(void)
@@ -7176,49 +7521,51 @@ texture.obj:
 	4AE4D0	public: static class gfxBitmap * gfxBitmap::Create(int,int,bool)
 	4AE580	public: void gfxBitmap::Clear(unsigned int)
 	4AE5C0	public: bool gfxBitmap::Load(class gfxImage *)
-	684524	private: static bool gfxTexture::sm_UseInternalCache
-	684528	private: static unsigned int gfxTextureCacheEntry::sm_CurrentTime
-	68452C	private: static class gfxTextureCachePool * gfxTexture::sm_FirstPool
-	684D34	public: static bool gfxTexture::sm_EnableSetLOD
-	684D35	private: static unsigned char gfxTexture::sm_LOD
-	684D36	public: static bool gfxTexture::sm_Allow32
-	684D38	private: static class gfxTexture * gfxTexture::sm_First
-	684D3C	private: static class gfxTexture * gfxTexture::sm_FirstActive
-	684D40	private: static class gfxBitmap * gfxBitmap::sm_First
+	6839C4	private: static bool gfxTexture::sm_UseInternalCache
+	6839C8	private: static unsigned int gfxTextureCacheEntry::sm_CurrentTime
+	6839CC	private: static class gfxTextureCachePool * gfxTexture::sm_FirstPool
+	6841D4	public: static bool gfxTexture::sm_EnableSetLOD
+	6841D5	private: static unsigned char gfxTexture::sm_LOD
+	6841D6	public: static bool gfxTexture::sm_Allow32
+	6841D8	private: static class gfxTexture * gfxTexture::sm_First
+	6841DC	private: static class gfxTexture * gfxTexture::sm_FirstActive
+	6841E0	private: static class gfxBitmap * gfxBitmap::sm_First
 texvar.obj:
 	442F10	void InstallTextureVariantHandler(void)
-	6276EC	bool EnableTextureVariantHandler
+	626B8C	bool EnableTextureVariantHandler
 timemgr.obj:
 	4C6300	public: static void datTimeManager::Reset(void)
 	4C6340	public: static void datTimeManager::Update(void)
 	4C64F0	public: static void datTimeManager::SetTempOverSampling(bool,int)
 	4C6580	public: static void datTimeManager::RealTime(float)
 	4C65D0	public: static void datTimeManager::FixedFrame(float,unsigned int)
-	5CE820	private: static float datTimeManager::Seconds
-	5CE824	private: static float datTimeManager::ActualSeconds
-	5CE828	private: static float datTimeManager::InvSeconds
-	5CE82C	private: static float datTimeManager::FPS
-	5CE830	private: static float datTimeManager::SampleStep
-	5CE834	private: static float datTimeManager::ClampMax
-	5CE838	private: static float datTimeManager::ClampMin
-	5CE83C	private: static unsigned int datTimeManager::OverSamples
-	5CE840	private: static bool datTimeManager::FirstFrame
-	6A3C3C	private: static float datTimeManager::PrevElapsedTime
-	6A3C40	private: static float datTimeManager::ElapsedTime
-	6A3C44	private: static int datTimeManager::TempOverSampleAmount
-	6A3C48	private: static class Timer datTimeManager::Time
-	6A3C4C	private: static float datTimeManager::TempSeconds
-	6A3C50	private: static unsigned int datTimeManager::FrameCount
-	6A3C54	private: static bool datTimeManager::ShowFrame
-	6A3C55	private: static bool datTimeManager::FrameStep
-	6A3C58	private: static enum datTimeManager::EnumTimeMode datTimeManager::Mode
-	6A3C5C	private: static bool datTimeManager::TempOverSampling
+	5CDCC0	private: static float datTimeManager::Seconds
+	5CDCC4	private: static float datTimeManager::ActualSeconds
+	5CDCC8	private: static float datTimeManager::InvSeconds
+	5CDCCC	private: static float datTimeManager::FPS
+	5CDCD0	private: static float datTimeManager::SampleStep
+	5CDCD4	private: static float datTimeManager::ClampMax
+	5CDCD8	private: static float datTimeManager::ClampMin
+	5CDCDC	private: static unsigned int datTimeManager::OverSamples
+	5CDCE0	private: static bool datTimeManager::FirstFrame
+	6A30DC	private: static float datTimeManager::PrevElapsedTime
+	6A30E0	private: static float datTimeManager::ElapsedTime
+	6A30E4	private: static int datTimeManager::TempOverSampleAmount
+	6A30E8	private: static class Timer datTimeManager::Time
+	6A30EC	private: static float datTimeManager::TempSeconds
+	6A30F0	private: static unsigned int datTimeManager::FrameCount
+	6A30F4	private: static bool datTimeManager::ShowFrame
+	6A30F5	private: static bool datTimeManager::FrameStep
+	6A30F8	private: static enum datTimeManager::EnumTimeMode datTimeManager::Mode
+	6A30FC	private: static bool datTimeManager::TempOverSampling
 timer.obj:
+	4C77E0	public: static unsigned int Timer::Ticks(void)
 	4C7810	public: static unsigned int Timer::QuickTicks(void)
 	4C7840	public: Timer::Timer(void)
 	4C7980	public: static void Timer::BeginBenchmark(void)
 	4C79F0	public: static void Timer::EndBenchmark(void)
-	6A3D04	private: static float Timer::TicksToMilliseconds
+	6A319C	private: static float Timer::QuickTicksToMilliseconds
+	6A31A4	private: static float Timer::TicksToMilliseconds
 toggle.obj:
 	4F39E0	public: mmToggle::mmToggle(void)
 	4F3A00	public: virtual mmToggle::~mmToggle(void)
@@ -7227,7 +7574,7 @@ toggle.obj:
 	4F3B40	private: void mmToggle::SetSize(float,float)
 	4F3BF0	public: virtual void mmToggle::Update(void)
 	4F3C10	public: virtual void mmToggle::Cull(void)
-	5B3F74	const mmToggle::`vftable'
+	5B3131	const mmToggle::`vftable'
 toggle2.obj:
 	4F3CB0	public: mmToggle2::mmToggle2(void)
 	4F3CD0	public: virtual mmToggle2::~mmToggle2(void)
@@ -7236,7 +7583,7 @@ toggle2.obj:
 	4F3DC0	public: void mmToggle2::SetPosition(float,float)
 	4F3E60	public: virtual void mmToggle2::Update(void)
 	4F3E80	public: virtual void mmToggle2::Cull(void)
-	5B3FA8	const mmToggle2::`vftable'
+	5B3165	const mmToggle2::`vftable'
 togglebutton.obj:
 	4EDE10	public: UIToggleButton::UIToggleButton(void)
 	4EDE90	public: virtual UIToggleButton::~UIToggleButton(void)
@@ -7246,7 +7593,7 @@ togglebutton.obj:
 	4EDFE0	public: virtual void UIToggleButton::DoToggle(void)
 	4EE000	public: virtual void UIToggleButton::Action(union eqEvent)
 	4EE0B0	public: virtual void UIToggleButton::Update(void)
-	5B3BAC	const UIToggleButton::`vftable'
+	5B2D69	const UIToggleButton::`vftable'
 togglebutton2.obj:
 	4EE0C0	public: UIToggleButton2::UIToggleButton2(void)
 	4EE140	public: virtual UIToggleButton2::~UIToggleButton2(void)
@@ -7260,7 +7607,7 @@ togglebutton2.obj:
 	4EE410	public: virtual void UIToggleButton2::Update(void)
 	4EE420	public: virtual void UIToggleButton2::Enable(void)
 	4EE430	public: virtual void UIToggleButton2::Disable(void)
-	5B3C1C	const UIToggleButton2::`vftable'
+	5B2DD9	const UIToggleButton2::`vftable'
 token.obj:
 	4C8210	public: void datBaseTokenizer::Init(char const *,class Stream *)
 	4C8240	private: void datBaseTokenizer::PushBack(char const *,int)
@@ -7317,10 +7664,10 @@ token.obj:
 	4C8FB0	public: class datBaseTokenizer & datMultiTokenizer::GetWriteTokenizer(char const *,class Stream *,bool,char const *)
 	4C9000	public: datTokenizer::datTokenizer(void)
 	4C9010	public: datTokenizer::datTokenizer(char const *,class Stream *)
-	5B2E7C	const datBinTokenizer::`vftable'
-	5B2EC8	const datTokenizer::`vftable'
-	5CEB6C	public: static void (* datBaseTokenizer::sm_Errorf)(char const *,...)
-	5CEB70	public: static int datBaseTokenizer::CommentChar
+	5B2039	const datBinTokenizer::`vftable'
+	5B2085	const datTokenizer::`vftable'
+	5CE00C	public: static void (* datBaseTokenizer::sm_Errorf)(char const *,...)
+	5CE010	public: static int datBaseTokenizer::CommentChar
 track.obj:
 	465EC0	public: lvlTrackManager::lvlTrackManager(void)
 	465ED0	public: lvlTrackManager::~lvlTrackManager(void)
@@ -7352,7 +7699,7 @@ trackcs.obj:
 	51FA80	public: virtual void camTrackCS::FileIO(class datParser &)
 	51FD50	public: virtual Spline::~Spline(void)
 	51FD60	public: virtual char * camTrackCS::GetClassName(void)
-	5B51CC	const camTrackCS::`vftable'
+	5B4389	const camTrackCS::`vftable'
 trailer.obj:
 	4D6F40	public: vehTrailer::vehTrailer(void)
 	4D71A0	public: virtual vehTrailer::~vehTrailer(void)
@@ -7386,9 +7733,9 @@ trailer.obj:
 	4D8500	[thunk]:public: virtual void vehTrailer::Update`adjustor{180}' (void)
 	4D8510	public: virtual char * vehTrailer::GetClassName(void)
 	4D8520	public: virtual class phInertialCS * vehTrailer::GetICS(void)
-	5B3230	const vehTrailer::`vftable'{for `asNode'}
-	5B3264	const vehTrailer::`vftable'{for `dgPhysEntity'}
-	5B328C	const vehTrailerInstance::`vftable'
+	5B23ED	const vehTrailer::`vftable'{for `asNode'}
+	5B2421	const vehTrailer::`vftable'{for `dgPhysEntity'}
+	5B2449	const vehTrailerInstance::`vftable'
 trailerjoint.obj:
 	592CC0	public: dgTrailerJoint::dgTrailerJoint(void)
 	592CF0	public: virtual dgTrailerJoint::~dgTrailerJoint(void)
@@ -7426,8 +7773,8 @@ trailerjoint.obj:
 	595B20	public: virtual bool dgTrailerJoint::Save(void)
 	595B30	public: virtual bool dgTrailerJoint::IsBroken(void)const 
 	595B70	public: void Vector3::InvScale(float)
-	5B8940	const dgTrailerJoint::`vftable'{for `phJoint'}
-	5B8958	const dgTrailerJoint::`vftable'{for `asFileIO'}
+	5B7AFD	const dgTrailerJoint::`vftable'{for `phJoint'}
+	5B7B15	const dgTrailerJoint::`vftable'{for `asFileIO'}
 train.obj:
 	5788A0	public: gizTrainCar::gizTrainCar(void)
 	5788C0	public: gizTrainCar::~gizTrainCar(void)
@@ -7450,8 +7797,8 @@ train.obj:
 	579170	public: virtual void gizTrainMgr::Update(void)
 	5791B0	private: void gizTrainMgr::ApplyTuning(void)
 	579250	public: virtual unsigned int gizTrainCar::SizeOf(void)
-	5B63DC	const gizTrainCar::`vftable'
-	5B6454	const gizTrainMgr::`vftable'
+	5B5599	const gizTrainCar::`vftable'
+	5B5611	const gizTrainMgr::`vftable'
 transitioncs.obj:
 	521530	public: camTransitionCS::camTransitionCS(void)
 	5215C0	public: virtual camTransitionCS::~camTransitionCS(void)
@@ -7464,7 +7811,7 @@ transitioncs.obj:
 	521C30	public: void camTransitionCS::StartTransition(void)
 	521CA0	public: void camTransitionCS::StartNextTransition(void)
 	521CE0	public: void camTransitionCS::ReverseTransition(void)
-	5B53F4	const camTransitionCS::`vftable'
+	5B45B1	const camTransitionCS::`vftable'
 transmission.obj:
 	4CF0F0	public: vehTransmission::vehTransmission(void)
 	4CF200	public: virtual void vehTransmission::Reset(void)
@@ -7481,12 +7828,12 @@ transmission.obj:
 	4CF700	public: int vehTransmission::SetCurrentGear(int)
 	4CF740	public: virtual void vehTransmission::FileIO(class datParser &)
 	4CF880	public: virtual char * vehTransmission::GetClassName(void)
-	5B3034	const vehTransmission::`vftable'
+	5B21F1	const vehTransmission::`vftable'
 tree.obj:
 	442B00	public: dgTreeRenderer::dgTreeRenderer(void)
 	442B20	public: void dgTreeRenderer::AddTree(class dgBangerInstance *,int)
 	442B50	public: void dgTreeRenderer::RenderTrees(void)
-	627680	private: static class dgTreeRenderer * dgTreeRenderer::sm_Instance
+	626B20	private: static class dgTreeRenderer * dgTreeRenderer::sm_Instance
 tscroll.obj:
 	4EA1E0	public: UITextScroll::UITextScroll(void)
 	4EA2F0	public: virtual UITextScroll::~UITextScroll(void)
@@ -7509,7 +7856,7 @@ tscroll.obj:
 	4EADD0	private: void UITextScroll::InitTextScroll(class string)
 	4EAF00	private: void UITextScroll::AddTextScrollLine(char *,int)
 	4EAF80	private: void UITextScroll::AddTextScrollLine(char *)
-	5B3820	const UITextScroll::`vftable'
+	5B29DD	const UITextScroll::`vftable'
 ttip.obj:
 	4F1620	public: mmToolTip::mmToolTip(void)
 	4F1690	public: virtual mmToolTip::~mmToolTip(void)
@@ -7517,7 +7864,7 @@ ttip.obj:
 	4F17A0	public: void mmToolTip::SetText(struct LocString *)
 	4F17C0	public: void mmToolTip::Switch(int)
 	4F17D0	public: virtual void mmToolTip::Update(void)
-	5B3E6C	const mmToolTip::`vftable'
+	5B3029	const mmToolTip::`vftable'
 valloc.obj:
 	5771E0	public: memSafeHeap::memSafeHeap(void)
 	577200	public: memSafeHeap::~memSafeHeap(void)
@@ -7542,6 +7889,10 @@ vector3.obj:
 	4C0530	public: void Vector3::GetPolar(class Vector3 const &,class Vector4 *,class Vector3 *)const 
 	4C05D0	public: void Vector3::Extend(float)
 	4C0620	public: void Vector3::Extend(class Vector3 const &,float)
+	6A2FA8	class Vector3 ORIGIN
+	6A2FB8	class Vector3 XAXIS
+	6A2FC8	class Vector3 YAXIS
+	6A2FD8	class Vector3 ZAXIS
 vector4.obj:
 	4C5250	public: void Vector4::Print(void)const 
 	4C5290	public: void Vector4::Print(char const *)const 
@@ -7557,7 +7908,9 @@ vehform.obj:
 	533BF0	public: void mmVehicleForm::SetShape(char *,char *,char *,class Vector3 *)
 	534040	public: virtual void mmVehicleForm::Update(void)
 	534070	public: virtual void mmVehicleForm::Cull(void)
-	5B5694	const mmVehicleForm::`vftable'
+	5B4851	const mmVehicleForm::`vftable'
+	5D664C	char * * MiscMeshNames
+	6B121C	private: static class gfxTexture * mmVehicleForm::SphMapTex
 vehicle.obj:
 	5056D0	public: Vehicle::Vehicle(int)
 	5057B0	public: virtual Vehicle::~Vehicle(void)
@@ -7565,7 +7918,7 @@ vehicle.obj:
 	5057E0	public: void Vehicle::SetSubMenuButtons(void)
 	505800	public: virtual void Vehicle::PreSetup(void)
 	505810	public: virtual void Vehicle::PostSetup(void)
-	5B4844	const Vehicle::`vftable'
+	5B3A01	const Vehicle::`vftable'
 vehinfo.obj:
 	529720	public: mmVehInfo::mmVehInfo(void)
 	529770	public: virtual mmVehInfo::~mmVehInfo(void)
@@ -7575,7 +7928,7 @@ vehinfo.obj:
 	529A20	public: void mmVehInfo::Print(void)
 	529AA0	public: unsigned long mmVehInfo::GetTuningCRC(void)
 	529AB0	public: void mmVehInfo::ComputeTuningCRC(void)
-	5B5550	const mmVehInfo::`vftable'
+	5B470D	const mmVehInfo::`vftable'
 vehlist.obj:
 	524550	public: mmVehList::mmVehList(void)
 	524570	public: virtual mmVehList::~mmVehList(void)
@@ -7587,10 +7940,11 @@ vehlist.obj:
 	524720	public: void mmVehList::Load(char *)
 	524810	public: void mmVehList::Print(void)
 	524860	bool isVehInfoFile(char const *)
+	5248D0	void LoadVehListCB(char const *,bool,void *)
 	524950	public: void mmVehList::LoadAll(void)
-	5B550C	const mmVehList::`vftable'
-	5D4814	char * * vehLoadNameList
-	6B1CA8	class mmVehList * VehicleListPtr
+	5B46C9	const mmVehList::`vftable'
+	5D3CB4	char * * vehLoadNameList
+	6B1148	class mmVehList * VehicleListPtr
 vgl.obj:
 	4A5370	void vgl_VERTEX_VCT1(float,float,float)
 	4A5400	void vgl_VERTEX_VNT1(float,float,float)
@@ -7613,18 +7967,18 @@ vgl.obj:
 	4A6190	void tglDrawParticle(class Vector3 const &,float,class Vector4 const &)
 	4A6550	void tglDrawRotatedParticle(class Vector3 const &,float,float,class Vector4 const &)
 	4A7880	unsigned int mkfrgba(float,float,float,float)
-	661928	unsigned int vglCloudMapEnable
-	661970	void (* vglVertex)(float,float,float)
-	661974	unsigned int vglCurrentColor
-	682B48	struct vglVCT1_t * vglVCT1
-	682B4C	float vglCurrentNZ
-	682B50	float vglCurrentNX
-	682B54	float vglCurrentNY
-	682B58	int vglCount
-	682B5C	float vglCurrentT
-	682B60	float vglCurrentS
-	682B68	struct vglVNT1_t * vglVNT1
-	682B74	class gfxTexture * vglCloudMapTexture
+	660DC8	unsigned int vglCloudMapEnable
+	660E10	void (* vglVertex)(float,float,float)
+	660E14	unsigned int vglCurrentColor
+	681FE8	struct vglVCT1_t * vglVCT1
+	681FEC	float vglCurrentNZ
+	681FF0	float vglCurrentNX
+	681FF4	float vglCurrentNY
+	681FF8	int vglCount
+	681FFC	float vglCurrentT
+	682000	float vglCurrentS
+	682008	struct vglVNT1_t * vglVNT1
+	682014	class gfxTexture * vglCloudMapTexture
 view.obj:
 	596200	public: asViewCS::asViewCS(void)
 	596330	public: void asViewCS::SetAzimuth(void)
@@ -7637,7 +7991,7 @@ view.obj:
 	5968E0	public: void asViewCS::UpdateTrack(void)
 	596C80	public: void asViewCS::UpdateStereo(void)
 	596E10	public: virtual asViewCS::~asViewCS(void)
-	5B89B0	const asViewCS::`vftable'
+	5B7B6D	const asViewCS::`vftable'
 viewcs.obj:
 	51FD70	public: camViewCS::camViewCS(void)
 	51FE20	public: virtual camViewCS::~camViewCS(void)
@@ -7651,14 +8005,14 @@ viewcs.obj:
 	5200A0	public: void camViewCS::ForceMatrixDelta(class Vector3 const &)
 	5200C0	public: void camViewCS::OneShot(void)
 	5200D0	public: virtual void camViewCS::FileIO(class datParser &)
-	5B5220	const camViewCS::`vftable'
+	5B43DD	const camViewCS::`vftable'
 viewmgr.obj:
 	431C40	public: mmViewMgr::mmViewMgr(void)
 	431C60	public: virtual mmViewMgr::~mmViewMgr(void)
 	431C80	public: void mmViewMgr::Init(class mmHUD *,class mmHudMap *,class mmPlayer *)
 	431D10	public: void mmViewMgr::SetViewSetting(int)
 	432100	public: virtual void mmViewMgr::Update(void)
-	5B10F0	const mmViewMgr::`vftable'
+	5B02AD	const mmViewMgr::`vftable'
 viewport.obj:
 	4B13A0	private: gfxViewport::gfxViewport(void)
 	4B14A0	public: void gfxViewport::ResetWindow(void)
@@ -7669,7 +8023,6 @@ viewport.obj:
 	4B1960	public: void gfxViewport::Project(class Vector4 &,class Vector4 &)
 	4B19B0	public: float gfxViewport::ComputeVFOV(float)const 
 	4B19D0	public: enum gfxCullStatus gfxViewport::IsSphereVisible(float,float,float,float,float *)const 
-	4B2B50	public: static void gfxViewport::DoPerspective(class gfxViewport *)
 vscrollbar.obj:
 	4F0300	public: UIVScrollBar::UIVScrollBar(void)
 	4F03A0	public: virtual UIVScrollBar::~UIVScrollBar(void)
@@ -7689,7 +8042,7 @@ vscrollbar.obj:
 	4F0CC0	public: virtual void UIVScrollBar::SetPosition(float,float)
 	4F0CE0	public: virtual void UIVScrollBar::Enable(void)
 	4F0D00	public: virtual void UIVScrollBar::Disable(void)
-	5B3DD4	const UIVScrollBar::`vftable'
+	5B2F91	const UIVScrollBar::`vftable'
 vselect.obj:
 	4F5470	public: VehicleSelectBase::VehicleSelectBase(int)
 	4F55F0	public: void VehicleSelectBase::IncColor(void)
@@ -7724,15 +8077,16 @@ vselect.obj:
 	4F7A70	public: void VehicleSelectBase::IncCar(void)
 	4F7A80	public: void VehicleSelectBase::SetShowcaseFlag(void)
 	4F7A90	public: int mmVehInfo::IsValid(void)
-	5B4040	const VehicleSelectBase::`vftable'
+	5B31FD	const VehicleSelectBase::`vftable'
+	5CFF88	public: static float VehicleSelectBase::PolarInclination
+	5CFF8C	public: static float VehicleSelectBase::CurrentUIDist
+	5CFF90	public: static float VehicleSelectBase::PolarApproach
 vshow.obj:
 	505470	public: VehShowcase::VehShowcase(int)
 	5055C0	public: virtual VehShowcase::~VehShowcase(void)
 	505620	public: virtual void VehShowcase::PreSetup(void)
 	505690	public: virtual void VehShowcase::PostSetup(void)
-	5B47FC	const VehShowcase::`vftable'
-vsprintf.obj:
-	58323B	_vsprintf
+	5B39B9	const VehShowcase::`vftable'
 vswidget.obj:
 	4F27D0	public: VSWidget::VSWidget(void)
 	4F2860	public: virtual VSWidget::~VSWidget(void)
@@ -7750,7 +8104,7 @@ vswidget.obj:
 	4F2DE0	public: int VSWidget::Action(union eqEvent,float,float,int)
 	4F2EA0	public: void VSWidget::EvalMouseXY(float,float,int)
 	4F3020	public: virtual void VSWidget::Cull(void)
-	5B3F0C	const VSWidget::`vftable'
+	5B30C9	const VSWidget::`vftable'
 waypoints.obj:
 	434260	public: mmWaypoints::mmWaypoints(void)
 	434370	public: virtual mmWaypoints::~mmWaypoints(void)
@@ -7779,10 +8133,11 @@ waypoints.obj:
 	435C60	protected: void mmWaypoints::SetCurrentGoals(int)
 	435CA0	public: int mmWaypoints::AnyDrawn(void)
 	435CE0	public: int mmWaypoints::AIWPHit(int,int,class Matrix34,class Vector3,float)
-	435DE0	public: int mmWaypoints::AnyWPHits(int)
-	435F60	protected: void mmWaypoints::ClearWaypoint(int)
-	4360C0	public: void mmWaypoints::DisplayHUDMessage(int)
-	5B123C	const mmWaypoints::`vftable'
+	435DE0	public: int mmWaypoints::AnyAIWPHit(unsigned int &,int,class Matrix34,class Vector3,float)
+	435F60	public: int mmWaypoints::AnyWPHits(int)
+	4360C0	protected: void mmWaypoints::ClearWaypoint(int)
+	4361D0	public: void mmWaypoints::DisplayHUDMessage(int)
+	5B03F9	const mmWaypoints::`vftable'
 wheel.obj:
 	4D2190	public: vehWheel::vehWheel(void)
 	4D22E0	public: virtual void vehWheel::Reset(void)
@@ -7803,13 +8158,14 @@ wheel.obj:
 	4D4110	public: void vehWheel::CopyVars(class vehWheel *)
 	4D41C0	public: virtual void vehWheel::FileIO(class datParser &)
 	4D43C0	public: virtual char * vehWheel::GetClassName(void)
-	5B30D4	const vehWheel::`vftable'
+	5B2291	const vehWheel::`vftable'
+	5CEB58	public: static float vehWheel::WeatherFriction
 wheelcheap.obj:
 	59D790	public: vehWheelCheap::vehWheelCheap(void)
 	59D860	public: virtual void vehWheelCheap::Reset(void)
 	59D890	public: void vehWheelCheap::Init(class Vector3 *,class aiVehicleData *,class phInertialCS *)
 	59D970	public: virtual void vehWheelCheap::Update(void)
-	5B8A98	const vehWheelCheap::`vftable'
+	5B7C55	const vehWheelCheap::`vftable'
 wheelptx.obj:
 	4D1C00	public: vehWheelPtx::vehWheelPtx(void)
 	4D1C60	public: virtual vehWheelPtx::~vehWheelPtx(void)
@@ -7820,10 +8176,10 @@ wheelptx.obj:
 	4D1E40	public: virtual void vehWheelPtx::Update(void)
 	4D1E90	public: void vehWheelPtx::UpdateWheel(class vehWheel *)
 	4D1EF0	public: void vehWheelPtx::Blast(class vehWheel *,float,int,int)
-	5B30A0	const vehWheelPtx::`vftable'
-	5CF604	public: static char * vehWheelPtx::TexName
-	5CF608	public: static char * * vehWheelPtx::PtxName
-	6AFFAC	public: static class asBirthRule * * vehWheelPtx::Rule
+	5B225D	const vehWheelPtx::`vftable'
+	5CEAA4	public: static char * vehWheelPtx::TexName
+	5CEAA8	public: static char * * vehWheelPtx::PtxName
+	6AF44C	public: static class asBirthRule * * vehWheelPtx::Rule
 widget.obj:
 	4E7440	public: uiWidget::uiWidget(void)
 	4E7470	public: void uiWidget::AddToolTip(class UIMenu *,struct LocString *)
@@ -7838,52 +8194,53 @@ winpipe.obj:
 	4A90B0	public: static class gfxViewport * gfxPipeline::CreateViewport(void)
 	4A9110	public: static void gfxPipeline::Manage(void)
 	4A9180	public: static void gfxPipeline::SetTitle(char const *)
-	6830E4	private: static int gfxPipeline::m_ZDepth
-	6830EC	private: static int gfxPipeline::m_X
-	6830F4	private: static float gfxPipeline::m_fWidth
-	6830F8	private: static int gfxPipeline::m_ColorDepth
-	6830FC	public: static class gfxViewport * gfxPipeline::VP
-	683100	private: static int gfxPipeline::m_iHeight
-	683104	int gfxDebug
-	68310C	public: static class gfxViewport * gfxPipeline::OrthoVP
-	683110	private: static int gfxPipeline::m_Y
-	683114	private: static unsigned int gfxPipeline::m_EvtFlags
-	683120	private: static float gfxPipeline::m_fHeight
-	683124	private: static class gfxViewport * gfxPipeline::m_Viewport
-	683128	private: static int gfxPipeline::m_iWidth
+	682584	private: static int gfxPipeline::m_ZDepth
+	68258C	private: static int gfxPipeline::m_X
+	682594	private: static float gfxPipeline::m_fWidth
+	682598	private: static int gfxPipeline::m_ColorDepth
+	68259C	public: static class gfxViewport * gfxPipeline::VP
+	6825A0	private: static int gfxPipeline::m_iHeight
+	6825A4	int gfxDebug
+	6825A8	int gfxIcon
+	6825AC	public: static class gfxViewport * gfxPipeline::OrthoVP
+	6825B0	private: static int gfxPipeline::m_Y
+	6825B4	private: static unsigned int gfxPipeline::m_EvtFlags
+	6825C0	private: static float gfxPipeline::m_fHeight
+	6825C4	private: static class gfxViewport * gfxPipeline::m_Viewport
+	6825C8	private: static int gfxPipeline::m_iWidth
 winpriv.obj:
 	4BACD0	public: winDispatchable::winDispatchable(unsigned int)
 	4BAD00	public: virtual winDispatchable::~winDispatchable(void)
 	4BAD20	long __stdcall InputWindowProc(struct HWND__ *,unsigned int,unsigned int,long)
 	4BB1A0	void diInit(void)
-	5B2E04	const winDispatchable::`vftable'
-	6830D0	bool inWindow
-	5CA3EC	bool pageFlip
-	5CA3ED	bool bWinBorder
-	5CA3EE	bool useMultiTexture
-	682F9C	struct IDirectDrawSurface7 * lpdsBack2
-	682FA0	struct HWND__ * hwndParent
-	682FA4	struct IDirectDrawSurface7 * lpdsZ
-	682FA8	char (* interfaceNames)[32]
-	6830A8	struct IDirectDraw7 * lpDD
-	6830AC	struct IDirect3D7 * lpD3D
-	6830B0	struct IDirectDrawSurface7 * lpdsFront
-	6830B8	struct HWND__ * hwndMain
-	6830BC	struct IDirectDrawSurface7 * lpdsBack
-	6A2A60	struct IDirect3DDevice7 * lpD3DDevSoftware
-	6830C4	struct IDirectDrawClipper * lpClip
-	6830C8	struct IDirect3DDevice7 * lpD3DDev
-	6830CC	struct IDirectDrawSurface7 * lpdsRend
-	6830D1	bool isMaximized
-	6830D2	bool tripleBuffer
-	6830D3	bool useReference
-	6830D4	bool useSoftware
-	6830D5	bool useAgeSoftware
-	6830D6	bool useBlade
-	6830D7	bool useSysMem
-	6830D8	int useInterface
-	6830DC	int interfaceCount
-	6A3880	struct IDirectInputA * lpDI
+	5B1FC1	const winDispatchable::`vftable'
+	682570	bool inWindow
+	5C988C	bool pageFlip
+	5C988D	bool bWinBorder
+	5C988E	bool useMultiTexture
+	68243C	struct IDirectDrawSurface7 * lpdsBack2
+	682440	struct HWND__ * hwndParent
+	682444	struct IDirectDrawSurface7 * lpdsZ
+	682448	char (* interfaceNames)[32]
+	682548	struct IDirectDraw7 * lpDD
+	68254C	struct IDirect3D7 * lpD3D
+	682550	struct IDirectDrawSurface7 * lpdsFront
+	682558	struct HWND__ * hwndMain
+	68255C	struct IDirectDrawSurface7 * lpdsBack
+	6A1F00	struct IDirect3DDevice7 * lpD3DDevSoftware
+	682564	struct IDirectDrawClipper * lpClip
+	682568	struct IDirect3DDevice7 * lpD3DDev
+	68256C	struct IDirectDrawSurface7 * lpdsRend
+	682571	bool isMaximized
+	682572	bool tripleBuffer
+	682573	bool useReference
+	682574	bool useSoftware
+	682575	bool useAgeSoftware
+	682576	bool useBlade
+	682577	bool useSysMem
+	682578	int useInterface
+	68257C	int interfaceCount
+	6A2D20	struct IDirectInputA * lpDI
 wphud.obj:
 	4363D0	public: mmWPHUD::mmWPHUD(void)
 	4364D0	public: virtual mmWPHUD::~mmWPHUD(void)
@@ -7931,11 +8288,11 @@ wphud.obj:
 	438920	public: virtual mmGameHUD::~mmGameHUD(void)
 	438960	public: virtual void mmWPHUD::PostUpdate(void)
 	438970	public: virtual void mmCircuitHUD::PostUpdate(void)
-	5B127C	const mmWPHUD::`vftable'
-	5B12B4	const mmGameHUD::`vftable'
-	5B12EC	const mmCircuitHUD::`vftable'
-	5B1328	const mmCRHUD::`vftable'
-	5B136C	const mmCollideHUD::`vftable'
+	5B0439	const mmWPHUD::`vftable'
+	5B0471	const mmGameHUD::`vftable'
+	5B04A9	const mmCircuitHUD::`vftable'
+	5B04E5	const mmCRHUD::`vftable'
+	5B0529	const mmCollideHUD::`vftable'
 wpinst.obj:
 	43F4A0	public: mmWaypointInstance::mmWaypointInstance(void)
 	43F510	public: mmWaypointInstance::~mmWaypointInstance(void)
@@ -7963,10 +8320,10 @@ wpinst.obj:
 	43FC40	public: virtual bool lvlInstance::IsCollidable(void)
 	43FC50	public: virtual bool lvlInstance::IsTerrainCollidable(void)
 	43FC60	public: virtual void mmWaypointInstance::SetVariant(int)
-	5B14F0	const mmWaypointInstance::`vftable'
-	5B155C	const mmCheckpointInstance::`vftable'
-	5B15C8	const mmBillInstance::`vftable'
-	5B1634	const mmPowerupInstance::`vftable'
+	5B06AD	const mmWaypointInstance::`vftable'
+	5B0719	const mmCheckpointInstance::`vftable'
+	5B0785	const mmBillInstance::`vftable'
+	5B07F1	const mmPowerupInstance::`vftable'
 wpobject.obj:
 	43DDF0	float wpmin(float,float)
 	43DE10	float wpmax(float,float)
@@ -7988,7 +8345,7 @@ wpobject.obj:
 	43E5F0	public: void mmWaypointObject::Move(void)
 	43E6C0	public: int mmWaypointObject::GetHitFlag(void)
 	43E6D0	public: void mmWaypointObject::SetHitFlag(int)
-	5B1488	const mmWaypointObject::`vftable'
+	5B0645	const mmWaypointObject::`vftable'
 wstore.obj:
 	4E74D0	public: WArray::WArray(void)
 	4E74E0	public: WArray::~WArray(void)
@@ -8018,10 +8375,9 @@ zipfile.obj:
 	573480	public: bool zipFile::Init(char const *)
 	573A80	public: int zipFile::Open(char const *)
 	573B60	public: int zipFile::EnumFiles(char const *,void (*)(char const *,bool,void *),void *)
-	6B4208	public: static bool zipFile::sm_LogOpen
-zutil.obj:
-	574550	_zlibVersion
-	574560	_zError
-	574580	void * zcalloc(void *,unsigned int,unsigned int)
-	5745A0	void zcfree(void *,void *)
+	6B36A0	public: static int zipFile::sm_SeekCount
+	6B36A8	public: static bool zipFile::sm_LogOpen
+	6B36AC	public: static float zipFile::sm_ReadTime
+	6B36B0	public: static float zipFile::sm_SeekTime
+	6B3B38	private: static class zipFile * zipFile::sm_First
 ```
